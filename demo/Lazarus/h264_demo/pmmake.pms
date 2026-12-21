@@ -1,0 +1,28 @@
+# zVision — h264_demo (Lazarus)
+# Regenerates or corrects every Lazarus project file in this suite with relative unit paths.
+# Usage (from anywhere):
+#   pmmake pmmake.pms --build --mode=Release     (pmmake.exe comes from Z-PasMake)
+
+defaults begin
+  apptype       = gui;
+  optimize      = 2;
+  debuginfo     = on;
+  modes         = Debug, Release;
+  defaultmode   = Release;
+  platforms     = win64;
+end
+
+discover '.' begin
+  depth     = 1;
+  kinds     = lpi;
+  missing   = generate;
+  existing  = correct;
+  kind      = lcl;
+  requires  = 'LazOpenGLContext';
+  scan      = on;
+  scandepth = 4;
+  emitpaths = on;
+  output    = 'Binary';
+  intdir    = '..\Temp\lib\${project}';
+  unitpath  = '..\..\..\Source', '..\..\..\Source\Render', '..\..\..\Source\Render\DrawInterfaceInFMX', '..\..\..\Source\Render\DrawInterfaceInVCL', '..\..\..\Source\Render\LCL_Opengl', '..\..\..\Source\Render\LCLDrawEngineControl', '..\..\..\Source\Render\LCLDrawEngineImage', '..\..\..\Source\h264', '..\..\..\Source\h265', '..\..\..\Source\ffmpeg', 'Common';
+end
