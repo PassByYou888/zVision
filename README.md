@@ -161,8 +161,10 @@ end.
 
 ## 第三方组件、许可与风险提示
 
-- 仓库根目录 `LICENSE` 为 **GNU General Public License v3.0（GPL-3.0）**；再分发或修改需遵守其条款。
-- `Z.Agg.*`（AGG 2.4 / AggPasMod）、`Z.JLS.*`（pascal_jls / CharLS）、`Z.MemoryRaster.JPEG.*`（IJG）、`Z.MemoryRaster.WEBP.*`（libwebp）、`Z.h264.*`（Z-H264 / Fev）、`Z.h265.*`（FFmpeg HEVC 派生 + Z-H265）等第三方来源、版权与许可全文见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 与 [`LICENSES/`](LICENSES/)。
+- 仓库根目录 `LICENSE` 为 **GNU General Public License v3.0 or later（GPL-3.0-or-later）**；再分发或修改需遵守其条款。
+- `Z.Agg.*`（AGG 2.4 / AggPasMod）、`Z.JLS.*`（pascal_jls MIT / CharLS BSD-3-Clause）、`Z.MemoryRaster.JPEG.*`（IJG）、`Z.MemoryRaster.WEBP.*`（libwebp，BSD-3-Clause）、`Z.h264.*`（Z-H264 / Fev，GPL-3.0-or-later）、`Z.h265.*`（FFmpeg HEVC 派生，LGPL-2.1-or-later；+ Z-H265）、JsonDataObjects（MIT）、mbed TLS Blowfish（Apache-2.0）、MD5 汇编（MPL-2.0 或 LGPL-3.0-or-later）、Serpent 参考实现（上游未附明确许可，列为残余风险）等第三方来源、版权与许可全文见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 与 [`LICENSES/`](LICENSES/)。
+- **OpenCV 归属（CVTool 60 单元）**：60 个 `Z.MemoryRaster.CVTOOL.*` 单元中有 57 个文件头引用 OpenCV `modules/...` 路径或标注 `Ported from`；适用 OpenCV 4.x **Apache-2.0**（早期 3.x 为 BSD-3-Clause），需保留 OpenCV 版权、NOTICE、修改声明与许可全文（`LICENSES/Apache-2.0.txt` 已收录）。
+- **历史 AES / Int128**：`Source/Z.AES.pas` 与 `Source/Z.Int128.pas` 仍保留 EldoS / Alexander Ionov 与 eStreamSoftware/delphi-int128 的历史来源注释，尚未替换为洁净重写实现，列为残余归属风险。
 - **H.264（AVC）与 H.265（HEVC）是受专利保护的视频编码标准**：商业分发编解码器在部分国家和地区可能需要向专利池取得许可。本仓库的 GPL-3.0 仅涉及著作权，不包含任何专利许可；商业使用前请自行评估。
 - **FFmpeg** 以 LGPL / GPL 发布（取决于编译配置）：使用或分发 FFmpeg 动态库时须遵守其许可并保留声明。
 - 内置位图字体缓存资源的原始字体许可尚未在仓库内记录，商业发布前请自行核对或替换。

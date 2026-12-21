@@ -56,6 +56,8 @@
 ### 1.8 其他基础单元
 
 - **MD5 / 加密等基础单元**: 母体基础库中的 MD5、Cipher 等实现，其第三方来源（FastMD5、mbed TLS Blowfish、Serpent 参考实现提示等）与 Z 系其他仓库一致；正式商业发布前应核对对应文件头的归属与许可提示。对应许可文本见 [`LICENSES/LGPL-3.0.txt`](LICENSES/LGPL-3.0.txt)（MD5 x64 汇编，MPL-2.0 或 LGPL-3.0-or-later 双许可）与 [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt)（mbed TLS Blowfish 移植）。
+- **OpenCV 算法口径**: 部分视觉辅助算法参考 OpenCV（4.x Apache-2.0 / 早期 3.x BSD-3-Clause）的公开算法与接口口径重写，不包含完整 OpenCV 工程；保留 OpenCV 归属与 NOTICE。
+- **历史 AES / Int128 残留（重要）**: `Source/Z.AES.pas` 与 `Source/Z.Int128.pas` 的文件头仍保留 EldoS / Alexander Ionov 与 eStreamSoftware/delphi-int128 的历史来源注释（许可未明确留档）；本仓库尚未替换为 Z-H265 的 clean-room 版本，发布前需替换并复测。
 - **明确不在本仓库的内容**: `Z.MiniAudio.*`（13 个最小依赖单元）、`Z.Sound.Bass.API.pas`、`Source/Render/SoundInterfaceInBass` 目录、`Z.FFMPEG.Player1/2/3.pas`（依赖 `Z.Sound.Bass.API` 与 `Z.MiniAudio` 的音频播放器）、`Z.DrawEngine.Chart.Learn.pas` 与 `Z.DrawEngine.Chart.ScriptBoard.pas`（依赖 Learn 分支）、8 台依赖 `Z.Learn` / `Z.Industry` 的演示，以及 MediaKit 应用框架，全部未进入本仓库。
 
 ### 1.9 FFmpeg 9.0.2 预编译动态库（GitHub Release 附件，不在源码树）

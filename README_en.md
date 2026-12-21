@@ -158,9 +158,19 @@ All compile verification for the current version was done on Windows x64 (Delphi
 - Licenses of the original fonts behind the embedded bitmap font cache resources are not recorded in this repository; verify or replace them before commercial distribution.
 - Provided "as is", without warranty of any kind; nothing here is legal advice.
 
+## Third-party components, licenses and risk notes
+
+- The root `LICENSE` is the **GNU General Public License v3.0 or later (GPL-3.0-or-later)**; redistribution or modification must comply with its terms.
+- Third-party components include `Z.Agg.*` (AGG 2.4 / AggPasMod, AGG 2.4 Public License), `Z.JLS.*` (pascal_jls MIT / CharLS BSD-3-Clause), `Z.MemoryRaster.JPEG.*` (IJG License), `Z.MemoryRaster.WEBP.*` (libwebp, BSD-3-Clause), `Z.h264.*` (Z-H264 / Fev H.264, GPL-3.0-or-later), `Z.h265.*` (FFmpeg HEVC-derived, LGPL-2.1-or-later; plus Z-H265), JsonDataObjects (MIT), mbed TLS Blowfish (Apache-2.0), MD5 assembly (MPL-2.0 or LGPL-3.0-or-later), and the Serpent reference port (no explicit upstream license text attached; residual risk). See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`LICENSES/`](LICENSES/).
+- **OpenCV provenance (60 CVTool units)**: 57 of the 60 `Z.MemoryRaster.CVTOOL.*` units cite OpenCV `modules/...` paths or say `Ported from` in their headers; OpenCV 4.x **Apache-2.0** (earlier 3.x: BSD-3-Clause) applies, so retain OpenCV copyright, NOTICE, modification statements and license text (`LICENSES/Apache-2.0.txt`).
+- **Historical AES / Int128**: `Source/Z.AES.pas` and `Source/Z.Int128.pas` still carry historical attribution notes to EldoS / Alexander Ionov and eStreamSoftware/delphi-int128 respectively and have not been replaced with clean-room rewrites; treat their attribution as a residual risk.
+- **H.264 (AVC) and H.265 (HEVC) are patent-encumbered video coding standards**: commercial distribution may require patent-pool licenses in some jurisdictions. GPL-3.0 covers copyright only and grants no patent license; evaluate before commercial use.
+- **FFmpeg** is distributed under LGPL/GPL depending on build configuration; keep its notices when using or distributing FFmpeg shared libraries. The embedded bitmap font cache resources lack original font license records; verify or replace before commercial release.
+- This repository is provided "as is", without warranties of any kind; this section is not legal advice.
+
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE).
+GNU General Public License v3.0 or later — see [LICENSE](LICENSE).
 
 ## Author
 
