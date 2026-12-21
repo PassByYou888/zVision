@@ -60,9 +60,9 @@
 
 ### 1.9 FFmpeg 9.0.2 预编译动态库（GitHub Release 附件，不在源码树）
 
-- **位置**: GitHub Release `v1.0.0` 的附件（如果本轮上传的话，见 Release 页）。
+- **位置**: GitHub Release `v1.0.0` 的附件 `ffmpeg-9.0.2-prebuilt-<platform>.7z`（10 个平台单包：`win64`、`win32`、`winarm64`、`linux64`、`linux-arm64`、`linux-loongarch64`、`freebsd-x64`、`macos-x64`、`macos-arm64`、`android-arm64`），解压得到 `<平台目录>/`、`README.md`、`LICENSE.txt`、`SHA256SUMS.txt`；仓库源码树内不分发。
 - **对应绑定**: `Source/ffmpeg/Z.FFMPEG.*`，ABI 主版本 avutil 61 / avcodec 63 / avformat 63 / avfilter 12 / avdevice 63 / swscale 10 / swresample 7（FFmpeg 9.0.2）。
-- **上游**: FFmpeg 9.0.2（<https://ffmpeg.org/>）。
+- **上游**: FFmpeg 9.0.2（<https://ffmpeg.org/>）。`win64` 取自 gyan.dev 官方 `ffmpeg-9.0.2-full_build-shared-win64.7z`（完整构建，含 libx264 / libx265）；其余 9 个平台由 FFmpeg n9.0.2 源码以 `--enable-gpl --enable-libx264` 自构建（libx264 静态链接进 libavcodec，不含 libx265 及其它可选外部编解码器）。
 - **许可**: GPL v3（含 libx264 的构建）；再分发时须保留包内的 `LICENSE.txt`、`README.md` 与 `SHA256SUMS.txt`。
 - **来源说明**: 取自母体 `X:\ffmpeg\prebuilt\`（`Z.FFMPEG` 9.0.2 工程的预编译库目录，含 10 个平台、70 个动态库）。
 
