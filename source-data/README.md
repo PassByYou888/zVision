@@ -53,7 +53,7 @@ zVision（“Z 视觉”）是 Z 系的**纯视觉**发行库：
 - PascalMake：`<core-lib>\pascal_make_tool\bin\pmmake.exe`。单套件修正：`pmmake demo\<Plat>\<Suite>\pmmake.pms`；整树编译：`pmmake --build-tree=<demo 子目录> --jobs=N --mode=Release --log-dir=<日志目录>`。
 - FPC / Lazarus：`<Lazarus>\fpc\3.2.2\bin\x86_64-win64\fpc.exe`、`<Lazarus>\lazbuild.exe`。
 - Delphi：Embarcadero Studio 37.0（`<ProgramFiles>\Embarcadero\Studio\37.0`）。
-- 构建环境：Windows x64，TestHost-1（`<core-lib>` = `\\fileserver\CoreLibrary`，`<demos>` / `<demos>` 为 demo 盘）。
+- 构建环境：Windows x64，CPU 环境（`<core-lib>` = `<core-lib>`，`<demos>` / `<demos>` 为 demo 盘）。
 
 ## 6. 验证记录（2026-12-21，Windows x64）
 
