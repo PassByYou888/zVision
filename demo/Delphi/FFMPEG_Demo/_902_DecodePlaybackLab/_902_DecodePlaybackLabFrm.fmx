@@ -1,0 +1,33 @@
+object _902_DecodePlaybackLabForm: T_902_DecodePlaybackLabForm
+  Left = 0
+  Top = 0
+  Caption = 'Z.FFMPEG / Z.H264  -  Decode Playback Lab'
+  ClientHeight = 900
+  ClientWidth = 1600
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  OnShow = FormShow
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  DesignerMasterStyle = 0
+  object pbScene: TPaintBox
+    Align = Client
+    Size.Width = 1600.000000000000000000
+    Size.Height = 900.000000000000000000
+    Size.PlatformDefault = False
+    OnPaint = pbScenePaint
+    OnMouseMove = pbSceneMouseMove
+    OnMouseDown = pbSceneMouseDown
+    OnMouseUp = pbSceneMouseUp
+    OnMouseWheel = pbSceneMouseWheel
+  end
+  object Timer1: TTimer
+    Interval = 20
+    OnTimer = Timer1Timer
+    Left = 512
+    Top = 128
+  end
+end

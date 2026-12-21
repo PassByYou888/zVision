@@ -1,0 +1,19 @@
+object SeekFMXForm: TSeekFMXForm
+  Left = 0
+  Top = 0
+  Caption = '_904  seek index  /  FMX'
+  ClientHeight = 900
+  ClientWidth = 1600
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object Surface: TPaintBox
+    Align = Client
+    Size.Width = 1600.000000000000000000
+    Size.Height = 900.000000000000000000
+    Size.PlatformDefault = False
+  end
+end
