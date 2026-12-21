@@ -1,0 +1,27 @@
+object LivePullGLForm: TLivePullGLForm
+  Left = 160
+  Top = 90
+  ClientHeight = 800
+  ClientWidth = 1280
+  Caption = '907  live pull / OpenGL presenter  (Lazarus / FPC)'
+  Color = clBlack
+  Font.Height = -17
+  Position = poScreenCenter
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  object glView: TDrawEngine_OpenGL
+    Left = 0
+    Top = 0
+    Width = 1280
+    Height = 800
+    Align = alClient
+  end
+  object tmrUi: TTimer
+    Enabled = False
+    Interval = 100
+    OnTimer = tmrUiTimer
+    Left = 16
+    Top = 16
+  end
+end

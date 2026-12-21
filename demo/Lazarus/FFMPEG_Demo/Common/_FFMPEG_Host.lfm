@@ -1,0 +1,29 @@
+object DemoPageForm: TDemoPageForm
+  Left = 200
+  Top = 100
+  Caption = 'Z.FFMPEG demo'
+  ClientHeight = 900
+  ClientWidth = 1600
+  Color = 0
+  Font.Height = -16
+  Font.Name = 'Segoe UI'
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  OnShow = FormShow
+  OnResize = FormResize
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  object GLView: TDrawEngine_OpenGL
+    Left = 0
+    Top = 0
+    Width = 1600
+    Height = 900
+    Align = alClient
+  end
+  object Timer1: TTimer
+    Interval = 30
+    OnTimer = Timer1Timer
+    Left = 24
+    Top = 24
+  end
+end
