@@ -14,12 +14,12 @@ zVision（“Z 视觉”）是 Z 系的**纯视觉**发行库：
 
 ## 2. 原始来源（仅构建记录，绝对路径不进入根 README / llms.txt）
 
-- 基础底本：`R:\zAnalysis\Source\`（zAnalysis 的渲染闭包：`Source\` 根 112 文件 + `Source\Render\` 348 文件；来自母体 `X:\Render` 及 `X:\` 根基础单元，已不含音频单元并通过 Delphi / FPC 编译）。
-- 补充闭包：`X:\ObjectData\Z.ZDB2.Thread.pas`、`Z.ZDB2.Thread.Queue.pas`（拷入 `Source\` 根）。
-- H.264：`X:\h264\`（36 个 `.pas` + `.inc` / `.asm` / `.s` / `.obj`；上游附带汇编器 `yasm.exe` 未纳入）。
-- H.265：`X:\h265\`（17 个 `.pas` + 表 / SIMD 文件）。
-- FFmpeg 绑定：`X:\ffmpeg\` 顶层 `*.pas` / `*.inc`（21 个文件，保留 `Z.FFMPEG.pas`、`Reader` / `Writer` / `Pusher` / `GPU` / `ExtractTool` / `DataMarshal` 与 `Api.*` / `Const` / `Enum` / `Structs` / `Bind` / `Loader` / `Channel` 包含文件）。
-- 演示 demo 盘：`S:\`（Delphi demo 来源）与 `Q:\`（Lazarus demo 来源）；旧套件基线取自 `R:\zAnalysis\demo\`。
+- 基础底本：`<repos>\zAnalysis\Source\`（zAnalysis 的渲染闭包：`Source\` 根 112 文件 + `Source\Render\` 348 文件；来自母体 `<core-lib>\Render` 及 `<core-lib>` 根基础单元，已不含音频单元并通过 Delphi / FPC 编译）。
+- 补充闭包：`<core-lib>\ObjectData\Z.ZDB2.Thread.pas`、`Z.ZDB2.Thread.Queue.pas`（拷入 `Source\` 根）。
+- H.264：`<core-lib>\h264\`（36 个 `.pas` + `.inc` / `.asm` / `.s` / `.obj`；上游附带汇编器 `yasm.exe` 未纳入）。
+- H.265：`<core-lib>\h265\`（17 个 `.pas` + 表 / SIMD 文件）。
+- FFmpeg 绑定：`<core-lib>\ffmpeg\` 顶层 `*.pas` / `*.inc`（21 个文件，保留 `Z.FFMPEG.pas`、`Reader` / `Writer` / `Pusher` / `GPU` / `ExtractTool` / `DataMarshal` 与 `Api.*` / `Const` / `Enum` / `Structs` / `Bind` / `Loader` / `Channel` 包含文件）。
+- 演示 demo 盘：`<demos>`（Delphi demo 来源）与 `<demos>`（Lazarus demo 来源）；旧套件基线取自 `<repos>\zAnalysis\demo\`。
 
 ## 3. Source 筛选（裁剪）规则与删除项
 
@@ -37,9 +37,9 @@ zVision（“Z 视觉”）是 Z 系的**纯视觉**发行库：
 ## 4. demo 归集规则
 
 - **旧套件（从 zAnalysis 复制）**：Delphi `Render_Demo`（99 台）、`CVTool_Demo`（78 台）、`Chart_Demo`（17 台）；Lazarus `Render_Demo`（110 台）、`CVTool_Demo`（78 台）、`Chart_Demo`（18 台）。其中剔除 8 台依赖 `Z.Learn` / `Z.Industry` 的演示：`_268_SpatialClusterLab`、`_269_SvmLab`、`_271_ImagingLearnIndex`、`_272_TspRouteLab`、`_273_PageRankLab`、`_274_DecisionTreeLab`、`_275_KMeansPaletteLab`、`_276_LearnIndex3`（仅存在于 Render_Demo）。
-- **新套件（来自 S: / Q: 演示盘）**：
-  - Delphi `FFMPEG_Demo`（5 台）：`_900_FFmpegVsPascalCodec`、`_901_VclRenderEncodeLab`（VCL）、`_902_DecodePlaybackLab`、`_903_SeekIndexLab`（VCL）、`_904_SeekIndexFMX`，来自 `S:\FFMPEG_Demo`。
-  - Lazarus `FFMPEG_Demo`（8 台）：`_900`~`_903`、`_904_SeekDirectLab`、`_905_LivePushLab`、`_906_LivePullLab`、`_907_LivePullGL`，来自 `Q:\FFMPEG_Demo`。
+- **新套件（来自 `<demos>` / Q: 演示盘）**：
+  - Delphi `FFMPEG_Demo`（5 台）：`_900_FFmpegVsPascalCodec`、`_901_VclRenderEncodeLab`（VCL）、`_902_DecodePlaybackLab`、`_903_SeekIndexLab`（VCL）、`_904_SeekIndexFMX`，来自 `<demos>\FFMPEG_Demo`。
+  - Lazarus `FFMPEG_Demo`（8 台）：`_900`~`_903`、`_904_SeekDirectLab`、`_905_LivePushLab`、`_906_LivePullLab`、`_907_LivePullGL`，来自 `<demos>\FFMPEG_Demo`。
   - Lazarus `h264_demo`（3 台）：`_001_H264_ReaderWriterLab`、`_002_H264_EncoderLab`、`_003_H264_DecoderLab`。
   - Lazarus `h265_demo`（3 台）：`_001_H265_ReaderWriterLab`、`_002_H265_EncoderLab`、`_003_H265_DecoderLab`。
 - **复制时排除**：`Binary/`、`Temp/`、`lib/`、`__history/` 及编译产物 `exe / dll / es / mp4 / log / o / ppu`。
@@ -50,10 +50,10 @@ zVision（“Z 视觉”）是 Z 系的**纯视觉**发行库：
 
 ## 5. 工具与路径（构建记录）
 
-- PascalMake：`X:\pascal_make_tool\bin\pmmake.exe`。单套件修正：`pmmake demo\<Plat>\<Suite>\pmmake.pms`；整树编译：`pmmake --build-tree=<demo 子目录> --jobs=N --mode=Release --log-dir=<日志目录>`。
-- FPC / Lazarus：`C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe`、`C:\lazarus\lazbuild.exe`。
-- Delphi：Embarcadero Studio 37.0（`C:\Program Files (x86)\Embarcadero\Studio\37.0`）。
-- 构建环境：Windows x64，AIBASE1（`X:` = `\\hpc888\CoreLibrary`，`S:` / `Q:` 为 demo 盘）。
+- PascalMake：`<core-lib>\pascal_make_tool\bin\pmmake.exe`。单套件修正：`pmmake demo\<Plat>\<Suite>\pmmake.pms`；整树编译：`pmmake --build-tree=<demo 子目录> --jobs=N --mode=Release --log-dir=<日志目录>`。
+- FPC / Lazarus：`<Lazarus>\fpc\3.2.2\bin\x86_64-win64\fpc.exe`、`<Lazarus>\lazbuild.exe`。
+- Delphi：Embarcadero Studio 37.0（`<ProgramFiles>\Embarcadero\Studio\37.0`）。
+- 构建环境：Windows x64，TestHost-1（`<core-lib>` = `\\fileserver\CoreLibrary`，`<demos>` / `<demos>` 为 demo 盘）。
 
 ## 6. 验证记录（2026-12-21，Windows x64）
 
@@ -61,7 +61,7 @@ zVision（“Z 视觉”）是 Z 系的**纯视觉**发行库：
 2. **h264_demo 预验**：`pmmake --build-tree=demo\Lazarus\h264_demo --jobs=3 --mode=Release` → `tree=3 ok=3 failed=0`，33.1 秒，3 个 `.exe` 约 13.8 MB / 台。
 3. **Lazarus 全树**：`pmmake --build-tree=demo\Lazarus --jobs=8 --mode=Release --log-dir=<日志>` → 枚举 224 个 `.lpi`（220 台演示 + `Render_Demo\Common` 4 个 GDI 文本探针），`tree=224 ok=224 failed=0 skipped=0 jobs=8 elapsed=1067.9s`。之后删除 4 个探针 `.lpi`，仓库内保留 220 个 `.lpi`，220 台演示均产出可执行文件。
 4. **Delphi 全树**：`pmmake --build-tree=demo\Delphi --jobs=4 --mode=Release --target=dproj --log-dir=<日志>` → `tree=199 ok=199 failed=0 skipped=0 jobs=4 elapsed=1020.0s`，199 个 `.dproj` 均产出可执行文件。
-5. **产物清理**：各套件 `Binary/`、`Temp/` 与中间文件（`.ppu / .o / .a / .exe / .compiled / .res` 等）在拷入 `R:\zVision` 前删除，并由 `.gitignore` 排除。
+5. **产物清理**：各套件 `Binary/`、`Temp/` 与中间文件（`.ppu / .o / .a / .exe / .compiled / .res` 等）在拷入 `<repos>\zVision` 前删除，并由 `.gitignore` 排除。
 6. **结论**：Delphi 37.0 199/199、FPC 3.2.2 / Lazarus 220/220 全量编译通过；只做编译验证，未逐台运行界面。
 
 踩坑记录：最早 `pmmake.pms` 用 `enumerate '_*\*.dpr'` 写成 `'_*\.dpr'` 导致 projects=0；随后改用 `enumerate` + 共享 `intdir='..\Temp\lib'` 并行编译时 FPC 报 `Compilation raised exception internally / I/O error: File not open`（多进程抢写同一 `.ppu`），且 `${project}` 只有写在 `discover` 块内才会绑定；最终统一改为 `discover '.'` + `intdir='..\Temp\lib\${project}'`，10 个套件重新生成后全部成功。

@@ -140,7 +140,7 @@ end.
   - Delphi 37.0：`tree=199 ok=199 failed=0 skipped=0 jobs=4 elapsed=1020.0s`（Render_Demo 99、CVTool_Demo 78、Chart_Demo 17、FFMPEG_Demo 5），199 台全部产出可执行文件。
   - FPC 3.2.2 / Lazarus：枚举到 224 个 `.lpi`（220 台演示 + `Render_Demo\Common` 下 4 个 GDI 文本探针，探针不纳入仓库）`tree=224 ok=224 failed=0 skipped=0 jobs=8 elapsed=1067.9s`；220 台演示全部产出可执行文件（Render_Demo 110、CVTool_Demo 78、Chart_Demo 18、FFMPEG_Demo 8、h264_demo 3、h265_demo 3）。
   - 工程文件由 10 个 `pmmake.pms` 统一生成 / 矫正：199 个 `.dproj` + 220 个 `.lpi`，全部使用相对单元搜索路径。
-- **只做编译验证**：419 台演示未逐台运行；截图来自 S: / Q: 源 demo 盘的历史运行记录（Delphi 侧第 904 台借用同编号 Lazarus 版面，已在对应 README 注明）。构建产物（`Binary/`、`Temp/`）不入库。
+- **只做编译验证**：419 台演示未逐台运行；截图来自 `<demos>` / Q: 源 demo 盘的历史运行记录（Delphi 侧第 904 台借用同编号 Lazarus 版面，已在对应 README 注明）。构建产物（`Binary/`、`Temp/`）不入库。
 
 ## 项目状态与边界
 
@@ -182,7 +182,7 @@ GNU General Public License v3.0，详见 [LICENSE](LICENSE)。
 
 ### 历史说明
 
-本仓库 `PassByYou888/zVision` 于 2019 年创建时为占位仓库（仅一份占位 README），2026-12-21 重构为 Z 系纯视觉开源库：从 zAnalysis 渲染闭包筛选光栅与渲染代码，并入 H.264 / H.265 / FFmpeg 绑定，从 S: / Q: 演示盘归集 419 台演示，保留 `Z.*` 命名。
+本仓库 `PassByYou888/zVision` 于 2019 年创建时为占位仓库（仅一份占位 README），2026-12-21 重构为 Z 系纯视觉开源库：从 zAnalysis 渲染闭包筛选光栅与渲染代码，并入 H.264 / H.265 / FFmpeg 绑定，从 `<demos>` / Q: 演示盘归集 419 台演示，保留 `Z.*` 命名。
 
 ## 完整截图
 

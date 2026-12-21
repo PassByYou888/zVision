@@ -132,7 +132,7 @@ All compile verification for the current version was done on Windows x64 (Delphi
   - Delphi 37.0: `tree=199 ok=199 failed=0 skipped=0 jobs=4 elapsed=1020.0s` (Render_Demo 99, CVTool_Demo 78, Chart_Demo 17, FFMPEG_Demo 5) — 199 executables produced.
   - FPC 3.2.2 / Lazarus: 224 `.lpi` files were enumerated (220 demos + 4 GDI text probe projects under `Render_Demo\Common`, not part of the repository): `tree=224 ok=224 failed=0 skipped=0 jobs=8 elapsed=1067.9s` — all 220 demos produced executables (Render_Demo 110, CVTool_Demo 78, Chart_Demo 18, FFMPEG_Demo 8, h264_demo 3, h265_demo 3).
   - Project files were generated / corrected by the ten `pmmake.pms` scripts: 199 `.dproj` + 220 `.lpi`, all using relative unit search paths.
-- **Compile-only verification**: the 419 demos were not run one by one; screenshots come from historical runs on the source demo drives S: / Q: (the Delphi `_904` screenshot reuses the same-numbered Lazarus layout, noted in its README). Build outputs (`Binary/`, `Temp/`) are not committed.
+- **Compile-only verification**: the 419 demos were not run one by one; screenshots come from historical runs on the source demo drives `<demos>` / Q: (the Delphi `_904` screenshot reuses the same-numbered Lazarus layout, noted in its README). Build outputs (`Binary/`, `Temp/`) are not committed.
 
 ## Status and boundaries
 
@@ -180,7 +180,7 @@ GNU General Public License v3.0 or later — see [LICENSE](LICENSE).
 
 ### History
 
-The repository `PassByYou888/zVision` was a placeholder created in 2019 (a single stub README). On 2026-12-21 it was rebuilt into the Z-family pure-vision library: raster and rendering code selected from zAnalysis' render closure, H.264 / H.265 / FFmpeg bindings merged in, 419 demos collected from the S: / Q: demo drives, keeping the `Z.*` names.
+The repository `PassByYou888/zVision` was a placeholder created in 2019 (a single stub README). On 2026-12-21 it was rebuilt into the Z-family pure-vision library: raster and rendering code selected from zAnalysis' render closure, H.264 / H.265 / FFmpeg bindings merged in, 419 demos collected from the `<demos>` / Q: demo drives, keeping the `Z.*` names.
 
 ## Full screenshot gallery
 
