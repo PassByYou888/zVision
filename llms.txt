@@ -1,0 +1,47 @@
+# zVision — llms.txt
+# Repository index for large language models. Human docs: README.md (Chinese), README_en.md (English).
+
+## Summary
+zVision ("Z 视觉") is the standalone pure-vision library of the Z family: Object Pascal (Delphi / FPC-Lazarus), keeping the original Z.* unit names. It combines the TMRaster in-memory raster container, PNG/JPEG/WEBP/JPEG-LS codecs and 60+ CVTOOL image operators, the Agg-style anti-aliased 2D vector rasterizer (Z.Agg.*), the DrawEngine 2D/3D/chart/UI rendering engine with FMX / VCL / LCL (incl. OpenGL) backends, pure Pascal H.264 and H.265 codecs, and dynamic FFmpeg 9.0.2 bindings. It contains NO audio support and NO MediaKit. License: GPL-3.0.
+
+## Key facts
+- Repository: https://github.com/PassByYou888/zVision (default branch: master)
+- Namespace: Z.* (kept from the Z mother codebase; no PRP rename)
+- Source/: 567 files = 402 .pas units (~331k lines), 133 .inc, 11 .obj, 7 .asm, 5 .s, 2 .rc, 2 .RES, 2 .zFont, 2 .bat, 2 .cmd, 1 .lpk
+- Source layers: root 59 .pas (~131k lines, base closure); Render/ 274 .pas (~162k lines: Z.MemoryRaster*, CVTOOL.* 60, Z.Agg.* 134, Z.DrawEngine* incl. Chart.* 31 / UI.* 12 / ScriptChart.* 3 / Coord3D, Z.JLS.* 10, image codecs); h264/ 36 .pas (~15k lines); h265/ 17 .pas (~9k lines); ffmpeg/ 7 .pas + 14 .inc (~9k lines)
+- No audio: no Z.MiniAudio.*, no Z.Sound.Bass.API, no SoundInterfaceInBass, no Z.FFMPEG.Player1/2/3, no MediaKit; 0 files reference audio backends
+- UI backends: DrawInterfaceInFMX (FMX, SlowFMX, ControlBoxForFMX), DrawInterfaceInVCL (VCL) — Delphi only; LCLDrawEngineControl / LCLDrawEngineImage / LCL_Opengl (LCL.Control, LCL.Image, LCL.OpenGL + ZDrawEngineLCLOpenGL.lpk) — FPC/Lazarus only
+- Demos: demo/ has 419 runnable demos: Delphi 199 (Render_Demo 99, CVTool_Demo 78, Chart_Demo 17, FFMPEG_Demo 5) and Lazarus 220 (Render_Demo 110, CVTool_Demo 78, Chart_Demo 18, FFMPEG_Demo 8, h264_demo 3, h265_demo 3); each demo has README.md + screenshot.jpg; every suite has pmmake.pms (PascalMake discover mode) and README.md
+- Project files: 199 .dproj + 220 .lpi, generated/corrected by PascalMake; build tree with `pmmake --build-tree=<dir> --jobs=N --mode=Release`
+- FFmpeg binding targets FFmpeg 9.0.2 shared libraries (ABI majors avutil 61 / avcodec 63 / avformat 63 / avfilter 12 / avdevice 63 / swscale 10 / swresample 7); FFmpeg binaries are not stored in the source tree
+- Docs: docs/ARCHITECTURE.md (unit map), source-data/README.md (assembly and filtering record), THIRD_PARTY_NOTICES.md, LICENSES/, LICENSE (GPL-3.0)
+
+## Capabilities
+- TMRaster in-memory raster: pixel formats, load/save PNG, WEBP, JPEG, JPEG-LS (Z.JLS.*); text and font rasterization
+- CVTOOL image processing: filtering, morphology, edges, corners, contours, Hough, SIFT/SURF/ORB/BRISK, HOG, optical flow, GrabCut, KMeans, watershed-like segmentation, QR/barcode, CLAHE, remap/warp, homography, template match, photo color
+- Agg-style rasterization: paths, clipping, gradients, scanlines, blending, pixel-format processors (Z.Agg.*)
+- DrawEngine: 2D drawing, text, picture viewer, geometry, Coord3D, Chart.* (line/area/bar/scatter/pie/candle/box/heatmap/ROC/histogram/3D surface/solid/depth), ScriptChart.*, UI.* widget/window system, H.264/H.265/Y4M frame drawing
+- H.264 codec: pure Pascal decoder + encoder, Reader/Writer, Y4M, x64 SIMD asm/obj
+- H.265 codec: pure Pascal HEVC decoder + encoder (8-bit 4:2:0 subset), Reader/Writer, x64 SIMD
+- FFmpeg bindings: Z.FFMPEG (API/loader), Reader, Writer, Pusher, GPU, ExtractTool, DataMarshal; requires FFmpeg 9.0.2 shared libraries at run time
+
+## Quick start
+1. Add the needed Source folders to the compiler unit search path: Source, Source/Render, Source/Render/<backend>, Source/h264, Source/h265, Source/ffmpeg.
+2. uses Z.MemoryRaster, Z.MemoryRaster.PNG, Z.DrawEngine, Z.Geometry2D; (or Z.h264.Decoder, Z.h264.Encoder, Z.h265.Decoder, Z.FFMPEG.Reader ...).
+3. Units include {$I Z.Define.inc}; supports Delphi and FPC (Delphi mode recommended for the demos).
+4. FPC smoke: fpc -Mdelphi -O2 -Sh -Fu<Source...> -Fi<Source...> -FU<unit dir> -FE<exe dir> program.pas
+5. Demo projects: open the .dproj in Delphi 37 or the .lpi in Lazarus, or let pmmake build them (see demo/<Platform>/<Suite>/README.md).
+
+## API / unit map
+- Base (Source/): Z.Core, Z.PascalStrings, Z.UPascalStrings, Z.MemoryStream, Z.ListEngine, Z.Status, Z.Geometry2D, Z.Geometry3D, Z.ZDB*, Z.ZDB2*, Z.Cipher, Z.MD5, Z.AES, Z.LZ4, Z.Snappy, Z.Compress, Z.Json
+- Raster (Source/Render/): Z.MemoryRaster (TMRaster), Z.MemoryRaster.PNG, Z.MemoryRaster.WEBP, Z.MemoryRaster.JPEG.*, Z.JLS.*, Z.MemoryRaster.CVTOOL.*
+- Vector rasterizer: Z.Agg.* (134 units + PixelFormat*.inc)
+- DrawEngine: Z.DrawEngine, Z.DrawEngine.Chart.*, Z.DrawEngine.ScriptChart.*, Z.DrawEngine.UI.*, Z.DrawEngine.Coord3D / Coord3D.Scene, Z.DrawEngine.Node, Z.DrawEngine.PictureViewer, Z.DrawEngine.H264 / H265 / Y4M
+- Backends: Z.DrawEngine.FMX / SlowFMX / ControlBoxForFMX / VCL (Delphi); Z.DrawEngine.LCL.Control / LCL.Image / LCL.OpenGL (Lazarus)
+- H.264 (Source/h264/): Z.h264, Z.h264.Decoder, Z.h264.Encoder, Z.h264.Reader, Z.h264.Writer, Z.h264.dec.*, Z.h264.Y4M, SIMD h264_simd_x64 / pixel_4x4_x64 / frame_x64 / intra_pred_x64 / motion_comp_x64 / pixel_x64
+- H.265 (Source/h265/): Z.h265.Decoder, Z.h265.Encoder, Z.h265.Reader, Z.h265.Writer, Z.h265.CABAC, Z.h265.Deblock, Z.h265.Simd (note: no top-level Z.h265.pas unit)
+- FFmpeg (Source/ffmpeg/): Z.FFMPEG, Z.FFMPEG.Reader, Z.FFMPEG.Writer, Z.FFMPEG.Pusher, Z.FFMPEG.GPU, Z.FFMPEG.ExtractTool, Z.FFMPEG.DataMarshal, Z.FFMPEG.Api.*.inc
+
+## Excluded on purpose
+- Audio and MediaKit: Z.MiniAudio.*, Z.Sound.Bass.API, SoundInterfaceInBass, Z.FFMPEG.Player1/2/3, MediaKit
+- Learn-dependent: Z.DrawEngine.Chart.Learn, Z.DrawEngine.Chart.ScriptBoard, 8 learn demos; zAnalysis Source/Learn and its Industry_Demo / Learn_Demo suites
