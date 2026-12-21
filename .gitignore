@@ -1,0 +1,51 @@
+# Delphi / FPC build outputs
+*.dcu
+*.dcp
+*.dcpil
+*.dsk
+*.dsm
+*.identcache
+*.local
+*.stat
+*.dbasm
+*.map
+*.o
+*.or
+*.ppu
+*.a
+*.compiled
+*.exe
+*.dll
+*.so
+*.dylib
+*.log
+*.tmp
+*.~*
+~*.*
+
+# IDE history / recovery / build folders
+__history/
+__recovery/
+Binary/
+binary/
+Temp/
+temp/
+units/
+
+# Media produced by the codec demos at run time
+demo/**/*.h264
+demo/**/*.h265
+demo/**/*.hevc
+demo/**/*.264
+demo/**/*.265
+demo/**/*.mp4
+demo/**/*.mkv
+demo/**/*.flv
+demo/**/*.y4m
+
+# Editor / OS junk
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
