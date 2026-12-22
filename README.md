@@ -1892,3 +1892,24 @@ GNU General Public License v3.0，详见 [LICENSE](LICENSE)。
 **`_003_H265_DecoderLab` — H.265 decoder lab**
 
 ![_003_H265_DecoderLab — H.265 decoder lab](demo/Lazarus/h265_demo/_003_H265_DecoderLab/screenshot.jpg)
+
+---
+
+## 技术体系构成
+
+按项目源码文件归类：
+
+- 渲染与图形体系（S09）
+- H.264 视频编解码体系（S13）
+- H.265 / HEVC 视频编解码体系（S14）
+- FFmpeg 与媒体播放体系（S15）
+- 对象数据与存储体系（S02）
+- 基础库体系（S01）
+
+## 代码量统计
+
+- 代码行（非空、非注释）：688,064 行
+- 物理行：868,735 行
+- 代码文件：1,636 个
+- 语言构成：Pascal 684,406 行（99.5%）；ASM 3,592 行（0.5%）；Shell/Bat/PS 66 行（0.0%）
+- 统计口径：代码行为非空且非注释行，不统计二进制、窗体与工程描述文件。

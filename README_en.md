@@ -1890,3 +1890,24 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 **`_003_H265_DecoderLab` — H.265 decoder lab**
 
 ![_003_H265_DecoderLab — H.265 decoder lab](demo/Lazarus/h265_demo/_003_H265_DecoderLab/screenshot.jpg)
+
+---
+
+## Technology Systems
+
+Classified by source files:
+
+- Rendering & Graphics (S09)
+- H.264 Video Codec (S13)
+- H.265 / HEVC Video Codec (S14)
+- FFmpeg & Media Playback (S15)
+- Object Data & Storage (S02)
+- Core Library (S01)
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 688,064
+- Physical lines: 868,735
+- Code files: 1,636
+- Language breakdown: Pascal 684,406 (99.5%); ASM 3,592 (0.5%); Shell/Bat/PS 66 (0.0%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
