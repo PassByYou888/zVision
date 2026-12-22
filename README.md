@@ -8,6 +8,8 @@
 
 > **如果要下载 FFmpeg 9.0.2 预编译动态库，去 GitHub Releases 下载：<https://github.com/PassByYou888/zVision/releases>。** 预编译库不放在源码树中；同一套预编译库也发布在 [Z-Raster Releases v1.0.0](https://github.com/PassByYou888/Z-Raster/releases/tag/v1.0.0)，ABI 完全相同，可以直接使用。
 
+---
+
 ## 这个仓库有什么用
 
 - **光栅系统**：`Z.MemoryRaster`（`TMRaster` 内存光栅容器、像素格式、字体与文本栅格化、几何绘制）、内置 PNG / JPEG / WEBP / JPEG-LS 编解码，以及 `Z.MemoryRaster.CVTOOL.*` 60 个图像处理与计算机视觉算子单元（滤波、形态学、边缘、角点、特征匹配、光流、分割、二维码等）。
@@ -30,6 +32,8 @@
 - **zAnalysis**：统计学与数据分析库（`Source/Learn` 与 Learn_Demo / Industry_Demo 等）。zVision 的 `Source` 以 zAnalysis 的渲染闭包（`Source/Render` 与基础闭包）为底，沿用其 `Source/` + `demo/<平台>/<套件>/_编号_名称/` 布局、每台 demo 一份 README + 截图、PascalMake 统一生成工程的文档体系。
 - **Z-Raster**：光栅与渲染库的“全量”版本，经 CodeBuilder 导出 + PRP 改名为 `ZR.*`，仍带音频组件（MiniAudio、BASS、Player）。zVision 不做改名（保留 `Z.*`），额外加入 `h264` / `h265` / `ffmpeg` 三个目录与对应 demo 套件，并彻底剔除音频与 MediaKit。
 
+---
+
 ## 仓库里有什么
 
 - `Source/` —— 567 个文件：402 个 `.pas` 单元（约 33.1 万行 Pascal），133 个 `.inc`，以及 `.asm / .s / .obj` SIMD 源码、位图字体资源 `.RES / .zFont`、`.rc`、Lazarus 包 `.lpk`。按层分为：根目录 59 个 `.pas`（约 13.1 万行，基础闭包）、`Render/` 274 个 `.pas`（约 16.2 万行，光栅 / 编解码 / CVTOOL / AGG / DrawEngine 与后端）、`h264/` 36 个 `.pas`（约 1.53 万行）、`h265/` 17 个 `.pas`（约 0.89 万行）、`ffmpeg/` 7 个 `.pas` + 14 个 `.inc`（约 0.93 万行）。
@@ -37,6 +41,8 @@
 - `docs/ARCHITECTURE.md` —— 分层架构、各目录职责、后端归属与剔除清单。
 - `source-data/README.md` —— 构建源头、筛选规则、工具路径与验证记录。
 - `LICENSE` —— GPL-3.0 全文；`THIRD_PARTY_NOTICES.md` —— 第三方组件与风险提示；`LICENSES/` —— 第三方许可全文；`llms.txt` —— 面向大语言模型的仓库索引。
+
+---
 
 ## 体系结构
 
@@ -71,6 +77,8 @@ flowchart TB
 
 单元级清单见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
+---
+
 ## 演示：419 台可运行 demo
 
 `demo/` 收录 Delphi 与 Lazarus 两个平台共 419 台演示，全部保留源码、`.dproj` / `.lpi` 工程文件、`README.md` 与 `screenshot.jpg`；全部截图铺在本文末尾的「完整截图」一节。
@@ -91,6 +99,8 @@ pmmake demo\Delphi\Render_Demo\pmmake.pms --build --mode=Release
 
 整树编译用 `pmmake --build-tree=<demo 子目录> --jobs=N --mode=Release`。也可以直接用 Delphi 37 打开 `.dproj`，或用 Lazarus 打开 `.lpi`。每台演示的用途、点击路径与编译方式见其 `README.md`，总索引见 [demo/README.md](demo/README.md)。
 
+---
+
 ## 下载 FFmpeg 9.0.2 预编译库
 
 `Source/ffmpeg/Z.FFMPEG.*` 绑定的是 **FFmpeg 9.0.2**（avutil 61 / avcodec 63 / avformat 63 / avfilter 12 / avdevice 63 / swscale 10 / swresample 7）。动态库不放入源码树：**去 GitHub Releases 下载 <https://github.com/PassByYou888/zVision/releases>，或使用 [Z-Raster v1.0.0](https://github.com/PassByYou888/Z-Raster/releases/tag/v1.0.0) 的同 ABI 预编译包。**
@@ -99,6 +109,8 @@ pmmake demo\Delphi\Render_Demo\pmmake.pms --build --mode=Release
 - 使用方式：解压后调用 `Load_ffmpeg('<解压目录>/<平台>')`，或把该平台目录中的 7 个动态库放到可执行文件同目录或 `PATH`。
 - `win64` 为 gyan.dev 官方完整构建（含 libx264 / libx265）；其余平台为 `--enable-gpl --enable-libx264` 自构建。预编译库按 GPL v3 分发，包内附 `LICENSE.txt`、`README.md`、`SHA256SUMS.txt`。
 - 仓库里的 FFMPEG_Demo（如 `_900_FFmpegVsPascalCodec`）需要这套 win64 动态库才能运行联调部分；纯 Pascal 的 h264_demo / h265_demo 不依赖 FFmpeg。
+
+---
 
 ## 仓库结构与使用
 
@@ -133,6 +145,8 @@ end.
 - 单元内部以 `{$I Z.Define.inc}` 引入统一编译开关；FPC 下建议使用 Delphi 模式（`-Mdelphi`），各演示的工程文件已按此配置。
 - 视频解码到光栅：`Z.h264.Reader` / `Z.h265.Reader` / `Z.FFMPEG.Reader` 产出帧后可交给 `Z.DrawEngine.H264` / `H265` / `Y4M` 或 `Z.MemoryRaster` 绘制与保存。
 
+---
+
 ## 构建与验证
 
 本仓库当前版本的编译验证全部在 Windows x64 上完成（Delphi 37.0 Win64，FPC 3.2.2 + Lazarus，PascalMake `pmmake`）：
@@ -144,6 +158,8 @@ end.
   - 工程文件由 10 个 `pmmake.pms` 统一生成 / 矫正：199 个 `.dproj` + 220 个 `.lpi`，全部使用相对单元搜索路径。
 - **只做编译验证**：419 台演示未逐台运行；截图来自 `<demos>` / Q: 源 demo 盘的历史运行记录（Delphi 侧第 904 台借用同编号 Lazarus 版面，已在对应 README 注明）。构建产物（`Binary/`、`Temp/`）不入库。
 
+---
+
 ## 项目状态与边界
 
 - 当前 `Source/` 共 567 个文件、402 个 `.pas` 单元、约 33.1 万行 Pascal；`Z.*` 为唯一的单元命名空间，不含任何音频单元（全量检索 `Z.MiniAudio / Z.Sound.Bass / Z.SoundInterface / Bass_Init / MediaKit` 命中 0 个文件）。
@@ -151,15 +167,7 @@ end.
 - 未实测：Linux / macOS / 移动平台，Delphi 旧版本（XE 系列等），FMX / VCL 后端在 FPC 下、LCL 后端在 Delphi 下，以及演示的运行期界面功能（只做编译验证，界面截图来自源 demo 盘的历史运行记录）。
 - FFmpeg 绑定需要目标系统提供匹配的 FFmpeg 9.0.2 动态库；H.264 / H.265 为纯 Pascal 实现，x64 SIMD 路径使用仓库内的 `.asm / .s / .obj`。
 
-## 相关项目：Z 系技术体系
-
-本仓库是 Z 系中的纯视觉层，与以下仓库同属一个技术体系（代码上可独立使用）：
-
-- 光栅与渲染全量库：[Z-Raster](https://github.com/PassByYou888/Z-Raster)
-- 数据分析与统计：[zAnalysis](https://github.com/PassByYou888/zAnalysis)
-- 视频支持库：[Z-H264](https://github.com/PassByYou888/Z-H264)、[Z-H265](https://github.com/PassByYou888/Z-H265)
-- 应用框架：[Z-MediaKit](https://github.com/PassByYou888/Z-MediaKit)（zVision 不包含它）
-- 构建工具：[Z-PasMake](https://github.com/PassByYou888/Z-PasMake)
+---
 
 ## 第三方组件、许可与风险提示
 
@@ -172,19 +180,62 @@ end.
 - 内置位图字体缓存资源的原始字体许可尚未在仓库内记录，商业发布前请自行核对或替换。
 - 本仓库按“现状”提供，不附带任何明示或暗示担保；本节不构成法律意见。
 
+---
+
 ## 许可证
 
 GNU General Public License v3.0，详见 [LICENSE](LICENSE)。
 
-## 关于作者
+---
 
-作者：老张（PassByYou888 / qq600585）· 起始年份：2024 · 维护中。欢迎 Issue / PR；采用前请自行编译验证。
+## 相关项目：Z 系技术体系
+
+本仓库是 Z 系中的纯视觉层，与以下仓库同属一个技术体系（代码上可独立使用）：
+
+- 光栅与渲染全量库：[Z-Raster](https://github.com/PassByYou888/Z-Raster)
+- 数据分析与统计：[zAnalysis](https://github.com/PassByYou888/zAnalysis)
+- 视频支持库：[Z-H264](https://github.com/PassByYou888/Z-H264)、[Z-H265](https://github.com/PassByYou888/Z-H265)
+- 应用框架：[Z-MediaKit](https://github.com/PassByYou888/Z-MediaKit)（zVision 不包含它）
+- 构建工具：[Z-PasMake](https://github.com/PassByYou888/Z-PasMake)
 
 ---
 
-### 历史说明
+## 技术体系构成
 
-本仓库 `PassByYou888/zVision` 于 2019 年创建时为占位仓库（仅一份占位 README），2026-12-21 重构为 Z 系纯视觉开源库：从 zAnalysis 渲染闭包筛选光栅与渲染代码，并入 H.264 / H.265 / FFmpeg 绑定，从 `<demos>` / Q: 演示盘归集 419 台演示，保留 `Z.*` 命名。
+按项目源码文件归类：
+
+- 渲染与图形体系（S09）
+- H.264 视频编解码体系（S13）
+- H.265 / HEVC 视频编解码体系（S14）
+- FFmpeg 与媒体播放体系（S15）
+- 对象数据与存储体系（S02）
+- 基础库体系（S01）
+
+---
+
+## 代码量统计
+
+- 代码行（非空、非注释）：688,064 行
+- 物理行：868,735 行
+- 代码文件：1,636 个
+- 语言构成：Pascal 684,406 行（99.5%）；ASM 3,592 行（0.5%）；Shell/Bat/PS 66 行（0.0%）
+- 统计口径：代码行为非空且非注释行，不统计二进制、窗体与工程描述文件。
+
+---
+
+## AI 重生成成本假设估算
+
+> 说明：本仓库代码不一定是全部由 AI 生成，很多可能由人工编写；以下仅为“如果本项目全部代码由 AI 从零重新生成”的假设性估算，不代表实际发生费用。价格按 2026 年 12 月 API 标价（1 美元 ≈ 7.1 元人民币）；假设白天工作（不使用 DeepSeek 夜间空闲折扣），按统计学估算，平均每个项目会失败 3 次以上；这里按 3 次失败保守计算（1 次成功 + 3 次失败重试，共 4 次尝试），每轮尝试按源码 token 的输入 5 倍、输出 2 倍计算，不含缓存与 Batch 折扣。
+>
+> 所有项目都不是凭空造出来的，而是在反反复复的失败、跌倒与重试中不断尝试做出来的，这也是 AI 智能体开发项目的常态。在智能体与 AI 时代普及之前，作者经常推翻自己的设计与架构；每一次推翻都是一次进步，每一次推翻也都是从头再来。大家可以从 ZServer4D，以及从 ZNet 到 ZNetV2 等项目的演进中看到这种蛛丝马迹。
+
+- 源码规模：约 8,506,190 tokens（按 3.34 字符/token 抽样换算）
+- 假设 token 消耗：输入约 170,123,800 tokens、输出约 68,049,520 tokens
+- DeepSeek（deepseek-v4-pro 白天价）：约 ¥3,368（$474）
+- Claude（Claude Sonnet 5.5/5.6）：约 ¥7,247（$1,021）
+- GPT（GPT-6.2 Sol）：约 ¥7,247（$1,021）
+
+---
 
 ## 完整截图
 
@@ -1897,35 +1948,12 @@ GNU General Public License v3.0，详见 [LICENSE](LICENSE)。
 
 ---
 
-## 技术体系构成
+## 关于作者
 
-按项目源码文件归类：
-
-- 渲染与图形体系（S09）
-- H.264 视频编解码体系（S13）
-- H.265 / HEVC 视频编解码体系（S14）
-- FFmpeg 与媒体播放体系（S15）
-- 对象数据与存储体系（S02）
-- 基础库体系（S01）
-
-## 代码量统计
-
-- 代码行（非空、非注释）：688,064 行
-- 物理行：868,735 行
-- 代码文件：1,636 个
-- 语言构成：Pascal 684,406 行（99.5%）；ASM 3,592 行（0.5%）；Shell/Bat/PS 66 行（0.0%）
-- 统计口径：代码行为非空且非注释行，不统计二进制、窗体与工程描述文件。
+作者：老张（PassByYou888 / qq600585）· 起始年份：2024 · 维护中。欢迎 Issue / PR；采用前请自行编译验证。
 
 ---
 
-## AI 重生成成本假设估算
+### 历史说明
 
-> 说明：本仓库代码不一定是全部由 AI 生成，很多可能由人工编写；以下仅为“如果本项目全部代码由 AI 从零重新生成”的假设性估算，不代表实际发生费用。价格按 2026 年 12 月 API 标价（1 美元 ≈ 7.1 元人民币）；假设白天工作（不使用 DeepSeek 夜间空闲折扣），按统计学估算，平均每个项目会失败 3 次以上；这里按 3 次失败保守计算（1 次成功 + 3 次失败重试，共 4 次尝试），每轮尝试按源码 token 的输入 5 倍、输出 2 倍计算，不含缓存与 Batch 折扣。
->
-> 所有项目都不是凭空造出来的，而是在反反复复的失败、跌倒与重试中不断尝试做出来的，这也是 AI 智能体开发项目的常态。在智能体与 AI 时代普及之前，作者经常推翻自己的设计与架构；每一次推翻都是一次进步，每一次推翻也都是从头再来。大家可以从 ZServer4D，以及从 ZNet 到 ZNetV2 等项目的演进中看到这种蛛丝马迹。
-
-- 源码规模：约 8,506,190 tokens（按 3.34 字符/token 抽样换算）
-- 假设 token 消耗：输入约 170,123,800 tokens、输出约 68,049,520 tokens
-- DeepSeek（deepseek-v4-pro 白天价）：约 ¥3,368（$474）
-- Claude（Claude Sonnet 5.5/5.6）：约 ¥7,247（$1,021）
-- GPT（GPT-6.2 Sol）：约 ¥7,247（$1,021）
+本仓库 `PassByYou888/zVision` 于 2019 年创建时为占位仓库（仅一份占位 README），2026-12-21 重构为 Z 系纯视觉开源库：从 zAnalysis 渲染闭包筛选光栅与渲染代码，并入 H.264 / H.265 / FFmpeg 绑定，从 `<demos>` / Q: 演示盘归集 419 台演示，保留 `Z.*` 命名。

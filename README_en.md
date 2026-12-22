@@ -8,6 +8,8 @@
 
 > **To download the FFmpeg 9.0.2 prebuilt shared libraries, go to GitHub Releases: <https://github.com/PassByYou888/zVision/releases>.** Prebuilt binaries are not stored in the source tree; the same binaries are also published at [Z-Raster Releases v1.0.0](https://github.com/PassByYou888/Z-Raster/releases/tag/v1.0.0) with an identical ABI.
 
+---
+
 ## What is in this repository
 
 - **Raster system**: `Z.MemoryRaster` (`TMRaster` in-memory raster, pixel formats, font and text rasterization, geometry drawing), built-in PNG / JPEG / WEBP / JPEG-LS codecs, and 60 `Z.MemoryRaster.CVTOOL.*` image-processing / computer-vision units (filters, morphology, edges, corners, feature matching, optical flow, segmentation, QR / barcode and more).
@@ -30,6 +32,8 @@
 - **zAnalysis** is the statistics / data-analysis library (`Source/Learn`, Learn_Demo / Industry_Demo). zVision's `Source` starts from zAnalysis' render closure (`Source/Render` plus the base closure) and follows its layout (`Source/` + `demo/<Platform>/<Suite>/_NNN_Name/`), one README + screenshot per demo, and PascalMake-generated projects.
 - **Z-Raster** is the "full" raster and rendering library exported through CodeBuilder + PRP and renamed to `ZR.*`, still shipping audio components (MiniAudio, BASS, Player). zVision does not rename (keeps `Z.*`), adds the `h264` / `h265` / `ffmpeg` folders with their demo suites, and removes audio and MediaKit entirely.
 
+---
+
 ## Repository layout
 
 - `Source/` — 567 files: 402 `.pas` units (~331k lines of Pascal), 133 `.inc`, plus `.asm / .s / .obj` SIMD sources, bitmap font resources `.RES / .zFont`, `.rc`, one Lazarus package `.lpk`. By layer: root 59 `.pas` (~131k lines, base closure), `Render/` 274 `.pas` (~162k lines), `h264/` 36 `.pas` (~15.3k lines), `h265/` 17 `.pas` (~8.9k lines), `ffmpeg/` 7 `.pas` + 14 `.inc` (~9.3k lines).
@@ -37,6 +41,8 @@
 - `docs/ARCHITECTURE.md` — layers, folder responsibilities, backend ownership and the exclusion list.
 - `source-data/README.md` — origin, filtering rules, tool paths and verification record.
 - `LICENSE` (GPL-3.0), `THIRD_PARTY_NOTICES.md`, `LICENSES/`, `llms.txt`, `README.md`, `README_en.md`.
+
+---
 
 ## Architecture
 
@@ -71,6 +77,8 @@ flowchart TB
 
 Unit-level details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
+---
+
 ## Demos: 419 runnable projects
 
 `demo/` contains 419 demos for Delphi and Lazarus. Every demo keeps its source, `.dproj` / `.lpi`, `README.md` and `screenshot.jpg`; all screenshots are shown in the "Full screenshot gallery" section below.
@@ -91,6 +99,8 @@ pmmake demo\Delphi\Render_Demo\pmmake.pms --build --mode=Release
 
 Whole-tree build: `pmmake --build-tree=<demo subfolder> --jobs=N --mode=Release`. You can also open the `.dproj` in Delphi 37 or the `.lpi` in Lazarus. See each demo's `README.md` and [demo/README.md](demo/README.md).
 
+---
+
 ## Download FFmpeg 9.0.2 prebuilt libraries
 
 `Source/ffmpeg/Z.FFMPEG.*` binds **FFmpeg 9.0.2** (avutil 61 / avcodec 63 / avformat 63 / avfilter 12 / avdevice 63 / swscale 10 / swresample 7). Binaries are not in the source tree: **get them from GitHub Releases <https://github.com/PassByYou888/zVision/releases>, or reuse the identical-ABI packages from [Z-Raster v1.0.0](https://github.com/PassByYou888/Z-Raster/releases/tag/v1.0.0).**
@@ -99,6 +109,8 @@ Whole-tree build: `pmmake --build-tree=<demo subfolder> --jobs=N --mode=Release`
 - Usage: extract and call `Load_ffmpeg('<extracted>/<platform>')`, or copy the 7 shared libraries beside the executable / onto `PATH`.
 - `win64` is the official gyan.dev full build (with libx264 / libx265); other platforms are self-built with `--enable-gpl --enable-libx264`. Packages are distributed under GPL v3 with `LICENSE.txt`, `README.md` and `SHA256SUMS.txt` inside.
 - FFMPEG_Demo projects (e.g. `_900_FFmpegVsPascalCodec`) need the win64 libraries for their FFmpeg parts; the pure Pascal h264_demo / h265_demo do not depend on FFmpeg.
+
+---
 
 ## Minimal integration
 
@@ -125,6 +137,8 @@ end.
 - Units pull in `{$I Z.Define.inc}`; under FPC use Delphi mode (`-Mdelphi`) — the generated demo projects already do.
 - Video to raster: `Z.h264.Reader` / `Z.h265.Reader` / `Z.FFMPEG.Reader` deliver frames that can be drawn or saved through `Z.DrawEngine.H264` / `H265` / `Y4M` or `Z.MemoryRaster`.
 
+---
+
 ## Build and verification
 
 All compile verification for the current version was done on Windows x64 (Delphi 37.0 Win64, FPC 3.2.2 + Lazarus, PascalMake `pmmake`):
@@ -136,6 +150,8 @@ All compile verification for the current version was done on Windows x64 (Delphi
   - Project files were generated / corrected by the ten `pmmake.pms` scripts: 199 `.dproj` + 220 `.lpi`, all using relative unit search paths.
 - **Compile-only verification**: the 419 demos were not run one by one; screenshots come from historical runs on the source demo drives `<demos>` / Q: (the Delphi `_904` screenshot reuses the same-numbered Lazarus layout, noted in its README). Build outputs (`Binary/`, `Temp/`) are not committed.
 
+---
+
 ## Status and boundaries
 
 - `Source/` currently has 567 files, 402 `.pas` units, ~331k lines; `Z.*` is the only unit namespace and no audio unit is present (full-text search for `Z.MiniAudio / Z.Sound.Bass / Z.SoundInterface / Bass_Init / MediaKit` hits 0 files).
@@ -143,13 +159,7 @@ All compile verification for the current version was done on Windows x64 (Delphi
 - Not tested: Linux / macOS / mobile targets, older Delphi (XE series), FMX / VCL backends under FPC, LCL backends under Delphi, and run-time GUI behaviour of the demos (compile-only verification; screenshots come from historical runs on the source demo drives).
 - The FFmpeg binding needs matching FFmpeg 9.0.2 shared libraries on the target system; H.264 / H.265 are pure Pascal with x64 SIMD `.asm / .s / .obj` files in the tree.
 
-## Related projects
-
-- Full raster and rendering library: [Z-Raster](https://github.com/PassByYou888/Z-Raster)
-- Data analysis and statistics: [zAnalysis](https://github.com/PassByYou888/zAnalysis)
-- Video libraries: [Z-H264](https://github.com/PassByYou888/Z-H264), [Z-H265](https://github.com/PassByYou888/Z-H265)
-- Application framework: [Z-MediaKit](https://github.com/PassByYou888/Z-MediaKit) (not included here)
-- Build tool: [Z-PasMake](https://github.com/PassByYou888/Z-PasMake)
+---
 
 ## Third-party components, licensing and risk notes
 
@@ -159,6 +169,8 @@ All compile verification for the current version was done on Windows x64 (Delphi
 - **FFmpeg** is released under LGPL / GPL depending on the build; keep its notices when redistributing FFmpeg shared libraries.
 - Licenses of the original fonts behind the embedded bitmap font cache resources are not recorded in this repository; verify or replace them before commercial distribution.
 - Provided "as is", without warranty of any kind; nothing here is legal advice.
+
+---
 
 ## Third-party components, licenses and risk notes
 
@@ -170,19 +182,60 @@ All compile verification for the current version was done on Windows x64 (Delphi
 - **FFmpeg** is distributed under LGPL/GPL depending on build configuration; keep its notices when using or distributing FFmpeg shared libraries. The embedded bitmap font cache resources lack original font license records; verify or replace before commercial release.
 - This repository is provided "as is", without warranties of any kind; this section is not legal advice.
 
+---
+
 ## License
 
 GNU General Public License v3.0 or later — see [LICENSE](LICENSE).
 
-## Author
+---
 
-老张 (PassByYou888 / qq600585) · since 2024 · maintained. Issues and PRs welcome; please build and verify before adopting.
+## Related projects
+
+- Full raster and rendering library: [Z-Raster](https://github.com/PassByYou888/Z-Raster)
+- Data analysis and statistics: [zAnalysis](https://github.com/PassByYou888/zAnalysis)
+- Video libraries: [Z-H264](https://github.com/PassByYou888/Z-H264), [Z-H265](https://github.com/PassByYou888/Z-H265)
+- Application framework: [Z-MediaKit](https://github.com/PassByYou888/Z-MediaKit) (not included here)
+- Build tool: [Z-PasMake](https://github.com/PassByYou888/Z-PasMake)
 
 ---
 
-### History
+## Technology Systems
 
-The repository `PassByYou888/zVision` was a placeholder created in 2019 (a single stub README). On 2026-12-21 it was rebuilt into the Z-family pure-vision library: raster and rendering code selected from zAnalysis' render closure, H.264 / H.265 / FFmpeg bindings merged in, 419 demos collected from the `<demos>` / Q: demo drives, keeping the `Z.*` names.
+Classified by source files:
+
+- Rendering & Graphics (S09)
+- H.264 Video Codec (S13)
+- H.265 / HEVC Video Codec (S14)
+- FFmpeg & Media Playback (S15)
+- Object Data & Storage (S02)
+- Core Library (S01)
+
+---
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 688,064
+- Physical lines: 868,735
+- Code files: 1,636
+- Language breakdown: Pascal 684,406 (99.5%); ASM 3,592 (0.5%); Shell/Bat/PS 66 (0.0%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
+
+---
+
+## Hypothetical AI Regeneration Cost Estimate
+
+> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and, based on statistical estimates, an average of 3 or more failed attempts per project; here we conservatively assume 3 failures (1 success + 3 failed retries = 4 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
+>
+> No project is conjured out of thin air: every project is built through repeated failures, setbacks, and retries, which is the normal way an AI agent develops software. Before agents and the AI era became mainstream, the author also frequently overturned his own designs and architectures; each overturn was a step forward, and each overturn meant starting over from scratch. Traces of this evolution can be seen in projects such as ZServer4D and in the path from ZNet to ZNetV2.
+
+- Source size: about 8,506,190 tokens (estimated at 3.34 characters/token)
+- Estimated token consumption: about 170,123,800 input tokens, about 68,049,520 output tokens
+- DeepSeek (deepseek-v4-pro daytime): about ¥3,368 ($474)
+- Claude (Claude Sonnet 5.5/5.6): about ¥7,247 ($1,021)
+- GPT (GPT-6.2 Sol): about ¥7,247 ($1,021)
+
+---
 
 ## Full screenshot gallery
 
@@ -1895,35 +1948,12 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ---
 
-## Technology Systems
+## Author
 
-Classified by source files:
-
-- Rendering & Graphics (S09)
-- H.264 Video Codec (S13)
-- H.265 / HEVC Video Codec (S14)
-- FFmpeg & Media Playback (S15)
-- Object Data & Storage (S02)
-- Core Library (S01)
-
-## Code Statistics
-
-- Code lines (non-empty, non-comment): 688,064
-- Physical lines: 868,735
-- Code files: 1,636
-- Language breakdown: Pascal 684,406 (99.5%); ASM 3,592 (0.5%); Shell/Bat/PS 66 (0.0%)
-- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
+老张 (PassByYou888 / qq600585) · since 2024 · maintained. Issues and PRs welcome; please build and verify before adopting.
 
 ---
 
-## Hypothetical AI Regeneration Cost Estimate
+### History
 
-> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and, based on statistical estimates, an average of 3 or more failed attempts per project; here we conservatively assume 3 failures (1 success + 3 failed retries = 4 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
->
-> No project is conjured out of thin air: every project is built through repeated failures, setbacks, and retries, which is the normal way an AI agent develops software. Before agents and the AI era became mainstream, the author also frequently overturned his own designs and architectures; each overturn was a step forward, and each overturn meant starting over from scratch. Traces of this evolution can be seen in projects such as ZServer4D and in the path from ZNet to ZNetV2.
-
-- Source size: about 8,506,190 tokens (estimated at 3.34 characters/token)
-- Estimated token consumption: about 170,123,800 input tokens, about 68,049,520 output tokens
-- DeepSeek (deepseek-v4-pro daytime): about ¥3,368 ($474)
-- Claude (Claude Sonnet 5.5/5.6): about ¥7,247 ($1,021)
-- GPT (GPT-6.2 Sol): about ¥7,247 ($1,021)
+The repository `PassByYou888/zVision` was a placeholder created in 2019 (a single stub README). On 2026-12-21 it was rebuilt into the Z-family pure-vision library: raster and rendering code selected from zAnalysis' render closure, H.264 / H.265 / FFmpeg bindings merged in, 419 demos collected from the `<demos>` / Q: demo drives, keeping the `Z.*` names.
