@@ -2,10 +2,9 @@
 
 > **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net/capabilities.html?cat=vision](https://zpascal.net/capabilities.html?cat=vision) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/zVision/issues)
 
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
 
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
-
-> 中文版：README.md | English version: [README_en.md](README_en.md)
 
 **Z 视觉（zVision）是 Z 系的纯视觉开源发行库：纯 Object Pascal（Delphi / FPC-Lazarus）实现的渲染引擎、光栅系统、图像处理算子、纯 Pascal H.264 / H.265 编解码器与 FFmpeg 9.0.2 动态绑定，沿用母体 `Z.*` 单元命名，不含任何音频支持与 MediaKit，GPL-3.0 许可证。**
 
@@ -246,1708 +245,1699 @@ GNU General Public License v3.0，详见 [LICENSE](LICENSE)。
 
 ### Delphi（FMX / VCL） · Render_Demo（99 台）— 渲染引擎与光栅
 
-**`_217_PrimitiveLanguage` — Primitive Language**
+**`_217_PrimitiveLanguage` — 图元语言**
 
-![_217_PrimitiveLanguage — Primitive Language](demo/Delphi/Render_Demo/_217_PrimitiveLanguage/screenshot.jpg)
+![_217_PrimitiveLanguage — 图元语言](demo/Delphi/Render_Demo/_217_PrimitiveLanguage/screenshot.jpg)
 
-**`_218_Typography` — Typography Under Control**
+**`_218_Typography` — 排版尽在掌控**
 
-![_218_Typography — Typography Under Control](demo/Delphi/Render_Demo/_218_Typography/screenshot.jpg)
+![_218_Typography — 排版尽在掌控](demo/Delphi/Render_Demo/_218_Typography/screenshot.jpg)
 
-**`_219_VectorPaths` — Vector Paths**
+**`_219_VectorPaths` — 矢量路径**
 
-![_219_VectorPaths — Vector Paths](demo/Delphi/Render_Demo/_219_VectorPaths/screenshot.jpg)
+![_219_VectorPaths — 矢量路径](demo/Delphi/Render_Demo/_219_VectorPaths/screenshot.jpg)
 
-**`_220_RasterTextures` — Procedural Textures**
+**`_220_RasterTextures` — 程序化纹理**
 
-![_220_RasterTextures — Procedural Textures](demo/Delphi/Render_Demo/_220_RasterTextures/screenshot.jpg)
+![_220_RasterTextures — 程序化纹理](demo/Delphi/Render_Demo/_220_RasterTextures/screenshot.jpg)
 
-**`_221_CameraTransform` — Camera and Coordinates**
+**`_221_CameraTransform` — 相机与坐标**
 
-![_221_CameraTransform — Camera and Coordinates](demo/Delphi/Render_Demo/_221_CameraTransform/screenshot.jpg)
+![_221_CameraTransform — 相机与坐标](demo/Delphi/Render_Demo/_221_CameraTransform/screenshot.jpg)
 
-**`_222_ParticleField` — Particle Field**
+**`_222_ParticleField` — 粒子场**
 
-![_222_ParticleField — Particle Field](demo/Delphi/Render_Demo/_222_ParticleField/screenshot.jpg)
+![_222_ParticleField — 粒子场](demo/Delphi/Render_Demo/_222_ParticleField/screenshot.jpg)
 
-**`_223_AlphaBlend` — Alpha and Blend**
+**`_223_AlphaBlend` — 透明度与混合**
 
-![_223_AlphaBlend — Alpha and Blend](demo/Delphi/Render_Demo/_223_AlphaBlend/screenshot.jpg)
+![_223_AlphaBlend — 透明度与混合](demo/Delphi/Render_Demo/_223_AlphaBlend/screenshot.jpg)
 
-**`_224_DirectComposite` — Direct Composite**
+**`_224_DirectComposite` — 直接合成**
 
-![_224_DirectComposite — Direct Composite](demo/Delphi/Render_Demo/_224_DirectComposite/screenshot.jpg)
+![_224_DirectComposite — 直接合成](demo/Delphi/Render_Demo/_224_DirectComposite/screenshot.jpg)
 
-**`_225_UIPoster` — UI Poster**
+**`_225_UIPoster` — 界面海报**
 
-![_225_UIPoster — UI Poster](demo/Delphi/Render_Demo/_225_UIPoster/screenshot.jpg)
+![_225_UIPoster — 界面海报](demo/Delphi/Render_Demo/_225_UIPoster/screenshot.jpg)
 
-**`_226_PlasmaField` — Plasma Field**
+**`_226_PlasmaField` — 等离子场**
 
-![_226_PlasmaField — Plasma Field](demo/Delphi/Render_Demo/_226_PlasmaField/screenshot.jpg)
+![_226_PlasmaField — 等离子场](demo/Delphi/Render_Demo/_226_PlasmaField/screenshot.jpg)
 
-**`_227_MandelbrotSet` — Mandelbrot Set**
+**`_227_MandelbrotSet` — 曼德博集合**
 
-![_227_MandelbrotSet — Mandelbrot Set](demo/Delphi/Render_Demo/_227_MandelbrotSet/screenshot.jpg)
+![_227_MandelbrotSet — 曼德博集合](demo/Delphi/Render_Demo/_227_MandelbrotSet/screenshot.jpg)
 
-**`_228_Metaballs` — Metaballs**
+**`_228_Metaballs` — 融球**
 
-![_228_Metaballs — Metaballs](demo/Delphi/Render_Demo/_228_Metaballs/screenshot.jpg)
+![_228_Metaballs — 融球](demo/Delphi/Render_Demo/_228_Metaballs/screenshot.jpg)
 
-**`_229_BloomGlow` — Bloom and Glow**
+**`_229_BloomGlow` — 泛光与辉光**
 
-![_229_BloomGlow — Bloom and Glow](demo/Delphi/Render_Demo/_229_BloomGlow/screenshot.jpg)
+![_229_BloomGlow — 泛光与辉光](demo/Delphi/Render_Demo/_229_BloomGlow/screenshot.jpg)
 
-**`_230_Kaleidoscope` — Kaleidoscope**
+**`_230_Kaleidoscope` — 万花筒**
 
-![_230_Kaleidoscope — Kaleidoscope](demo/Delphi/Render_Demo/_230_Kaleidoscope/screenshot.jpg)
+![_230_Kaleidoscope — 万花筒](demo/Delphi/Render_Demo/_230_Kaleidoscope/screenshot.jpg)
 
-**`_231_VoronoiCells` — Voronoi Cells**
+**`_231_VoronoiCells` — 沃罗诺伊胞元**
 
-![_231_VoronoiCells — Voronoi Cells](demo/Delphi/Render_Demo/_231_VoronoiCells/screenshot.jpg)
+![_231_VoronoiCells — 沃罗诺伊胞元](demo/Delphi/Render_Demo/_231_VoronoiCells/screenshot.jpg)
 
-**`_232_Topography` — Topographic Relief**
+**`_232_Topography` — 地形晕渲**
 
-![_232_Topography — Topographic Relief](demo/Delphi/Render_Demo/_232_Topography/screenshot.jpg)
+![_232_Topography — 地形晕渲](demo/Delphi/Render_Demo/_232_Topography/screenshot.jpg)
 
-**`_233_Starfield` — Nebula Starfield**
+**`_233_Starfield` — 星云星空**
 
-![_233_Starfield — Nebula Starfield](demo/Delphi/Render_Demo/_233_Starfield/screenshot.jpg)
+![_233_Starfield — 星云星空](demo/Delphi/Render_Demo/_233_Starfield/screenshot.jpg)
 
-**`_234_WireframeTorus` — Wireframe Torus**
+**`_234_WireframeTorus` — 线框圆环**
 
-![_234_WireframeTorus — Wireframe Torus](demo/Delphi/Render_Demo/_234_WireframeTorus/screenshot.jpg)
+![_234_WireframeTorus — 线框圆环](demo/Delphi/Render_Demo/_234_WireframeTorus/screenshot.jpg)
 
-**`_235_IsometricCity` — Isometric City**
+**`_235_IsometricCity` — 等距城市**
 
-![_235_IsometricCity — Isometric City](demo/Delphi/Render_Demo/_235_IsometricCity/screenshot.jpg)
+![_235_IsometricCity — 等距城市](demo/Delphi/Render_Demo/_235_IsometricCity/screenshot.jpg)
 
-**`_236_RibbonFlow` — Ribbon Flow**
+**`_236_RibbonFlow` — 飘带流动**
 
-![_236_RibbonFlow — Ribbon Flow](demo/Delphi/Render_Demo/_236_RibbonFlow/screenshot.jpg)
+![_236_RibbonFlow — 飘带流动](demo/Delphi/Render_Demo/_236_RibbonFlow/screenshot.jpg)
 
-**`_237_Mandala` — Radial Mandala**
+**`_237_Mandala` — 放射曼陀罗**
 
-![_237_Mandala — Radial Mandala](demo/Delphi/Render_Demo/_237_Mandala/screenshot.jpg)
+![_237_Mandala — 放射曼陀罗](demo/Delphi/Render_Demo/_237_Mandala/screenshot.jpg)
 
-**`_238_RaymarchTorus` — Raymarched Torus**
+**`_238_RaymarchTorus` — 光线步进圆环**
 
-![_238_RaymarchTorus — Raymarched Torus](demo/Delphi/Render_Demo/_238_RaymarchTorus/screenshot.jpg)
+![_238_RaymarchTorus — 光线步进圆环](demo/Delphi/Render_Demo/_238_RaymarchTorus/screenshot.jpg)
 
-**`_239_Tunnel` — Hyperspace Tunnel**
+**`_239_Tunnel` — 超空间隧道**
 
-![_239_Tunnel — Hyperspace Tunnel](demo/Delphi/Render_Demo/_239_Tunnel/screenshot.jpg)
+![_239_Tunnel — 超空间隧道](demo/Delphi/Render_Demo/_239_Tunnel/screenshot.jpg)
 
-**`_240_Smoke` — Smoke Advection**
+**`_240_Smoke` — 烟雾平流**
 
-![_240_Smoke — Smoke Advection](demo/Delphi/Render_Demo/_240_Smoke/screenshot.jpg)
+![_240_Smoke — 烟雾平流](demo/Delphi/Render_Demo/_240_Smoke/screenshot.jpg)
 
-**`_241_Caustics` — Caustic Web**
+**`_241_Caustics` — 焦散网纹**
 
-![_241_Caustics — Caustic Web](demo/Delphi/Render_Demo/_241_Caustics/screenshot.jpg)
+![_241_Caustics — 焦散网纹](demo/Delphi/Render_Demo/_241_Caustics/screenshot.jpg)
 
-**`_242_ShatteredGlass` — Shattered Glass**
+**`_242_ShatteredGlass` — 碎玻璃**
 
-![_242_ShatteredGlass — Shattered Glass](demo/Delphi/Render_Demo/_242_ShatteredGlass/screenshot.jpg)
+![_242_ShatteredGlass — 碎玻璃](demo/Delphi/Render_Demo/_242_ShatteredGlass/screenshot.jpg)
 
-**`_243_VortexParticles` — Vortex Particles**
+**`_243_VortexParticles` — 涡旋粒子**
 
-![_243_VortexParticles — Vortex Particles](demo/Delphi/Render_Demo/_243_VortexParticles/screenshot.jpg)
+![_243_VortexParticles — 涡旋粒子](demo/Delphi/Render_Demo/_243_VortexParticles/screenshot.jpg)
 
-**`_244_GodRays` — Volumetric Light**
+**`_244_GodRays` — 体积光**
 
-![_244_GodRays — Volumetric Light](demo/Delphi/Render_Demo/_244_GodRays/screenshot.jpg)
+![_244_GodRays — 体积光](demo/Delphi/Render_Demo/_244_GodRays/screenshot.jpg)
 
-**`_245_Marble` — Marble Strata**
+**`_245_Marble` — 大理石层纹**
 
-![_245_Marble — Marble Strata](demo/Delphi/Render_Demo/_245_Marble/screenshot.jpg)
+![_245_Marble — 大理石层纹](demo/Delphi/Render_Demo/_245_Marble/screenshot.jpg)
 
-**`_246_HexMosaic` — Hex Mosaic**
+**`_246_HexMosaic` — 六边形马赛克**
 
-![_246_HexMosaic — Hex Mosaic](demo/Delphi/Render_Demo/_246_HexMosaic/screenshot.jpg)
+![_246_HexMosaic — 六边形马赛克](demo/Delphi/Render_Demo/_246_HexMosaic/screenshot.jpg)
 
-**`_247_Phyllotaxis` — Phyllotaxis**
+**`_247_Phyllotaxis` — 叶序排列**
 
-![_247_Phyllotaxis — Phyllotaxis](demo/Delphi/Render_Demo/_247_Phyllotaxis/screenshot.jpg)
+![_247_Phyllotaxis — 叶序排列](demo/Delphi/Render_Demo/_247_Phyllotaxis/screenshot.jpg)
 
-**`_248_Moire` — Moire Interference**
+**`_248_Moire` — 莫尔干涉**
 
-![_248_Moire — Moire Interference](demo/Delphi/Render_Demo/_248_Moire/screenshot.jpg)
+![_248_Moire — 莫尔干涉](demo/Delphi/Render_Demo/_248_Moire/screenshot.jpg)
 
-**`_249_NeonHorizon` — Neon Horizon**
+**`_249_NeonHorizon` — 霓虹地平线**
 
-![_249_NeonHorizon — Neon Horizon](demo/Delphi/Render_Demo/_249_NeonHorizon/screenshot.jpg)
+![_249_NeonHorizon — 霓虹地平线](demo/Delphi/Render_Demo/_249_NeonHorizon/screenshot.jpg)
 
-**`_250_MotionLoom` — Motion Loom**
+**`_250_MotionLoom` — 动态织机**
 
-![_250_MotionLoom — Motion Loom](demo/Delphi/Render_Demo/_250_MotionLoom/screenshot.jpg)
+![_250_MotionLoom — 动态织机](demo/Delphi/Render_Demo/_250_MotionLoom/screenshot.jpg)
 
-**`_251_BulletBallet` — Bullet Ballet**
+**`_251_BulletBallet` — 弹幕芭蕾**
 
-![_251_BulletBallet — Bullet Ballet](demo/Delphi/Render_Demo/_251_BulletBallet/screenshot.jpg)
+![_251_BulletBallet — 弹幕芭蕾](demo/Delphi/Render_Demo/_251_BulletBallet/screenshot.jpg)
 
-**`_252_SequenceClock` — Sequence Clock**
+**`_252_SequenceClock` — 序列时钟**
 
-![_252_SequenceClock — Sequence Clock](demo/Delphi/Render_Demo/_252_SequenceClock/screenshot.jpg)
+![_252_SequenceClock — 序列时钟](demo/Delphi/Render_Demo/_252_SequenceClock/screenshot.jpg)
 
-**`_253_ShadowParade` — Shadow Parade**
+**`_253_ShadowParade` — 阴影巡游**
 
-![_253_ShadowParade — Shadow Parade](demo/Delphi/Render_Demo/_253_ShadowParade/screenshot.jpg)
+![_253_ShadowParade — 阴影巡游](demo/Delphi/Render_Demo/_253_ShadowParade/screenshot.jpg)
 
-**`_254_CameraRig` — Camera Rig**
+**`_254_CameraRig` — 相机装置**
 
-![_254_CameraRig — Camera Rig](demo/Delphi/Render_Demo/_254_CameraRig/screenshot.jpg)
+![_254_CameraRig — 相机装置](demo/Delphi/Render_Demo/_254_CameraRig/screenshot.jpg)
 
-**`_255_SequenceSwarm` — Sequence Swarm**
+**`_255_SequenceSwarm` — 序列群集**
 
-![_255_SequenceSwarm — Sequence Swarm](demo/Delphi/Render_Demo/_255_SequenceSwarm/screenshot.jpg)
+![_255_SequenceSwarm — 序列群集](demo/Delphi/Render_Demo/_255_SequenceSwarm/screenshot.jpg)
 
-**`_256_CoordinateSpaces` — Coordinate Spaces**
+**`_256_CoordinateSpaces` — 坐标空间**
 
-![_256_CoordinateSpaces — Coordinate Spaces](demo/Delphi/Render_Demo/_256_CoordinateSpaces/screenshot.jpg)
+![_256_CoordinateSpaces — 坐标空间](demo/Delphi/Render_Demo/_256_CoordinateSpaces/screenshot.jpg)
 
-**`_257_TextMatrix` — Text Matrix**
+**`_257_TextMatrix` — 文字矩阵**
 
-![_257_TextMatrix — Text Matrix](demo/Delphi/Render_Demo/_257_TextMatrix/screenshot.jpg)
+![_257_TextMatrix — 文字矩阵](demo/Delphi/Render_Demo/_257_TextMatrix/screenshot.jpg)
 
-**`_258_ContactSheet` — Suite Index**
+**`_258_ContactSheet` — 套件索引**
 
-![_258_ContactSheet — Suite Index](demo/Delphi/Render_Demo/_258_ContactSheet/screenshot.jpg)
+![_258_ContactSheet — 套件索引](demo/Delphi/Render_Demo/_258_ContactSheet/screenshot.jpg)
 
-**`_259_Geometry2DVectorLab` — Vector and Shape Lab**
+**`_259_Geometry2DVectorLab` — 矢量与形状实验室**
 
-![_259_Geometry2DVectorLab — Vector and Shape Lab](demo/Delphi/Render_Demo/_259_Geometry2DVectorLab/screenshot.jpg)
+![_259_Geometry2DVectorLab — 矢量与形状实验室](demo/Delphi/Render_Demo/_259_Geometry2DVectorLab/screenshot.jpg)
 
-**`_260_Geometry2DPolygonLab` — Polygon and Packing Lab**
+**`_260_Geometry2DPolygonLab` — 多边形与排样实验室**
 
-![_260_Geometry2DPolygonLab — Polygon and Packing Lab](demo/Delphi/Render_Demo/_260_Geometry2DPolygonLab/screenshot.jpg)
+![_260_Geometry2DPolygonLab — 多边形与排样实验室](demo/Delphi/Render_Demo/_260_Geometry2DPolygonLab/screenshot.jpg)
 
-**`_262_LowVectorLab` — Affine Vector and Matrix Lab**
+**`_262_LowVectorLab` — 仿射向量与矩阵实验室**
 
-![_262_LowVectorLab — Affine Vector and Matrix Lab](demo/Delphi/Render_Demo/_262_LowVectorLab/screenshot.jpg)
+![_262_LowVectorLab — 仿射向量与矩阵实验室](demo/Delphi/Render_Demo/_262_LowVectorLab/screenshot.jpg)
 
-**`_263_RotationLab` — Pitch Turn Roll Lab**
+**`_263_RotationLab` — 俯仰·偏航·滚转实验室**
 
-![_263_RotationLab — Pitch Turn Roll Lab](demo/Delphi/Render_Demo/_263_RotationLab/screenshot.jpg)
+![_263_RotationLab — 俯仰·偏航·滚转实验室](demo/Delphi/Render_Demo/_263_RotationLab/screenshot.jpg)
 
-**`_264_Geometry3DMatrixLab` — Matrix and Box Lab**
+**`_264_Geometry3DMatrixLab` — 矩阵与包围盒实验室**
 
-![_264_Geometry3DMatrixLab — Matrix and Box Lab](demo/Delphi/Render_Demo/_264_Geometry3DMatrixLab/screenshot.jpg)
+![_264_Geometry3DMatrixLab — 矩阵与包围盒实验室](demo/Delphi/Render_Demo/_264_Geometry3DMatrixLab/screenshot.jpg)
 
-**`_266_GeometryIndex` — Geometry Suite Index**
+**`_266_GeometryIndex` — 几何套件索引**
 
-![_266_GeometryIndex — Geometry Suite Index](demo/Delphi/Render_Demo/_266_GeometryIndex/screenshot.jpg)
+![_266_GeometryIndex — 几何套件索引](demo/Delphi/Render_Demo/_266_GeometryIndex/screenshot.jpg)
 
-**`_267_ImageCodecQualityLab` — Image Codec Quality Lab**
+**`_267_ImageCodecQualityLab` — 图像编解码质量实验室**
 
-![_267_ImageCodecQualityLab — Image Codec Quality Lab](demo/Delphi/Render_Demo/_267_ImageCodecQualityLab/screenshot.jpg)
+![_267_ImageCodecQualityLab — 图像编解码质量实验室](demo/Delphi/Render_Demo/_267_ImageCodecQualityLab/screenshot.jpg)
 
-**`_270_FilterPipelineLab` — Filter Pipeline Lab**
+**`_270_FilterPipelineLab` — 滤镜流水线实验室**
 
-![_270_FilterPipelineLab — Filter Pipeline Lab](demo/Delphi/Render_Demo/_270_FilterPipelineLab/screenshot.jpg)
+![_270_FilterPipelineLab — 滤镜流水线实验室](demo/Delphi/Render_Demo/_270_FilterPipelineLab/screenshot.jpg)
 
-**`_277_MotionBlockLab` — MOTION BLOCK MASK LAB**
+**`_277_MotionBlockLab` — 运动块掩码实验室**
 
-![_277_MotionBlockLab — MOTION BLOCK MASK LAB](demo/Delphi/Render_Demo/_277_MotionBlockLab/screenshot.jpg)
+![_277_MotionBlockLab — 运动块掩码实验室](demo/Delphi/Render_Demo/_277_MotionBlockLab/screenshot.jpg)
 
-**`_278_MotionCodecLab` — MOTION CODEC LAB**
+**`_278_MotionCodecLab` — 运动编解码实验室**
 
-![_278_MotionCodecLab — MOTION CODEC LAB](demo/Delphi/Render_Demo/_278_MotionCodecLab/screenshot.jpg)
+![_278_MotionCodecLab — 运动编解码实验室](demo/Delphi/Render_Demo/_278_MotionCodecLab/screenshot.jpg)
 
-**`_279_MotionFieldLab` — MOTION FIELD LAB**
+**`_279_MotionFieldLab` — 运动场实验室**
 
-![_279_MotionFieldLab — MOTION FIELD LAB](demo/Delphi/Render_Demo/_279_MotionFieldLab/screenshot.jpg)
+![_279_MotionFieldLab — 运动场实验室](demo/Delphi/Render_Demo/_279_MotionFieldLab/screenshot.jpg)
 
-**`_280_MotionTrackLab` — MOTION TRACK LAB**
+**`_280_MotionTrackLab` — 运动跟踪实验室**
 
-![_280_MotionTrackLab — MOTION TRACK LAB](demo/Delphi/Render_Demo/_280_MotionTrackLab/screenshot.jpg)
+![_280_MotionTrackLab — 运动跟踪实验室](demo/Delphi/Render_Demo/_280_MotionTrackLab/screenshot.jpg)
 
-**`_281_MotionStabilizerLab` — MOTION STABILIZER LAB**
+**`_281_MotionStabilizerLab` — 运动稳定实验室**
 
-![_281_MotionStabilizerLab — MOTION STABILIZER LAB](demo/Delphi/Render_Demo/_281_MotionStabilizerLab/screenshot.jpg)
+![_281_MotionStabilizerLab — 运动稳定实验室](demo/Delphi/Render_Demo/_281_MotionStabilizerLab/screenshot.jpg)
 
-**`_282_ImageFitLab` — IMAGE FIT LAB**
+**`_282_ImageFitLab` — 图像适配实验室**
 
-![_282_ImageFitLab — IMAGE FIT LAB](demo/Delphi/Render_Demo/_282_ImageFitLab/screenshot.jpg)
+![_282_ImageFitLab — 图像适配实验室](demo/Delphi/Render_Demo/_282_ImageFitLab/screenshot.jpg)
 
-**`_283_ImageSamplingLab` — IMAGE SAMPLING LAB**
+**`_283_ImageSamplingLab` — 图像采样实验室**
 
-![_283_ImageSamplingLab — IMAGE SAMPLING LAB](demo/Delphi/Render_Demo/_283_ImageSamplingLab/screenshot.jpg)
+![_283_ImageSamplingLab — 图像采样实验室](demo/Delphi/Render_Demo/_283_ImageSamplingLab/screenshot.jpg)
 
-**`_284_ImageAtlasLab` — IMAGE ATLAS LAB**
+**`_284_ImageAtlasLab` — 图像图集实验室**
 
-![_284_ImageAtlasLab — IMAGE ATLAS LAB](demo/Delphi/Render_Demo/_284_ImageAtlasLab/screenshot.jpg)
+![_284_ImageAtlasLab — 图像图集实验室](demo/Delphi/Render_Demo/_284_ImageAtlasLab/screenshot.jpg)
 
-**`_285_ImageBlendLab` — IMAGE BLEND LAB**
+**`_285_ImageBlendLab` — 图像混合实验室**
 
-![_285_ImageBlendLab — IMAGE BLEND LAB](demo/Delphi/Render_Demo/_285_ImageBlendLab/screenshot.jpg)
+![_285_ImageBlendLab — 图像混合实验室](demo/Delphi/Render_Demo/_285_ImageBlendLab/screenshot.jpg)
 
-**`_286_ImageWarpLab` — IMAGE WARP LAB**
+**`_286_ImageWarpLab` — 图像变形实验室**
 
-![_286_ImageWarpLab — IMAGE WARP LAB](demo/Delphi/Render_Demo/_286_ImageWarpLab/screenshot.jpg)
+![_286_ImageWarpLab — 图像变形实验室](demo/Delphi/Render_Demo/_286_ImageWarpLab/screenshot.jpg)
 
-**`_287_ImageTileLab` — IMAGE TILE LAB**
+**`_287_ImageTileLab` — 图像平铺实验室**
 
-![_287_ImageTileLab — IMAGE TILE LAB](demo/Delphi/Render_Demo/_287_ImageTileLab/screenshot.jpg)
+![_287_ImageTileLab — 图像平铺实验室](demo/Delphi/Render_Demo/_287_ImageTileLab/screenshot.jpg)
 
-**`_288_SceneNodeLab` — SCENE NODE LAB**
+**`_288_SceneNodeLab` — 场景节点实验室**
 
-![_288_SceneNodeLab — SCENE NODE LAB](demo/Delphi/Render_Demo/_288_SceneNodeLab/screenshot.jpg)
+![_288_SceneNodeLab — 场景节点实验室](demo/Delphi/Render_Demo/_288_SceneNodeLab/screenshot.jpg)
 
-**`_289_ImageNodeLab` — IMAGE NODE LAB**
+**`_289_ImageNodeLab` — 图像节点实验室**
 
-![_289_ImageNodeLab — IMAGE NODE LAB](demo/Delphi/Render_Demo/_289_ImageNodeLab/screenshot.jpg)
+![_289_ImageNodeLab — 图像节点实验室](demo/Delphi/Render_Demo/_289_ImageNodeLab/screenshot.jpg)
 
-**`_290_NodeSwarmLab` — NODE SWARM**
+**`_290_NodeSwarmLab` — 节点群集**
 
-![_290_NodeSwarmLab — NODE SWARM](demo/Delphi/Render_Demo/_290_NodeSwarmLab/screenshot.jpg)
+![_290_NodeSwarmLab — 节点群集](demo/Delphi/Render_Demo/_290_NodeSwarmLab/screenshot.jpg)
 
-**`_291_TrailChartLab` — TRAIL & SIGNAL**
+**`_291_TrailChartLab` — 轨迹与信号**
 
-![_291_TrailChartLab — TRAIL & SIGNAL](demo/Delphi/Render_Demo/_291_TrailChartLab/screenshot.jpg)
+![_291_TrailChartLab — 轨迹与信号](demo/Delphi/Render_Demo/_291_TrailChartLab/screenshot.jpg)
 
-**`_292_PairTrailLab` — PAIR TRAILS**
+**`_292_PairTrailLab` — 成对轨迹**
 
-![_292_PairTrailLab — PAIR TRAILS](demo/Delphi/Render_Demo/_292_PairTrailLab/screenshot.jpg)
+![_292_PairTrailLab — 成对轨迹](demo/Delphi/Render_Demo/_292_PairTrailLab/screenshot.jpg)
 
-**`_293_TrailWeightsLab` — TRAIL WEIGHTS**
+**`_293_TrailWeightsLab` — 轨迹权重**
 
-![_293_TrailWeightsLab — TRAIL WEIGHTS](demo/Delphi/Render_Demo/_293_TrailWeightsLab/screenshot.jpg)
+![_293_TrailWeightsLab — 轨迹权重](demo/Delphi/Render_Demo/_293_TrailWeightsLab/screenshot.jpg)
 
-**`_294_SpeedRampLab` — SPEED RAMP**
+**`_294_SpeedRampLab` — 速度渐变**
 
-![_294_SpeedRampLab — SPEED RAMP](demo/Delphi/Render_Demo/_294_SpeedRampLab/screenshot.jpg)
+![_294_SpeedRampLab — 速度渐变](demo/Delphi/Render_Demo/_294_SpeedRampLab/screenshot.jpg)
 
-**`_295_PackRaceLab` — PACK RACE**
+**`_295_PackRaceLab` — 群组竞速**
 
-![_295_PackRaceLab — PACK RACE](demo/Delphi/Render_Demo/_295_PackRaceLab/screenshot.jpg)
+![_295_PackRaceLab — 群组竞速](demo/Delphi/Render_Demo/_295_PackRaceLab/screenshot.jpg)
 
-**`_296_SideShooterLab` — SIDE SHOOTER**
+**`_296_SideShooterLab` — 侧向射击**
 
-![_296_SideShooterLab — SIDE SHOOTER](demo/Delphi/Render_Demo/_296_SideShooterLab/screenshot.jpg)
+![_296_SideShooterLab — 侧向射击](demo/Delphi/Render_Demo/_296_SideShooterLab/screenshot.jpg)
 
-**`_297_AlphaTexGen` — Alpha Texture Generator**
+**`_297_AlphaTexGen` — 透明纹理生成器**
 
-![_297_AlphaTexGen — Alpha Texture Generator](demo/Delphi/Render_Demo/_297_AlphaTexGen/screenshot.jpg)
+![_297_AlphaTexGen — 透明纹理生成器](demo/Delphi/Render_Demo/_297_AlphaTexGen/screenshot.jpg)
 
-**`_297_ShadowWallLab` — Alpha Shadow Wall**
+**`_297_ShadowWallLab` — 透明阴影墙**
 
-![_297_ShadowWallLab — Alpha Shadow Wall](demo/Delphi/Render_Demo/_297_ShadowWallLab/screenshot.jpg)
+![_297_ShadowWallLab — 透明阴影墙](demo/Delphi/Render_Demo/_297_ShadowWallLab/screenshot.jpg)
 
-**`_298_ShadowCacheLab` — SHADOW CACHE FIELD**
+**`_298_ShadowCacheLab` — 阴影缓存场**
 
-![_298_ShadowCacheLab — SHADOW CACHE FIELD](demo/Delphi/Render_Demo/_298_ShadowCacheLab/screenshot.jpg)
+![_298_ShadowCacheLab — 阴影缓存场](demo/Delphi/Render_Demo/_298_ShadowCacheLab/screenshot.jpg)
 
-**`_299_FlowFieldLab` — CURL FLOW FIELD**
+**`_299_FlowFieldLab` — 旋度流场**
 
-![_299_FlowFieldLab — CURL FLOW FIELD](demo/Delphi/Render_Demo/_299_FlowFieldLab/screenshot.jpg)
+![_299_FlowFieldLab — 旋度流场](demo/Delphi/Render_Demo/_299_FlowFieldLab/screenshot.jpg)
 
-**`_300_VoronoiLab` — VORONOI FRACTURE**
+**`_300_VoronoiLab` — 沃罗诺伊碎裂**
 
-![_300_VoronoiLab — VORONOI FRACTURE](demo/Delphi/Render_Demo/_300_VoronoiLab/screenshot.jpg)
+![_300_VoronoiLab — 沃罗诺伊碎裂](demo/Delphi/Render_Demo/_300_VoronoiLab/screenshot.jpg)
 
-**`_301_MetaballLab` — METABALL ISOLINE**
+**`_301_MetaballLab` — 融球等值线**
 
-![_301_MetaballLab — METABALL ISOLINE](demo/Delphi/Render_Demo/_301_MetaballLab/screenshot.jpg)
+![_301_MetaballLab — 融球等值线](demo/Delphi/Render_Demo/_301_MetaballLab/screenshot.jpg)
 
-**`_302_SpectrumLab` — SPECTRUM WATERFALL**
+**`_302_SpectrumLab` — 频谱瀑布图**
 
-![_302_SpectrumLab — SPECTRUM WATERFALL](demo/Delphi/Render_Demo/_302_SpectrumLab/screenshot.jpg)
+![_302_SpectrumLab — 频谱瀑布图](demo/Delphi/Render_Demo/_302_SpectrumLab/screenshot.jpg)
 
-**`_303_BoidsLab` — BOIDS WITH A HASH**
+**`_303_BoidsLab` — 哈希加速的 Boids 群集**
 
-![_303_BoidsLab — BOIDS WITH A HASH](demo/Delphi/Render_Demo/_303_BoidsLab/screenshot.jpg)
+![_303_BoidsLab — 哈希加速的 Boids 群集](demo/Delphi/Render_Demo/_303_BoidsLab/screenshot.jpg)
 
-**`_304_RibbonLab` — CATMULL ROM RIBBON**
+**`_304_RibbonLab` — Catmull-Rom 飘带**
 
-![_304_RibbonLab — CATMULL ROM RIBBON](demo/Delphi/Render_Demo/_304_RibbonLab/screenshot.jpg)
+![_304_RibbonLab — Catmull-Rom 飘带](demo/Delphi/Render_Demo/_304_RibbonLab/screenshot.jpg)
 
-**`_305_ReactionLab` — GRAY SCOTT FIELDS**
+**`_305_ReactionLab` — 格雷-斯科特反应扩散场**
 
-![_305_ReactionLab — GRAY SCOTT FIELDS](demo/Delphi/Render_Demo/_305_ReactionLab/screenshot.jpg)
+![_305_ReactionLab — 格雷-斯科特反应扩散场](demo/Delphi/Render_Demo/_305_ReactionLab/screenshot.jpg)
 
-**`_306_PathLab` — A STAR ON A GRID**
+**`_306_PathLab` — 网格 A* 寻路**
 
-![_306_PathLab — A STAR ON A GRID](demo/Delphi/Render_Demo/_306_PathLab/screenshot.jpg)
+![_306_PathLab — 网格 A* 寻路](demo/Delphi/Render_Demo/_306_PathLab/screenshot.jpg)
 
-**`_307_LSystemLab` — L SYSTEM GARDEN**
+**`_307_LSystemLab` — L 系统花园**
 
-![_307_LSystemLab — L SYSTEM GARDEN](demo/Delphi/Render_Demo/_307_LSystemLab/screenshot.jpg)
+![_307_LSystemLab — L 系统花园](demo/Delphi/Render_Demo/_307_LSystemLab/screenshot.jpg)
 
-**`_308_ClothLab` — VERLET CLOTH**
+**`_308_ClothLab` — Verlet 布料**
 
-![_308_ClothLab — VERLET CLOTH](demo/Delphi/Render_Demo/_308_ClothLab/screenshot.jpg)
+![_308_ClothLab — Verlet 布料](demo/Delphi/Render_Demo/_308_ClothLab/screenshot.jpg)
 
-**`_309_TerrainLab` — CONTOUR TERRAIN**
+**`_309_TerrainLab` — 等高线地形**
 
-![_309_TerrainLab — CONTOUR TERRAIN](demo/Delphi/Render_Demo/_309_TerrainLab/screenshot.jpg)
+![_309_TerrainLab — 等高线地形](demo/Delphi/Render_Demo/_309_TerrainLab/screenshot.jpg)
 
-**`_310_HullLab` — CONVEX HULL SWEEP**
+**`_310_HullLab` — 凸包扫描**
 
-![_310_HullLab — CONVEX HULL SWEEP](demo/Delphi/Render_Demo/_310_HullLab/screenshot.jpg)
+![_310_HullLab — 凸包扫描](demo/Delphi/Render_Demo/_310_HullLab/screenshot.jpg)
 
-**`_311_WaveLab` — WAVE INTERFERENCE**
+**`_311_WaveLab` — 波的干涉**
 
-![_311_WaveLab — WAVE INTERFERENCE](demo/Delphi/Render_Demo/_311_WaveLab/screenshot.jpg)
+![_311_WaveLab — 波的干涉](demo/Delphi/Render_Demo/_311_WaveLab/screenshot.jpg)
 
-**`_312_LifeLab` — LIFE ON A GRID**
+**`_312_LifeLab` — 网格生命游戏**
 
-![_312_LifeLab — LIFE ON A GRID](demo/Delphi/Render_Demo/_312_LifeLab/screenshot.jpg)
+![_312_LifeLab — 网格生命游戏](demo/Delphi/Render_Demo/_312_LifeLab/screenshot.jpg)
 
-**`_313_CircleLab` — SMALLEST ENCLOSING CIRCLE**
+**`_313_CircleLab` — 最小包围圆**
 
-![_313_CircleLab — SMALLEST ENCLOSING CIRCLE](demo/Delphi/Render_Demo/_313_CircleLab/screenshot.jpg)
+![_313_CircleLab — 最小包围圆](demo/Delphi/Render_Demo/_313_CircleLab/screenshot.jpg)
 
-**`_314_KMeansLab` — K MEANS CLUSTERS**
+**`_314_KMeansLab` — K 均值聚类**
 
-![_314_KMeansLab — K MEANS CLUSTERS](demo/Delphi/Render_Demo/_314_KMeansLab/screenshot.jpg)
+![_314_KMeansLab — K 均值聚类](demo/Delphi/Render_Demo/_314_KMeansLab/screenshot.jpg)
 
-**`_315_SortLab` — SORT RACE**
+**`_315_SortLab` — 排序竞赛**
 
-![_315_SortLab — SORT RACE](demo/Delphi/Render_Demo/_315_SortLab/screenshot.jpg)
+![_315_SortLab — 排序竞赛](demo/Delphi/Render_Demo/_315_SortLab/screenshot.jpg)
 
-**`_316_DelaunayLab` — DELAUNAY MESH**
+**`_316_DelaunayLab` — Delaunay 三角网**
 
-![_316_DelaunayLab — DELAUNAY MESH](demo/Delphi/Render_Demo/_316_DelaunayLab/screenshot.jpg)
+![_316_DelaunayLab — Delaunay 三角网](demo/Delphi/Render_Demo/_316_DelaunayLab/screenshot.jpg)
 
-**`_317_HilbertLab` — HILBERT RANGES**
+**`_317_HilbertLab` — 希尔伯特曲线范围**
 
-![_317_HilbertLab — HILBERT RANGES](demo/Delphi/Render_Demo/_317_HilbertLab/screenshot.jpg)
+![_317_HilbertLab — 希尔伯特曲线范围](demo/Delphi/Render_Demo/_317_HilbertLab/screenshot.jpg)
 
-**`_318_ContourLab` — MARCHING SQUARES**
+**`_318_ContourLab` — 移动正方形等值线**
 
-![_318_ContourLab — MARCHING SQUARES](demo/Delphi/Render_Demo/_318_ContourLab/screenshot.jpg)
+![_318_ContourLab — 移动正方形等值线](demo/Delphi/Render_Demo/_318_ContourLab/screenshot.jpg)
 
-**`_319_RaycastLab` — RAYCAST CORRIDOR**
+**`_319_RaycastLab` — 光线投射走廊**
 
-![_319_RaycastLab — RAYCAST CORRIDOR](demo/Delphi/Render_Demo/_319_RaycastLab/screenshot.jpg)
+![_319_RaycastLab — 光线投射走廊](demo/Delphi/Render_Demo/_319_RaycastLab/screenshot.jpg)
 
-**`_320_JuliaLab` — JULIA RASTER**
+**`_320_JuliaLab` — 朱利亚集光栅图**
 
-![_320_JuliaLab — JULIA RASTER](demo/Delphi/Render_Demo/_320_JuliaLab/screenshot.jpg)
+![_320_JuliaLab — 朱利亚集光栅图](demo/Delphi/Render_Demo/_320_JuliaLab/screenshot.jpg)
 
-**`_321_FourierLab` — FOURIER EPICYCLES**
+**`_321_FourierLab` — 傅里叶本轮**
 
-![_321_FourierLab — FOURIER EPICYCLES](demo/Delphi/Render_Demo/_321_FourierLab/screenshot.jpg)
+![_321_FourierLab — 傅里叶本轮](demo/Delphi/Render_Demo/_321_FourierLab/screenshot.jpg)
 
-**`_322_Coord3DLab` — 3D COORDINATE LAB**
+**`_322_Coord3DLab` — 三维坐标实验室**
 
-![_322_Coord3DLab — 3D COORDINATE LAB](demo/Delphi/Render_Demo/_322_Coord3DLab/screenshot.jpg)
+![_322_Coord3DLab — 三维坐标实验室](demo/Delphi/Render_Demo/_322_Coord3DLab/screenshot.jpg)
 
-**`_323_UIWindowLab` — UI Window Lab**
+**`_323_UIWindowLab` — 界面窗口实验室**
 
-![_323_UIWindowLab — UI Window Lab](demo/Delphi/Render_Demo/_323_UIWindowLab/screenshot.jpg)
+![_323_UIWindowLab — 界面窗口实验室](demo/Delphi/Render_Demo/_323_UIWindowLab/screenshot.jpg)
 
-**`_324_UIWidgetLab` — UI Widget Lab**
+**`_324_UIWidgetLab` — 界面控件实验室**
 
-![_324_UIWidgetLab — UI Widget Lab](demo/Delphi/Render_Demo/_324_UIWidgetLab/screenshot.jpg)
-
+![_324_UIWidgetLab — 界面控件实验室](demo/Delphi/Render_Demo/_324_UIWidgetLab/screenshot.jpg)
 
 ### Delphi（FMX / VCL） · CVTool_Demo（78 台）— 计算机视觉算子
 
-**`_601_CvTool_Overview` — CVTOOL capability board**
+**`_601_CvTool_Overview` — CVTool 能力总览板**
 
-![_601_CvTool_Overview — CVTOOL capability board](demo/Delphi/CVTool_Demo/_601_CvTool_Overview/screenshot.jpg)
+![_601_CvTool_Overview — CVTool 能力总览板](demo/Delphi/CVTool_Demo/_601_CvTool_Overview/screenshot.jpg)
 
-**`_602_CvTool_GrayThreshold` — Grey, colour and threshold**
+**`_602_CvTool_GrayThreshold` — 灰度、彩色与阈值**
 
-![_602_CvTool_GrayThreshold — Grey, colour and threshold](demo/Delphi/CVTool_Demo/_602_CvTool_GrayThreshold/screenshot.jpg)
+![_602_CvTool_GrayThreshold — 灰度、彩色与阈值](demo/Delphi/CVTool_Demo/_602_CvTool_GrayThreshold/screenshot.jpg)
 
-**`_603_CvTool_Filters` — Denoise filters**
+**`_603_CvTool_Filters` — 降噪滤波**
 
-![_603_CvTool_Filters — Denoise filters](demo/Delphi/CVTool_Demo/_603_CvTool_Filters/screenshot.jpg)
+![_603_CvTool_Filters — 降噪滤波](demo/Delphi/CVTool_Demo/_603_CvTool_Filters/screenshot.jpg)
 
-**`_604_CvTool_Edges` — Edge operators**
+**`_604_CvTool_Edges` — 边缘算子**
 
-![_604_CvTool_Edges — Edge operators](demo/Delphi/CVTool_Demo/_604_CvTool_Edges/screenshot.jpg)
+![_604_CvTool_Edges — 边缘算子](demo/Delphi/CVTool_Demo/_604_CvTool_Edges/screenshot.jpg)
 
-**`_605_CvTool_Morphology` — Morphology operators**
+**`_605_CvTool_Morphology` — 形态学算子**
 
-![_605_CvTool_Morphology — Morphology operators](demo/Delphi/CVTool_Demo/_605_CvTool_Morphology/screenshot.jpg)
+![_605_CvTool_Morphology — 形态学算子](demo/Delphi/CVTool_Demo/_605_CvTool_Morphology/screenshot.jpg)
 
-**`_606_CvTool_Components` — Components and moments**
+**`_606_CvTool_Components` — 连通域与矩**
 
-![_606_CvTool_Components — Components and moments](demo/Delphi/CVTool_Demo/_606_CvTool_Components/screenshot.jpg)
+![_606_CvTool_Components — 连通域与矩](demo/Delphi/CVTool_Demo/_606_CvTool_Components/screenshot.jpg)
 
-**`_607_CvTool_Geometry` — Resample and warp**
+**`_607_CvTool_Geometry` — 重采样与形变**
 
-![_607_CvTool_Geometry — Resample and warp](demo/Delphi/CVTool_Demo/_607_CvTool_Geometry/screenshot.jpg)
+![_607_CvTool_Geometry — 重采样与形变](demo/Delphi/CVTool_Demo/_607_CvTool_Geometry/screenshot.jpg)
 
-**`_608_CvTool_Corners` — Corner detectors**
+**`_608_CvTool_Corners` — 角点检测器**
 
-![_608_CvTool_Corners — Corner detectors](demo/Delphi/CVTool_Demo/_608_CvTool_Corners/screenshot.jpg)
+![_608_CvTool_Corners — 角点检测器](demo/Delphi/CVTool_Demo/_608_CvTool_Corners/screenshot.jpg)
 
-**`_609_CvTool_Matching` — ORB and BRISK matching**
+**`_609_CvTool_Matching` — ORB 与 BRISK 匹配**
 
-![_609_CvTool_Matching — ORB and BRISK matching](demo/Delphi/CVTool_Demo/_609_CvTool_Matching/screenshot.jpg)
+![_609_CvTool_Matching — ORB 与 BRISK 匹配](demo/Delphi/CVTool_Demo/_609_CvTool_Matching/screenshot.jpg)
 
-**`_610_CvTool_SiftSurf` — SIFT and SURF**
+**`_610_CvTool_SiftSurf` — SIFT 与 SURF**
 
-![_610_CvTool_SiftSurf — SIFT and SURF](demo/Delphi/CVTool_Demo/_610_CvTool_SiftSurf/screenshot.jpg)
+![_610_CvTool_SiftSurf — SIFT 与 SURF](demo/Delphi/CVTool_Demo/_610_CvTool_SiftSurf/screenshot.jpg)
 
-**`_611_CvTool_Hough` — Hough circles**
+**`_611_CvTool_Hough` — 霍夫圆检测**
 
-![_611_CvTool_Hough — Hough circles](demo/Delphi/CVTool_Demo/_611_CvTool_Hough/screenshot.jpg)
+![_611_CvTool_Hough — 霍夫圆检测](demo/Delphi/CVTool_Demo/_611_CvTool_Hough/screenshot.jpg)
 
-**`_612_CvTool_TemplateMatch` — Template matching**
+**`_612_CvTool_TemplateMatch` — 模板匹配**
 
-![_612_CvTool_TemplateMatch — Template matching](demo/Delphi/CVTool_Demo/_612_CvTool_TemplateMatch/screenshot.jpg)
+![_612_CvTool_TemplateMatch — 模板匹配](demo/Delphi/CVTool_Demo/_612_CvTool_TemplateMatch/screenshot.jpg)
 
-**`_613_CvTool_Codes` — QR and EAN-13**
+**`_613_CvTool_Codes` — 二维码与 EAN-13 条码**
 
-![_613_CvTool_Codes — QR and EAN-13](demo/Delphi/CVTool_Demo/_613_CvTool_Codes/screenshot.jpg)
+![_613_CvTool_Codes — 二维码与 EAN-13 条码](demo/Delphi/CVTool_Demo/_613_CvTool_Codes/screenshot.jpg)
 
-**`_614_CvTool_InpaintClahe` — Inpaint and CLAHE**
+**`_614_CvTool_InpaintClahe` — 图像修复与 CLAHE**
 
-![_614_CvTool_InpaintClahe — Inpaint and CLAHE](demo/Delphi/CVTool_Demo/_614_CvTool_InpaintClahe/screenshot.jpg)
+![_614_CvTool_InpaintClahe — 图像修复与 CLAHE](demo/Delphi/CVTool_Demo/_614_CvTool_InpaintClahe/screenshot.jpg)
 
-**`_615_CvTool_MserBlobHog` — MSER, blobs and HOG**
+**`_615_CvTool_MserBlobHog` — MSER、斑点与 HOG**
 
-![_615_CvTool_MserBlobHog — MSER, blobs and HOG](demo/Delphi/CVTool_Demo/_615_CvTool_MserBlobHog/screenshot.jpg)
+![_615_CvTool_MserBlobHog — MSER、斑点与 HOG](demo/Delphi/CVTool_Demo/_615_CvTool_MserBlobHog/screenshot.jpg)
 
-**`_616_CvTool_Pipeline` — One pipeline, end to end**
+**`_616_CvTool_Pipeline` — 一条端到端流水线**
 
-![_616_CvTool_Pipeline — One pipeline, end to end](demo/Delphi/CVTool_Demo/_616_CvTool_Pipeline/screenshot.jpg)
+![_616_CvTool_Pipeline — 一条端到端流水线](demo/Delphi/CVTool_Demo/_616_CvTool_Pipeline/screenshot.jpg)
 
-**`_617_CvTool_Invariants` — Invariants and exactness**
+**`_617_CvTool_Invariants` — 不变量与精确性**
 
-![_617_CvTool_Invariants — Invariants and exactness](demo/Delphi/CVTool_Demo/_617_CvTool_Invariants/screenshot.jpg)
+![_617_CvTool_Invariants — 不变量与精确性](demo/Delphi/CVTool_Demo/_617_CvTool_Invariants/screenshot.jpg)
 
-**`_618_CvTool_Resample` — Resampling: kernels, aliasing, pyramids**
+**`_618_CvTool_Resample` — 重采样：核函数、混叠与金字塔**
 
-![_618_CvTool_Resample — Resampling: kernels, aliasing, pyramids](demo/Delphi/CVTool_Demo/_618_CvTool_Resample/screenshot.jpg)
+![_618_CvTool_Resample — 重采样：核函数、混叠与金字塔](demo/Delphi/CVTool_Demo/_618_CvTool_Resample/screenshot.jpg)
 
-**`_619_CvTool_BinaryDesc` — Binary descriptors: Brisk and Orb**
+**`_619_CvTool_BinaryDesc` — 二值描述子：BRISK 与 ORB**
 
-![_619_CvTool_BinaryDesc — Binary descriptors: Brisk and Orb](demo/Delphi/CVTool_Demo/_619_CvTool_BinaryDesc/screenshot.jpg)
+![_619_CvTool_BinaryDesc — 二值描述子：BRISK 与 ORB](demo/Delphi/CVTool_Demo/_619_CvTool_BinaryDesc/screenshot.jpg)
 
-**`_620_CvTool_ColorRange` — Colour spaces and range masks**
+**`_620_CvTool_ColorRange` — 色彩空间与范围掩码**
 
-![_620_CvTool_ColorRange — Colour spaces and range masks](demo/Delphi/CVTool_Demo/_620_CvTool_ColorRange/screenshot.jpg)
+![_620_CvTool_ColorRange — 色彩空间与范围掩码](demo/Delphi/CVTool_Demo/_620_CvTool_ColorRange/screenshot.jpg)
 
-**`_621_CvTool_Arithmetic` — Pixel arithmetic, LUT, normalise**
+**`_621_CvTool_Arithmetic` — 像素算术、查找表与归一化**
 
-![_621_CvTool_Arithmetic — Pixel arithmetic, LUT, normalise](demo/Delphi/CVTool_Demo/_621_CvTool_Arithmetic/screenshot.jpg)
+![_621_CvTool_Arithmetic — 像素算术、查找表与归一化](demo/Delphi/CVTool_Demo/_621_CvTool_Arithmetic/screenshot.jpg)
 
-**`_622_CvTool_Border` — Border extrapolation and polar warp**
+**`_622_CvTool_Border` — 边界外推与极坐标形变**
 
-![_622_CvTool_Border — Border extrapolation and polar warp](demo/Delphi/CVTool_Demo/_622_CvTool_Border/screenshot.jpg)
+![_622_CvTool_Border — 边界外推与极坐标形变](demo/Delphi/CVTool_Demo/_622_CvTool_Border/screenshot.jpg)
 
-**`_623_CvTool_Contours` — Contours, hulls and shape matching**
+**`_623_CvTool_Contours` — 轮廓、凸包与形状匹配**
 
-![_623_CvTool_Contours — Contours, hulls and shape matching](demo/Delphi/CVTool_Demo/_623_CvTool_Contours/screenshot.jpg)
+![_623_CvTool_Contours — 轮廓、凸包与形状匹配](demo/Delphi/CVTool_Demo/_623_CvTool_Contours/screenshot.jpg)
 
-**`_624_CvTool_ShapeFit` — Fitting geometry to contours**
+**`_624_CvTool_ShapeFit` — 轮廓几何拟合**
 
-![_624_CvTool_ShapeFit — Fitting geometry to contours](demo/Delphi/CVTool_Demo/_624_CvTool_ShapeFit/screenshot.jpg)
+![_624_CvTool_ShapeFit — 轮廓几何拟合](demo/Delphi/CVTool_Demo/_624_CvTool_ShapeFit/screenshot.jpg)
 
-**`_625_CvTool_Histogram` — Histograms, statistics, reductions**
+**`_625_CvTool_Histogram` — 直方图、统计与归约**
 
-![_625_CvTool_Histogram — Histograms, statistics, reductions](demo/Delphi/CVTool_Demo/_625_CvTool_Histogram/screenshot.jpg)
+![_625_CvTool_Histogram — 直方图、统计与归约](demo/Delphi/CVTool_Demo/_625_CvTool_Histogram/screenshot.jpg)
 
-**`_626_CvTool_Segment` — Flood fill, k-means, watershed, grabcut**
+**`_626_CvTool_Segment` — 漫水填充、K 均值、分水岭与 GrabCut**
 
-![_626_CvTool_Segment — Flood fill, k-means, watershed, grabcut](demo/Delphi/CVTool_Demo/_626_CvTool_Segment/screenshot.jpg)
+![_626_CvTool_Segment — 漫水填充、K 均值、分水岭与 GrabCut](demo/Delphi/CVTool_Demo/_626_CvTool_Segment/screenshot.jpg)
 
-**`_627_CvTool_GeometryOps` — Flip, transpose, rotate, concat, subpix**
+**`_627_CvTool_GeometryOps` — 翻转、转置、旋转、拼接与亚像素**
 
-![_627_CvTool_GeometryOps — Flip, transpose, rotate, concat, subpix](demo/Delphi/CVTool_Demo/_627_CvTool_GeometryOps/screenshot.jpg)
+![_627_CvTool_GeometryOps — 翻转、转置、旋转、拼接与亚像素](demo/Delphi/CVTool_Demo/_627_CvTool_GeometryOps/screenshot.jpg)
 
-**`_628_CvTool_Filters2D` — Custom kernels, separable, variance, gabor**
+**`_628_CvTool_Filters2D` — 自定义核、可分离滤波、方差滤波与 Gabor**
 
-![_628_CvTool_Filters2D — Custom kernels, separable, variance, gabor](demo/Delphi/CVTool_Demo/_628_CvTool_Filters2D/screenshot.jpg)
+![_628_CvTool_Filters2D — 自定义核、可分离滤波、方差滤波与 Gabor](demo/Delphi/CVTool_Demo/_628_CvTool_Filters2D/screenshot.jpg)
 
-**`_629_CvTool_Motion3D` — Phase correlate, optical flow, homography, projection**
+**`_629_CvTool_Motion3D` — 相位相关、光流、单应与投影**
 
-![_629_CvTool_Motion3D — Phase correlate, optical flow, homography, projection](demo/Delphi/CVTool_Demo/_629_CvTool_Motion3D/screenshot.jpg)
+![_629_CvTool_Motion3D — 相位相关、光流、单应与投影](demo/Delphi/CVTool_Demo/_629_CvTool_Motion3D/screenshot.jpg)
 
-**`_630_CvTool_PhotoColor` — Otsu, Hough lines, seamless clone, HLS**
+**`_630_CvTool_PhotoColor` — 大津阈值、霍夫直线、无缝克隆与 HLS**
 
-![_630_CvTool_PhotoColor — Otsu, Hough lines, seamless clone, HLS](demo/Delphi/CVTool_Demo/_630_CvTool_PhotoColor/screenshot.jpg)
+![_630_CvTool_PhotoColor — 大津阈值、霍夫直线、无缝克隆与 HLS](demo/Delphi/CVTool_Demo/_630_CvTool_PhotoColor/screenshot.jpg)
 
-**`_631_CvTool_ChannelsAlg` — Channels and linear algebra**
+**`_631_CvTool_ChannelsAlg` — 通道与线性代数**
 
-![_631_CvTool_ChannelsAlg — Channels and linear algebra](demo/Delphi/CVTool_Demo/_631_CvTool_ChannelsAlg/screenshot.jpg)
+![_631_CvTool_ChannelsAlg — 通道与线性代数](demo/Delphi/CVTool_Demo/_631_CvTool_ChannelsAlg/screenshot.jpg)
 
-**`_632_CvTool_DerivModes` — Derivative kernels, threshold modes, undistortion**
+**`_632_CvTool_DerivModes` — 导数核、阈值模式与去畸变**
 
-![_632_CvTool_DerivModes — Derivative kernels, threshold modes, undistortion](demo/Delphi/CVTool_Demo/_632_CvTool_DerivModes/screenshot.jpg)
+![_632_CvTool_DerivModes — 导数核、阈值模式与去畸变](demo/Delphi/CVTool_Demo/_632_CvTool_DerivModes/screenshot.jpg)
 
-**`_633_CvTool_Pyramid` — Gaussian pyramid, exactly**
+**`_633_CvTool_Pyramid` — 高斯金字塔的精确重建**
 
-![_633_CvTool_Pyramid — Gaussian pyramid, exactly](demo/Delphi/CVTool_Demo/_633_CvTool_Pyramid/screenshot.jpg)
+![_633_CvTool_Pyramid — 高斯金字塔的精确重建](demo/Delphi/CVTool_Demo/_633_CvTool_Pyramid/screenshot.jpg)
 
-**`_634_CvTool_Clahe` — CLAHE, tile by tile**
+**`_634_CvTool_Clahe` — 逐块 CLAHE**
 
-![_634_CvTool_Clahe — CLAHE, tile by tile](demo/Delphi/CVTool_Demo/_634_CvTool_Clahe/screenshot.jpg)
+![_634_CvTool_Clahe — 逐块 CLAHE](demo/Delphi/CVTool_Demo/_634_CvTool_Clahe/screenshot.jpg)
 
-**`_635_CvTool_FloodFill` — Flood fill, by the rules**
+**`_635_CvTool_FloodFill` — 按规则漫水填充**
 
-![_635_CvTool_FloodFill — Flood fill, by the rules](demo/Delphi/CVTool_Demo/_635_CvTool_FloodFill/screenshot.jpg)
+![_635_CvTool_FloodFill — 按规则漫水填充](demo/Delphi/CVTool_Demo/_635_CvTool_FloodFill/screenshot.jpg)
 
-**`_636_CvTool_GrabCut` — GrabCut convergence**
+**`_636_CvTool_GrabCut` — GrabCut 收敛性**
 
-![_636_CvTool_GrabCut — GrabCut convergence](demo/Delphi/CVTool_Demo/_636_CvTool_GrabCut/screenshot.jpg)
+![_636_CvTool_GrabCut — GrabCut 收敛性](demo/Delphi/CVTool_Demo/_636_CvTool_GrabCut/screenshot.jpg)
 
-**`_637_CvTool_Bilateral` — Bilateral, knob by knob**
+**`_637_CvTool_Bilateral` — 双边滤波参数逐项调校**
 
-![_637_CvTool_Bilateral — Bilateral, knob by knob](demo/Delphi/CVTool_Demo/_637_CvTool_Bilateral/screenshot.jpg)
+![_637_CvTool_Bilateral — 双边滤波参数逐项调校](demo/Delphi/CVTool_Demo/_637_CvTool_Bilateral/screenshot.jpg)
 
-**`_638_CvTool_HoughGrid` — Hough accumulator resolution**
+**`_638_CvTool_HoughGrid` — 霍夫累加器分辨率**
 
-![_638_CvTool_HoughGrid — Hough accumulator resolution](demo/Delphi/CVTool_Demo/_638_CvTool_HoughGrid/screenshot.jpg)
+![_638_CvTool_HoughGrid — 霍夫累加器分辨率](demo/Delphi/CVTool_Demo/_638_CvTool_HoughGrid/screenshot.jpg)
 
-**`_639_CvTool_CannyParams` — Canny: aperture, hysteresis, L1 or L2**
+**`_639_CvTool_CannyParams` — Canny：孔径、滞后阈值、L1 或 L2**
 
-![_639_CvTool_CannyParams — Canny: aperture, hysteresis, L1 or L2](demo/Delphi/CVTool_Demo/_639_CvTool_CannyParams/screenshot.jpg)
+![_639_CvTool_CannyParams — Canny：孔径、滞后阈值、L1 或 L2](demo/Delphi/CVTool_Demo/_639_CvTool_CannyParams/screenshot.jpg)
 
-**`_640_CvTool_KMeans` — K-means quantization: how many levels?**
+**`_640_CvTool_KMeans` — K 均值量化：分多少级？**
 
-![_640_CvTool_KMeans — K-means quantization: how many levels?](demo/Delphi/CVTool_Demo/_640_CvTool_KMeans/screenshot.jpg)
+![_640_CvTool_KMeans — K 均值量化：分多少级？](demo/Delphi/CVTool_Demo/_640_CvTool_KMeans/screenshot.jpg)
 
-**`_641_CvTool_Watershed` — Watershed: markers decide the basins**
+**`_641_CvTool_Watershed` — 分水岭：标记决定分水盆地**
 
-![_641_CvTool_Watershed — Watershed: markers decide the basins](demo/Delphi/CVTool_Demo/_641_CvTool_Watershed/screenshot.jpg)
+![_641_CvTool_Watershed — 分水岭：标记决定分水盆地](demo/Delphi/CVTool_Demo/_641_CvTool_Watershed/screenshot.jpg)
 
-**`_642_CvTool_HuMatch` — Hu moments: rotate, scale, match**
+**`_642_CvTool_HuMatch` — Hu 矩：旋转、缩放与匹配**
 
-![_642_CvTool_HuMatch — Hu moments: rotate, scale, match](demo/Delphi/CVTool_Demo/_642_CvTool_HuMatch/screenshot.jpg)
+![_642_CvTool_HuMatch — Hu 矩：旋转、缩放与匹配](demo/Delphi/CVTool_Demo/_642_CvTool_HuMatch/screenshot.jpg)
 
-**`_643_CvTool_Surf` — SURF: threshold, octaves and invariance**
+**`_643_CvTool_Surf` — SURF：阈值、组数与不变性**
 
-![_643_CvTool_Surf — SURF: threshold, octaves and invariance](demo/Delphi/CVTool_Demo/_643_CvTool_Surf/screenshot.jpg)
+![_643_CvTool_Surf — SURF：阈值、组数与不变性](demo/Delphi/CVTool_Demo/_643_CvTool_Surf/screenshot.jpg)
 
-**`_644_CvTool_Inpaint` — Inpaint: radius, hole width and method**
+**`_644_CvTool_Inpaint` — 图像修复：半径、孔宽与方法**
 
-![_644_CvTool_Inpaint — Inpaint: radius, hole width and method](demo/Delphi/CVTool_Demo/_644_CvTool_Inpaint/screenshot.jpg)
+![_644_CvTool_Inpaint — 图像修复：半径、孔宽与方法](demo/Delphi/CVTool_Demo/_644_CvTool_Inpaint/screenshot.jpg)
 
-**`_645_CvTool_QrRobust` — QR: blur, scale, quiet zone, noise**
+**`_645_CvTool_QrRobust` — 二维码：模糊、缩放、静区与噪声**
 
-![_645_CvTool_QrRobust — QR: blur, scale, quiet zone, noise](demo/Delphi/CVTool_Demo/_645_CvTool_QrRobust/screenshot.jpg)
+![_645_CvTool_QrRobust — 二维码：模糊、缩放、静区与噪声](demo/Delphi/CVTool_Demo/_645_CvTool_QrRobust/screenshot.jpg)
 
-**`_646_CvTool_BarcodeWalls` — Barcode: module width, rows, blur, tilt**
+**`_646_CvTool_BarcodeWalls` — 条码：模块宽度、行数、模糊与倾斜**
 
-![_646_CvTool_BarcodeWalls — Barcode: module width, rows, blur, tilt](demo/Delphi/CVTool_Demo/_646_CvTool_BarcodeWalls/screenshot.jpg)
+![_646_CvTool_BarcodeWalls — 条码：模块宽度、行数、模糊与倾斜](demo/Delphi/CVTool_Demo/_646_CvTool_BarcodeWalls/screenshot.jpg)
 
-**`_647_CvTool_HogGrid` — HOG: cell, block stride, bins**
+**`_647_CvTool_HogGrid` — HOG：单元格、块步长与方向区间数**
 
-![_647_CvTool_HogGrid — HOG: cell, block stride, bins](demo/Delphi/CVTool_Demo/_647_CvTool_HogGrid/screenshot.jpg)
+![_647_CvTool_HogGrid — HOG：单元格、块步长与方向区间数](demo/Delphi/CVTool_Demo/_647_CvTool_HogGrid/screenshot.jpg)
 
-**`_648_CvTool_FlowParams` — Optical flow: window, levels, threshold**
+**`_648_CvTool_FlowParams` — 光流：窗口、层数与阈值**
 
-![_648_CvTool_FlowParams — Optical flow: window, levels, threshold](demo/Delphi/CVTool_Demo/_648_CvTool_FlowParams/screenshot.jpg)
+![_648_CvTool_FlowParams — 光流：窗口、层数与阈值](demo/Delphi/CVTool_Demo/_648_CvTool_FlowParams/screenshot.jpg)
 
-**`_649_CvTool_ThresholdModes` — Threshold: level, auto, polarity**
+**`_649_CvTool_ThresholdModes` — 阈值：阈值、自动与极性**
 
-![_649_CvTool_ThresholdModes — Threshold: level, auto, polarity](demo/Delphi/CVTool_Demo/_649_CvTool_ThresholdModes/screenshot.jpg)
+![_649_CvTool_ThresholdModes — 阈值：阈值、自动与极性](demo/Delphi/CVTool_Demo/_649_CvTool_ThresholdModes/screenshot.jpg)
 
-**`_650_CvTool_MorphShapes` — Morphology: shape, size, iteration**
+**`_650_CvTool_MorphShapes` — 形态学：形状、尺寸与迭代次数**
 
-![_650_CvTool_MorphShapes — Morphology: shape, size, iteration](demo/Delphi/CVTool_Demo/_650_CvTool_MorphShapes/screenshot.jpg)
+![_650_CvTool_MorphShapes — 形态学：形状、尺寸与迭代次数](demo/Delphi/CVTool_Demo/_650_CvTool_MorphShapes/screenshot.jpg)
 
-**`_651_CvTool_ComponentLabels` — Components: connectivity, area, stats**
+**`_651_CvTool_ComponentLabels` — 连通域：连通性、面积与统计**
 
-![_651_CvTool_ComponentLabels — Components: connectivity, area, stats](demo/Delphi/CVTool_Demo/_651_CvTool_ComponentLabels/screenshot.jpg)
+![_651_CvTool_ComponentLabels — 连通域：连通性、面积与统计](demo/Delphi/CVTool_Demo/_651_CvTool_ComponentLabels/screenshot.jpg)
 
-**`_652_CvTool_HoughBins` — Hough: rho step, theta step, votes**
+**`_652_CvTool_HoughBins` — 霍夫变换：ρ 步长、θ 步长与票数**
 
-![_652_CvTool_HoughBins — Hough: rho step, theta step, votes](demo/Delphi/CVTool_Demo/_652_CvTool_HoughBins/screenshot.jpg)
+![_652_CvTool_HoughBins — 霍夫变换：ρ 步长、θ 步长与票数](demo/Delphi/CVTool_Demo/_652_CvTool_HoughBins/screenshot.jpg)
 
-**`_653_CvTool_ResizeMethods` — Resize: nearest, linear, area, cubic**
+**`_653_CvTool_ResizeMethods` — 缩放：最近邻、线性、区域与三次插值**
 
-![_653_CvTool_ResizeMethods — Resize: nearest, linear, area, cubic](demo/Delphi/CVTool_Demo/_653_CvTool_ResizeMethods/screenshot.jpg)
+![_653_CvTool_ResizeMethods — 缩放：最近邻、线性、区域与三次插值](demo/Delphi/CVTool_Demo/_653_CvTool_ResizeMethods/screenshot.jpg)
 
-**`_654_CvTool_BlurKernels` — Blur: box, gaussian, median, bilateral**
+**`_654_CvTool_BlurKernels` — 模糊：方框、高斯、中值与双边**
 
-![_654_CvTool_BlurKernels — Blur: box, gaussian, median, bilateral](demo/Delphi/CVTool_Demo/_654_CvTool_BlurKernels/screenshot.jpg)
+![_654_CvTool_BlurKernels — 模糊：方框、高斯、中值与双边](demo/Delphi/CVTool_Demo/_654_CvTool_BlurKernels/screenshot.jpg)
 
-**`_655_CvTool_RemapWarp` — Remap vs warpAffine**
+**`_655_CvTool_RemapWarp` — 重映射与仿射变换对比**
 
-![_655_CvTool_RemapWarp — Remap vs warpAffine](demo/Delphi/CVTool_Demo/_655_CvTool_RemapWarp/screenshot.jpg)
+![_655_CvTool_RemapWarp — 重映射与仿射变换对比](demo/Delphi/CVTool_Demo/_655_CvTool_RemapWarp/screenshot.jpg)
 
-**`_656_CvTool_DistanceFields` — Distance: L1, L2 and chamfer**
+**`_656_CvTool_DistanceFields` — 距离变换：L1、L2 与倒角距离**
 
-![_656_CvTool_DistanceFields — Distance: L1, L2 and chamfer](demo/Delphi/CVTool_Demo/_656_CvTool_DistanceFields/screenshot.jpg)
+![_656_CvTool_DistanceFields — 距离变换：L1、L2 与倒角距离](demo/Delphi/CVTool_Demo/_656_CvTool_DistanceFields/screenshot.jpg)
 
-**`_657_CvTool_ChannelPlanes` — Channels: split, merge, alpha**
+**`_657_CvTool_ChannelPlanes` — 通道：分离、合并与透明通道**
 
-![_657_CvTool_ChannelPlanes — Channels: split, merge, alpha](demo/Delphi/CVTool_Demo/_657_CvTool_ChannelPlanes/screenshot.jpg)
+![_657_CvTool_ChannelPlanes — 通道：分离、合并与透明通道](demo/Delphi/CVTool_Demo/_657_CvTool_ChannelPlanes/screenshot.jpg)
 
-**`_658_CvTool_AffineFit` — Affine and perspective fit**
+**`_658_CvTool_AffineFit` — 仿射与透视拟合**
 
-![_658_CvTool_AffineFit — Affine and perspective fit](demo/Delphi/CVTool_Demo/_658_CvTool_AffineFit/screenshot.jpg)
+![_658_CvTool_AffineFit — 仿射与透视拟合](demo/Delphi/CVTool_Demo/_658_CvTool_AffineFit/screenshot.jpg)
 
-**`_659_CvTool_FilterExtra` — Separable, squared box, Gabor**
+**`_659_CvTool_FilterExtra` — 可分离滤波、平方方框与 Gabor**
 
-![_659_CvTool_FilterExtra — Separable, squared box, Gabor](demo/Delphi/CVTool_Demo/_659_CvTool_FilterExtra/screenshot.jpg)
+![_659_CvTool_FilterExtra — 可分离滤波、平方方框与 Gabor](demo/Delphi/CVTool_Demo/_659_CvTool_FilterExtra/screenshot.jpg)
 
-**`_660_CvTool_PolarShift` — Polar: rotation becomes a shift**
+**`_660_CvTool_PolarShift` — 极坐标：旋转化为平移**
 
-![_660_CvTool_PolarShift — Polar: rotation becomes a shift](demo/Delphi/CVTool_Demo/_660_CvTool_PolarShift/screenshot.jpg)
+![_660_CvTool_PolarShift — 极坐标：旋转化为平移](demo/Delphi/CVTool_Demo/_660_CvTool_PolarShift/screenshot.jpg)
 
-**`_661_CvTool_Accumulators` — Accumulate, reduce, sort**
+**`_661_CvTool_Accumulators` — 累加、归约与排序**
 
-![_661_CvTool_Accumulators — Accumulate, reduce, sort](demo/Delphi/CVTool_Demo/_661_CvTool_Accumulators/screenshot.jpg)
+![_661_CvTool_Accumulators — 累加、归约与排序](demo/Delphi/CVTool_Demo/_661_CvTool_Accumulators/screenshot.jpg)
 
-**`_662_CvTool_ShapeMetric` — MatchShapes: what it ignores**
+**`_662_CvTool_ShapeMetric` — 形状匹配：它忽略了什么**
 
-![_662_CvTool_ShapeMetric — MatchShapes: what it ignores](demo/Delphi/CVTool_Demo/_662_CvTool_ShapeMetric/screenshot.jpg)
+![_662_CvTool_ShapeMetric — 形状匹配：它忽略了什么](demo/Delphi/CVTool_Demo/_662_CvTool_ShapeMetric/screenshot.jpg)
 
-**`_663_CvTool_GreyMorph` — Grey morphology: the probe wins**
+**`_663_CvTool_GreyMorph` — 灰度形态学：探针胜出**
 
-![_663_CvTool_GreyMorph — Grey morphology: the probe wins](demo/Delphi/CVTool_Demo/_663_CvTool_GreyMorph/screenshot.jpg)
+![_663_CvTool_GreyMorph — 灰度形态学：探针胜出](demo/Delphi/CVTool_Demo/_663_CvTool_GreyMorph/screenshot.jpg)
 
-**`_664_CvTool_ColorSpaces` — Colour spaces: HSV, HLS, back**
+**`_664_CvTool_ColorSpaces` — 色彩空间：HSV、HLS 与转回原空间**
 
-![_664_CvTool_ColorSpaces — Colour spaces: HSV, HLS, back](demo/Delphi/CVTool_Demo/_664_CvTool_ColorSpaces/screenshot.jpg)
+![_664_CvTool_ColorSpaces — 色彩空间：HSV、HLS 与转回原空间](demo/Delphi/CVTool_Demo/_664_CvTool_ColorSpaces/screenshot.jpg)
 
-**`_665_CvTool_PyramidRecon` — Pyramids: what Laplacian puts back**
+**`_665_CvTool_PyramidRecon` — 金字塔：拉普拉斯还原了什么**
 
-![_665_CvTool_PyramidRecon — Pyramids: what Laplacian puts back](demo/Delphi/CVTool_Demo/_665_CvTool_PyramidRecon/screenshot.jpg)
+![_665_CvTool_PyramidRecon — 金字塔：拉普拉斯还原了什么](demo/Delphi/CVTool_Demo/_665_CvTool_PyramidRecon/screenshot.jpg)
 
-**`_666_CvTool_MomentOrientation` — Moments: which way the blob points**
+**`_666_CvTool_MomentOrientation` — 矩：斑块朝向哪里**
 
-![_666_CvTool_MomentOrientation — Moments: which way the blob points](demo/Delphi/CVTool_Demo/_666_CvTool_MomentOrientation/screenshot.jpg)
+![_666_CvTool_MomentOrientation — 矩：斑块朝向哪里](demo/Delphi/CVTool_Demo/_666_CvTool_MomentOrientation/screenshot.jpg)
 
-**`_667_CvTool_TransformAlgebra` — Affine algebra: order, pivot, inverse**
+**`_667_CvTool_TransformAlgebra` — 仿射代数：顺序、基准点与逆变换**
 
-![_667_CvTool_TransformAlgebra — Affine algebra: order, pivot, inverse](demo/Delphi/CVTool_Demo/_667_CvTool_TransformAlgebra/screenshot.jpg)
+![_667_CvTool_TransformAlgebra — 仿射代数：顺序、基准点与逆变换](demo/Delphi/CVTool_Demo/_667_CvTool_TransformAlgebra/screenshot.jpg)
 
-**`_668_CvTool_StatsNorms` — Statistics: norms, ties, 64 bit sums**
+**`_668_CvTool_StatsNorms` — 统计：范数、并列与 64 位求和**
 
-![_668_CvTool_StatsNorms — Statistics: norms, ties, 64 bit sums](demo/Delphi/CVTool_Demo/_668_CvTool_StatsNorms/screenshot.jpg)
+![_668_CvTool_StatsNorms — 统计：范数、并列与 64 位求和](demo/Delphi/CVTool_Demo/_668_CvTool_StatsNorms/screenshot.jpg)
 
-**`_669_CvTool_NormalizeModes` — Normalize: Alpha, Beta and four norms**
+**`_669_CvTool_NormalizeModes` — 归一化：Alpha、Beta 与四种范数**
 
-![_669_CvTool_NormalizeModes — Normalize: Alpha, Beta and four norms](demo/Delphi/CVTool_Demo/_669_CvTool_NormalizeModes/screenshot.jpg)
+![_669_CvTool_NormalizeModes — 归一化：Alpha、Beta 与四种范数](demo/Delphi/CVTool_Demo/_669_CvTool_NormalizeModes/screenshot.jpg)
 
-**`_670_CvTool_BlobFilters` — Blobs: threshold, area, circularity**
+**`_670_CvTool_BlobFilters` — 斑点：阈值、面积与圆度**
 
-![_670_CvTool_BlobFilters — Blobs: threshold, area, circularity](demo/Delphi/CVTool_Demo/_670_CvTool_BlobFilters/screenshot.jpg)
+![_670_CvTool_BlobFilters — 斑点：阈值、面积与圆度](demo/Delphi/CVTool_Demo/_670_CvTool_BlobFilters/screenshot.jpg)
 
-**`_671_CvTool_MserScale` — MSER: delta, variation, both polarities**
+**`_671_CvTool_MserScale` — MSER：delta、变化量与双极性**
 
-![_671_CvTool_MserScale — MSER: delta, variation, both polarities](demo/Delphi/CVTool_Demo/_671_CvTool_MserScale/screenshot.jpg)
+![_671_CvTool_MserScale — MSER：delta、变化量与双极性](demo/Delphi/CVTool_Demo/_671_CvTool_MserScale/screenshot.jpg)
 
-**`_672_CvTool_TemplateAlgebra` — Template match: six methods, one peak**
+**`_672_CvTool_TemplateAlgebra` — 模板匹配：六种方法，一个峰值**
 
-![_672_CvTool_TemplateAlgebra — Template match: six methods, one peak](demo/Delphi/CVTool_Demo/_672_CvTool_TemplateAlgebra/screenshot.jpg)
+![_672_CvTool_TemplateAlgebra — 模板匹配：六种方法，一个峰值](demo/Delphi/CVTool_Demo/_672_CvTool_TemplateAlgebra/screenshot.jpg)
 
-**`_673_CvTool_SvdRank` — PCA and SVD: rank, energy, conditioning**
+**`_673_CvTool_SvdRank` — PCA 与 SVD：秩、能量与条件数**
 
-![_673_CvTool_SvdRank — PCA and SVD: rank, energy, conditioning](demo/Delphi/CVTool_Demo/_673_CvTool_SvdRank/screenshot.jpg)
+![_673_CvTool_SvdRank — PCA 与 SVD：秩、能量与条件数](demo/Delphi/CVTool_Demo/_673_CvTool_SvdRank/screenshot.jpg)
 
-**`_674_CvTool_HomographyFit` — Homography: four points, outliers, degenerate sets**
+**`_674_CvTool_HomographyFit` — 单应估计：四点、外点与退化情形**
 
-![_674_CvTool_HomographyFit — Homography: four points, outliers, degenerate sets](demo/Delphi/CVTool_Demo/_674_CvTool_HomographyFit/screenshot.jpg)
+![_674_CvTool_HomographyFit — 单应估计：四点、外点与退化情形](demo/Delphi/CVTool_Demo/_674_CvTool_HomographyFit/screenshot.jpg)
 
-**`_675_CvTool_CameraModel` — Camera model: Rodrigues, project, undistort**
+**`_675_CvTool_CameraModel` — 相机模型：罗德里格斯、投影与去畸变**
 
-![_675_CvTool_CameraModel — Camera model: Rodrigues, project, undistort](demo/Delphi/CVTool_Demo/_675_CvTool_CameraModel/screenshot.jpg)
+![_675_CvTool_CameraModel — 相机模型：罗德里格斯、投影与去畸变](demo/Delphi/CVTool_Demo/_675_CvTool_CameraModel/screenshot.jpg)
 
-**`_676_CvTool_SiftScale` — SIFT: scale, orientation, descriptor**
+**`_676_CvTool_SiftScale` — SIFT：尺度、方向与描述子**
 
-![_676_CvTool_SiftScale — SIFT: scale, orientation, descriptor](demo/Delphi/CVTool_Demo/_676_CvTool_SiftScale/screenshot.jpg)
+![_676_CvTool_SiftScale — SIFT：尺度、方向与描述子](demo/Delphi/CVTool_Demo/_676_CvTool_SiftScale/screenshot.jpg)
 
-**`_677_CvTool_FastArc` — FAST: the arc, the gate, the suppression**
+**`_677_CvTool_FastArc` — FAST：圆弧、门限与非极大抑制**
 
-![_677_CvTool_FastArc — FAST: the arc, the gate, the suppression](demo/Delphi/CVTool_Demo/_677_CvTool_FastArc/screenshot.jpg)
+![_677_CvTool_FastArc — FAST：圆弧、门限与非极大抑制](demo/Delphi/CVTool_Demo/_677_CvTool_FastArc/screenshot.jpg)
 
-**`_678_CvTool_FlipAxis` — Flip and transpose: mirrors, axes, handedness**
+**`_678_CvTool_FlipAxis` — 翻转与转置：镜像、坐标轴与手性**
 
-![_678_CvTool_FlipAxis — Flip and transpose: mirrors, axes, handedness](demo/Delphi/CVTool_Demo/_678_CvTool_FlipAxis/screenshot.jpg)
-
+![_678_CvTool_FlipAxis — 翻转与转置：镜像、坐标轴与手性](demo/Delphi/CVTool_Demo/_678_CvTool_FlipAxis/screenshot.jpg)
 
 ### Delphi（FMX / VCL） · Chart_Demo（17 台）— 图表族
 
-**`_280_Chart_Overview` — Overview**
+**`_280_Chart_Overview` — 总览**
 
-![_280_Chart_Overview — Overview](demo/Delphi/Chart_Demo/_280_Chart_Overview/screenshot.jpg)
+![_280_Chart_Overview — 总览](demo/Delphi/Chart_Demo/_280_Chart_Overview/screenshot.jpg)
 
-**`_281_Chart_Trends` — Trends, gaps and stacking**
+**`_281_Chart_Trends` — 趋势、缺失与堆叠**
 
-![_281_Chart_Trends — Trends, gaps and stacking](demo/Delphi/Chart_Demo/_281_Chart_Trends/screenshot.jpg)
+![_281_Chart_Trends — 趋势、缺失与堆叠](demo/Delphi/Chart_Demo/_281_Chart_Trends/screenshot.jpg)
 
-**`_282_Chart_Distribution` — Distribution and uncertainty**
+**`_282_Chart_Distribution` — 分布与不确定性**
 
-![_282_Chart_Distribution — Distribution and uncertainty](demo/Delphi/Chart_Demo/_282_Chart_Distribution/screenshot.jpg)
+![_282_Chart_Distribution — 分布与不确定性](demo/Delphi/Chart_Demo/_282_Chart_Distribution/screenshot.jpg)
 
-**`_283_Chart_Classifier` — Classifier evidence**
+**`_283_Chart_Classifier` — 分类器证据**
 
-![_283_Chart_Classifier — Classifier evidence](demo/Delphi/Chart_Demo/_283_Chart_Classifier/screenshot.jpg)
+![_283_Chart_Classifier — 分类器证据](demo/Delphi/Chart_Demo/_283_Chart_Classifier/screenshot.jpg)
 
-**`_284_Chart_Financial` — Financial views**
+**`_284_Chart_Financial` — 金融视图**
 
-![_284_Chart_Financial — Financial views](demo/Delphi/Chart_Demo/_284_Chart_Financial/screenshot.jpg)
+![_284_Chart_Financial — 金融视图](demo/Delphi/Chart_Demo/_284_Chart_Financial/screenshot.jpg)
 
-**`_285_Chart_Dashboard` — Eleven small multiples**
+**`_285_Chart_Dashboard` — 十一组小多图**
 
-![_285_Chart_Dashboard — Eleven small multiples](demo/Delphi/Chart_Demo/_285_Chart_Dashboard/screenshot.jpg)
+![_285_Chart_Dashboard — 十一组小多图](demo/Delphi/Chart_Demo/_285_Chart_Dashboard/screenshot.jpg)
 
-**`_286_Chart_ThemeLab` — Chart theme laboratory**
+**`_286_Chart_ThemeLab` — 图表主题实验室**
 
-![_286_Chart_ThemeLab — Chart theme laboratory](demo/Delphi/Chart_Demo/_286_Chart_ThemeLab/screenshot.jpg)
+![_286_Chart_ThemeLab — 图表主题实验室](demo/Delphi/Chart_Demo/_286_Chart_ThemeLab/screenshot.jpg)
 
-**`_287_Chart_StressLab` — Dense data stress lab**
+**`_287_Chart_StressLab` — 密集数据压力实验室**
 
-![_287_Chart_StressLab — Dense data stress lab](demo/Delphi/Chart_Demo/_287_Chart_StressLab/screenshot.jpg)
+![_287_Chart_StressLab — 密集数据压力实验室](demo/Delphi/Chart_Demo/_287_Chart_StressLab/screenshot.jpg)
 
-**`_288_Chart_AnalyticsLab` — Analytics workbench**
+**`_288_Chart_AnalyticsLab` — 分析工作台**
 
-![_288_Chart_AnalyticsLab — Analytics workbench](demo/Delphi/Chart_Demo/_288_Chart_AnalyticsLab/screenshot.jpg)
+![_288_Chart_AnalyticsLab — 分析工作台](demo/Delphi/Chart_Demo/_288_Chart_AnalyticsLab/screenshot.jpg)
 
-**`_289_Chart_Solid3D` — Solid 3D gallery**
+**`_289_Chart_Solid3D` — 实体 3D 图表长廊**
 
-![_289_Chart_Solid3D — Solid 3D gallery](demo/Delphi/Chart_Demo/_289_Chart_Solid3D/screenshot.jpg)
+![_289_Chart_Solid3D — 实体 3D 图表长廊](demo/Delphi/Chart_Demo/_289_Chart_Solid3D/screenshot.jpg)
 
-**`_290_Chart_Depth3D` — Depth 3D gallery**
+**`_290_Chart_Depth3D` — 深度 3D 图表长廊**
 
-![_290_Chart_Depth3D — Depth 3D gallery](demo/Delphi/Chart_Demo/_290_Chart_Depth3D/screenshot.jpg)
+![_290_Chart_Depth3D — 深度 3D 图表长廊](demo/Delphi/Chart_Demo/_290_Chart_Depth3D/screenshot.jpg)
 
-**`_291_Chart_Effects2D` — 2D effect gallery**
+**`_291_Chart_Effects2D` — 2D 效果长廊**
 
-![_291_Chart_Effects2D — 2D effect gallery](demo/Delphi/Chart_Demo/_291_Chart_Effects2D/screenshot.jpg)
+![_291_Chart_Effects2D — 2D 效果长廊](demo/Delphi/Chart_Demo/_291_Chart_Effects2D/screenshot.jpg)
 
-**`_292_Chart_Effects3D` — 3D effect gallery**
+**`_292_Chart_Effects3D` — 3D 效果长廊**
 
-![_292_Chart_Effects3D — 3D effect gallery](demo/Delphi/Chart_Demo/_292_Chart_Effects3D/screenshot.jpg)
+![_292_Chart_Effects3D — 3D 效果长廊](demo/Delphi/Chart_Demo/_292_Chart_Effects3D/screenshot.jpg)
 
-**`_293_Chart_Effects2D_More` — 2D effect gallery II**
+**`_293_Chart_Effects2D_More` — 2D 效果长廊（二）**
 
-![_293_Chart_Effects2D_More — 2D effect gallery II](demo/Delphi/Chart_Demo/_293_Chart_Effects2D_More/screenshot.jpg)
+![_293_Chart_Effects2D_More — 2D 效果长廊（二）](demo/Delphi/Chart_Demo/_293_Chart_Effects2D_More/screenshot.jpg)
 
-**`_294_Chart_Effects2D_Flow` — 2D effect gallery III**
+**`_294_Chart_Effects2D_Flow` — 2D 效果长廊（三）**
 
-![_294_Chart_Effects2D_Flow — 2D effect gallery III](demo/Delphi/Chart_Demo/_294_Chart_Effects2D_Flow/screenshot.jpg)
+![_294_Chart_Effects2D_Flow — 2D 效果长廊（三）](demo/Delphi/Chart_Demo/_294_Chart_Effects2D_Flow/screenshot.jpg)
 
-**`_295_Chart_Effects3D_More` — 3D effect gallery II**
+**`_295_Chart_Effects3D_More` — 3D 效果长廊（二）**
 
-![_295_Chart_Effects3D_More — 3D effect gallery II](demo/Delphi/Chart_Demo/_295_Chart_Effects3D_More/screenshot.jpg)
+![_295_Chart_Effects3D_More — 3D 效果长廊（二）](demo/Delphi/Chart_Demo/_295_Chart_Effects3D_More/screenshot.jpg)
 
-**`_296_ScriptChart_Overview` — ScriptChart overview**
+**`_296_ScriptChart_Overview` — ScriptChart 总览**
 
-![_296_ScriptChart_Overview — ScriptChart overview](demo/Delphi/Chart_Demo/_296_ScriptChart_Overview/screenshot.jpg)
-
+![_296_ScriptChart_Overview — ScriptChart 总览](demo/Delphi/Chart_Demo/_296_ScriptChart_Overview/screenshot.jpg)
 
 ### Delphi（FMX / VCL） · FFMPEG_Demo（5 台）— FFmpeg 编解码与推拉流
 
-**`_900_FFmpegVsPascalCodec` — FFmpeg vs Pascal codec compare lab**
+**`_900_FFmpegVsPascalCodec` — FFmpeg 与 Pascal 编解码对比实验室**
 
-![_900_FFmpegVsPascalCodec — FFmpeg vs Pascal codec compare lab](demo/Delphi/FFMPEG_Demo/_900_FFmpegVsPascalCodec/screenshot.jpg)
+![_900_FFmpegVsPascalCodec — FFmpeg 与 Pascal 编解码对比实验室](demo/Delphi/FFMPEG_Demo/_900_FFmpegVsPascalCodec/screenshot.jpg)
 
-**`_901_VclRenderEncodeLab` — VCL render + encode lab**
+**`_901_VclRenderEncodeLab` — VCL 渲染与编码实验室**
 
-![_901_VclRenderEncodeLab — VCL render + encode lab](demo/Delphi/FFMPEG_Demo/_901_VclRenderEncodeLab/screenshot.jpg)
+![_901_VclRenderEncodeLab — VCL 渲染与编码实验室](demo/Delphi/FFMPEG_Demo/_901_VclRenderEncodeLab/screenshot.jpg)
 
-**`_902_DecodePlaybackLab` — Decode playback lab**
+**`_902_DecodePlaybackLab` — 解码播放实验室**
 
-![_902_DecodePlaybackLab — Decode playback lab](demo/Delphi/FFMPEG_Demo/_902_DecodePlaybackLab/screenshot.jpg)
+![_902_DecodePlaybackLab — 解码播放实验室](demo/Delphi/FFMPEG_Demo/_902_DecodePlaybackLab/screenshot.jpg)
 
-**`_903_SeekIndexLab` — Seek index lab**
+**`_903_SeekIndexLab` — 索引定位实验室**
 
-![_903_SeekIndexLab — Seek index lab](demo/Delphi/FFMPEG_Demo/_903_SeekIndexLab/screenshot.jpg)
+![_903_SeekIndexLab — 索引定位实验室](demo/Delphi/FFMPEG_Demo/_903_SeekIndexLab/screenshot.jpg)
 
-**`_904_SeekIndexFMX` — Seek index FMX scene**
+**`_904_SeekIndexFMX` — FMX 索引定位场景**
 
-![_904_SeekIndexFMX — Seek index FMX scene](demo/Delphi/FFMPEG_Demo/_904_SeekIndexFMX/screenshot.jpg)
-
+![_904_SeekIndexFMX — FMX 索引定位场景](demo/Delphi/FFMPEG_Demo/_904_SeekIndexFMX/screenshot.jpg)
 
 ### Lazarus（LCL） · Render_Demo（110 台）— 渲染引擎与光栅
 
-**`_217_PrimitiveLanguage` — Primitive Language**
+**`_217_PrimitiveLanguage` — 图元语言**
 
-![_217_PrimitiveLanguage — Primitive Language](demo/Lazarus/Render_Demo/_217_PrimitiveLanguage/screenshot.jpg)
+![_217_PrimitiveLanguage — 图元语言](demo/Lazarus/Render_Demo/_217_PrimitiveLanguage/screenshot.jpg)
 
-**`_218_Typography` — Typography Under Control**
+**`_218_Typography` — 排版尽在掌控**
 
-![_218_Typography — Typography Under Control](demo/Lazarus/Render_Demo/_218_Typography/screenshot.jpg)
+![_218_Typography — 排版尽在掌控](demo/Lazarus/Render_Demo/_218_Typography/screenshot.jpg)
 
-**`_219_VectorPaths` — Vector Paths**
+**`_219_VectorPaths` — 矢量路径**
 
-![_219_VectorPaths — Vector Paths](demo/Lazarus/Render_Demo/_219_VectorPaths/screenshot.jpg)
+![_219_VectorPaths — 矢量路径](demo/Lazarus/Render_Demo/_219_VectorPaths/screenshot.jpg)
 
-**`_220_RasterTextures` — Procedural Textures**
+**`_220_RasterTextures` — 程序化纹理**
 
-![_220_RasterTextures — Procedural Textures](demo/Lazarus/Render_Demo/_220_RasterTextures/screenshot.jpg)
+![_220_RasterTextures — 程序化纹理](demo/Lazarus/Render_Demo/_220_RasterTextures/screenshot.jpg)
 
-**`_221_CameraTransform` — Camera and Coordinates**
+**`_221_CameraTransform` — 相机与坐标**
 
-![_221_CameraTransform — Camera and Coordinates](demo/Lazarus/Render_Demo/_221_CameraTransform/screenshot.jpg)
+![_221_CameraTransform — 相机与坐标](demo/Lazarus/Render_Demo/_221_CameraTransform/screenshot.jpg)
 
-**`_222_ParticleField` — Particle Field**
+**`_222_ParticleField` — 粒子场**
 
-![_222_ParticleField — Particle Field](demo/Lazarus/Render_Demo/_222_ParticleField/screenshot.jpg)
+![_222_ParticleField — 粒子场](demo/Lazarus/Render_Demo/_222_ParticleField/screenshot.jpg)
 
-**`_223_AlphaBlend` — Alpha and Blend**
+**`_223_AlphaBlend` — 透明度与混合**
 
-![_223_AlphaBlend — Alpha and Blend](demo/Lazarus/Render_Demo/_223_AlphaBlend/screenshot.jpg)
+![_223_AlphaBlend — 透明度与混合](demo/Lazarus/Render_Demo/_223_AlphaBlend/screenshot.jpg)
 
-**`_224_DirectComposite` — Direct Composite**
+**`_224_DirectComposite` — 直接合成**
 
-![_224_DirectComposite — Direct Composite](demo/Lazarus/Render_Demo/_224_DirectComposite/screenshot.jpg)
+![_224_DirectComposite — 直接合成](demo/Lazarus/Render_Demo/_224_DirectComposite/screenshot.jpg)
 
-**`_225_UIPoster` — UI Poster**
+**`_225_UIPoster` — 界面海报**
 
-![_225_UIPoster — UI Poster](demo/Lazarus/Render_Demo/_225_UIPoster/screenshot.jpg)
+![_225_UIPoster — 界面海报](demo/Lazarus/Render_Demo/_225_UIPoster/screenshot.jpg)
 
-**`_226_PlasmaField` — Plasma Field**
+**`_226_PlasmaField` — 等离子场**
 
-![_226_PlasmaField — Plasma Field](demo/Lazarus/Render_Demo/_226_PlasmaField/screenshot.jpg)
+![_226_PlasmaField — 等离子场](demo/Lazarus/Render_Demo/_226_PlasmaField/screenshot.jpg)
 
-**`_227_MandelbrotSet` — Mandelbrot Set**
+**`_227_MandelbrotSet` — 曼德博集合**
 
-![_227_MandelbrotSet — Mandelbrot Set](demo/Lazarus/Render_Demo/_227_MandelbrotSet/screenshot.jpg)
+![_227_MandelbrotSet — 曼德博集合](demo/Lazarus/Render_Demo/_227_MandelbrotSet/screenshot.jpg)
 
-**`_228_Metaballs` — Metaballs**
+**`_228_Metaballs` — 融球**
 
-![_228_Metaballs — Metaballs](demo/Lazarus/Render_Demo/_228_Metaballs/screenshot.jpg)
+![_228_Metaballs — 融球](demo/Lazarus/Render_Demo/_228_Metaballs/screenshot.jpg)
 
-**`_229_BloomGlow` — Bloom and Glow**
+**`_229_BloomGlow` — 泛光与辉光**
 
-![_229_BloomGlow — Bloom and Glow](demo/Lazarus/Render_Demo/_229_BloomGlow/screenshot.jpg)
+![_229_BloomGlow — 泛光与辉光](demo/Lazarus/Render_Demo/_229_BloomGlow/screenshot.jpg)
 
-**`_230_Kaleidoscope` — Kaleidoscope**
+**`_230_Kaleidoscope` — 万花筒**
 
-![_230_Kaleidoscope — Kaleidoscope](demo/Lazarus/Render_Demo/_230_Kaleidoscope/screenshot.jpg)
+![_230_Kaleidoscope — 万花筒](demo/Lazarus/Render_Demo/_230_Kaleidoscope/screenshot.jpg)
 
-**`_231_VoronoiCells` — Voronoi Cells**
+**`_231_VoronoiCells` — 沃罗诺伊胞元**
 
-![_231_VoronoiCells — Voronoi Cells](demo/Lazarus/Render_Demo/_231_VoronoiCells/screenshot.jpg)
+![_231_VoronoiCells — 沃罗诺伊胞元](demo/Lazarus/Render_Demo/_231_VoronoiCells/screenshot.jpg)
 
-**`_232_Topography` — Topographic Relief**
+**`_232_Topography` — 地形晕渲**
 
-![_232_Topography — Topographic Relief](demo/Lazarus/Render_Demo/_232_Topography/screenshot.jpg)
+![_232_Topography — 地形晕渲](demo/Lazarus/Render_Demo/_232_Topography/screenshot.jpg)
 
-**`_233_Starfield` — Nebula Starfield**
+**`_233_Starfield` — 星云星空**
 
-![_233_Starfield — Nebula Starfield](demo/Lazarus/Render_Demo/_233_Starfield/screenshot.jpg)
+![_233_Starfield — 星云星空](demo/Lazarus/Render_Demo/_233_Starfield/screenshot.jpg)
 
-**`_234_WireframeTorus` — Wireframe Torus**
+**`_234_WireframeTorus` — 线框圆环**
 
-![_234_WireframeTorus — Wireframe Torus](demo/Lazarus/Render_Demo/_234_WireframeTorus/screenshot.jpg)
+![_234_WireframeTorus — 线框圆环](demo/Lazarus/Render_Demo/_234_WireframeTorus/screenshot.jpg)
 
-**`_235_IsometricCity` — Isometric City**
+**`_235_IsometricCity` — 等距城市**
 
-![_235_IsometricCity — Isometric City](demo/Lazarus/Render_Demo/_235_IsometricCity/screenshot.jpg)
+![_235_IsometricCity — 等距城市](demo/Lazarus/Render_Demo/_235_IsometricCity/screenshot.jpg)
 
-**`_236_RibbonFlow` — Ribbon Flow**
+**`_236_RibbonFlow` — 飘带流动**
 
-![_236_RibbonFlow — Ribbon Flow](demo/Lazarus/Render_Demo/_236_RibbonFlow/screenshot.jpg)
+![_236_RibbonFlow — 飘带流动](demo/Lazarus/Render_Demo/_236_RibbonFlow/screenshot.jpg)
 
-**`_237_Mandala` — Radial Mandala**
+**`_237_Mandala` — 放射曼陀罗**
 
-![_237_Mandala — Radial Mandala](demo/Lazarus/Render_Demo/_237_Mandala/screenshot.jpg)
+![_237_Mandala — 放射曼陀罗](demo/Lazarus/Render_Demo/_237_Mandala/screenshot.jpg)
 
-**`_238_RaymarchTorus` — Raymarched Torus**
+**`_238_RaymarchTorus` — 光线步进圆环**
 
-![_238_RaymarchTorus — Raymarched Torus](demo/Lazarus/Render_Demo/_238_RaymarchTorus/screenshot.jpg)
+![_238_RaymarchTorus — 光线步进圆环](demo/Lazarus/Render_Demo/_238_RaymarchTorus/screenshot.jpg)
 
-**`_239_Tunnel` — Hyperspace Tunnel**
+**`_239_Tunnel` — 超空间隧道**
 
-![_239_Tunnel — Hyperspace Tunnel](demo/Lazarus/Render_Demo/_239_Tunnel/screenshot.jpg)
+![_239_Tunnel — 超空间隧道](demo/Lazarus/Render_Demo/_239_Tunnel/screenshot.jpg)
 
-**`_240_Smoke` — Smoke Advection**
+**`_240_Smoke` — 烟雾平流**
 
-![_240_Smoke — Smoke Advection](demo/Lazarus/Render_Demo/_240_Smoke/screenshot.jpg)
+![_240_Smoke — 烟雾平流](demo/Lazarus/Render_Demo/_240_Smoke/screenshot.jpg)
 
-**`_241_Caustics` — Caustic Web**
+**`_241_Caustics` — 焦散网纹**
 
-![_241_Caustics — Caustic Web](demo/Lazarus/Render_Demo/_241_Caustics/screenshot.jpg)
+![_241_Caustics — 焦散网纹](demo/Lazarus/Render_Demo/_241_Caustics/screenshot.jpg)
 
-**`_242_ShatteredGlass` — Shattered Glass**
+**`_242_ShatteredGlass` — 碎玻璃**
 
-![_242_ShatteredGlass — Shattered Glass](demo/Lazarus/Render_Demo/_242_ShatteredGlass/screenshot.jpg)
+![_242_ShatteredGlass — 碎玻璃](demo/Lazarus/Render_Demo/_242_ShatteredGlass/screenshot.jpg)
 
-**`_243_VortexParticles` — Vortex Particles**
+**`_243_VortexParticles` — 涡旋粒子**
 
-![_243_VortexParticles — Vortex Particles](demo/Lazarus/Render_Demo/_243_VortexParticles/screenshot.jpg)
+![_243_VortexParticles — 涡旋粒子](demo/Lazarus/Render_Demo/_243_VortexParticles/screenshot.jpg)
 
-**`_244_GodRays` — Volumetric Light**
+**`_244_GodRays` — 体积光**
 
-![_244_GodRays — Volumetric Light](demo/Lazarus/Render_Demo/_244_GodRays/screenshot.jpg)
+![_244_GodRays — 体积光](demo/Lazarus/Render_Demo/_244_GodRays/screenshot.jpg)
 
-**`_245_Marble` — Marble Strata**
+**`_245_Marble` — 大理石层纹**
 
-![_245_Marble — Marble Strata](demo/Lazarus/Render_Demo/_245_Marble/screenshot.jpg)
+![_245_Marble — 大理石层纹](demo/Lazarus/Render_Demo/_245_Marble/screenshot.jpg)
 
-**`_246_HexMosaic` — Hex Mosaic**
+**`_246_HexMosaic` — 六边形马赛克**
 
-![_246_HexMosaic — Hex Mosaic](demo/Lazarus/Render_Demo/_246_HexMosaic/screenshot.jpg)
+![_246_HexMosaic — 六边形马赛克](demo/Lazarus/Render_Demo/_246_HexMosaic/screenshot.jpg)
 
-**`_247_Phyllotaxis` — Phyllotaxis**
+**`_247_Phyllotaxis` — 叶序排列**
 
-![_247_Phyllotaxis — Phyllotaxis](demo/Lazarus/Render_Demo/_247_Phyllotaxis/screenshot.jpg)
+![_247_Phyllotaxis — 叶序排列](demo/Lazarus/Render_Demo/_247_Phyllotaxis/screenshot.jpg)
 
-**`_248_Moire` — Moire Interference**
+**`_248_Moire` — 莫尔干涉**
 
-![_248_Moire — Moire Interference](demo/Lazarus/Render_Demo/_248_Moire/screenshot.jpg)
+![_248_Moire — 莫尔干涉](demo/Lazarus/Render_Demo/_248_Moire/screenshot.jpg)
 
-**`_249_NeonHorizon` — Neon Horizon**
+**`_249_NeonHorizon` — 霓虹地平线**
 
-![_249_NeonHorizon — Neon Horizon](demo/Lazarus/Render_Demo/_249_NeonHorizon/screenshot.jpg)
+![_249_NeonHorizon — 霓虹地平线](demo/Lazarus/Render_Demo/_249_NeonHorizon/screenshot.jpg)
 
-**`_250_MotionLoom` — Motion Loom**
+**`_250_MotionLoom` — 动态织机**
 
-![_250_MotionLoom — Motion Loom](demo/Lazarus/Render_Demo/_250_MotionLoom/screenshot.jpg)
+![_250_MotionLoom — 动态织机](demo/Lazarus/Render_Demo/_250_MotionLoom/screenshot.jpg)
 
-**`_251_BulletBallet` — Bullet Ballet**
+**`_251_BulletBallet` — 弹幕芭蕾**
 
-![_251_BulletBallet — Bullet Ballet](demo/Lazarus/Render_Demo/_251_BulletBallet/screenshot.jpg)
+![_251_BulletBallet — 弹幕芭蕾](demo/Lazarus/Render_Demo/_251_BulletBallet/screenshot.jpg)
 
-**`_252_SequenceClock` — Sequence Clock**
+**`_252_SequenceClock` — 序列时钟**
 
-![_252_SequenceClock — Sequence Clock](demo/Lazarus/Render_Demo/_252_SequenceClock/screenshot.jpg)
+![_252_SequenceClock — 序列时钟](demo/Lazarus/Render_Demo/_252_SequenceClock/screenshot.jpg)
 
-**`_253_ShadowParade` — Shadow Parade**
+**`_253_ShadowParade` — 阴影巡游**
 
-![_253_ShadowParade — Shadow Parade](demo/Lazarus/Render_Demo/_253_ShadowParade/screenshot.jpg)
+![_253_ShadowParade — 阴影巡游](demo/Lazarus/Render_Demo/_253_ShadowParade/screenshot.jpg)
 
-**`_254_CameraRig` — Camera Rig**
+**`_254_CameraRig` — 相机装置**
 
-![_254_CameraRig — Camera Rig](demo/Lazarus/Render_Demo/_254_CameraRig/screenshot.jpg)
+![_254_CameraRig — 相机装置](demo/Lazarus/Render_Demo/_254_CameraRig/screenshot.jpg)
 
-**`_255_SequenceSwarm` — Sequence Swarm**
+**`_255_SequenceSwarm` — 序列群集**
 
-![_255_SequenceSwarm — Sequence Swarm](demo/Lazarus/Render_Demo/_255_SequenceSwarm/screenshot.jpg)
+![_255_SequenceSwarm — 序列群集](demo/Lazarus/Render_Demo/_255_SequenceSwarm/screenshot.jpg)
 
-**`_256_CoordinateSpaces` — Coordinate Spaces**
+**`_256_CoordinateSpaces` — 坐标空间**
 
-![_256_CoordinateSpaces — Coordinate Spaces](demo/Lazarus/Render_Demo/_256_CoordinateSpaces/screenshot.jpg)
+![_256_CoordinateSpaces — 坐标空间](demo/Lazarus/Render_Demo/_256_CoordinateSpaces/screenshot.jpg)
 
-**`_257_TextMatrix` — Text Matrix**
+**`_257_TextMatrix` — 文字矩阵**
 
-![_257_TextMatrix — Text Matrix](demo/Lazarus/Render_Demo/_257_TextMatrix/screenshot.jpg)
+![_257_TextMatrix — 文字矩阵](demo/Lazarus/Render_Demo/_257_TextMatrix/screenshot.jpg)
 
-**`_258_ContactSheet` — Suite Index**
+**`_258_ContactSheet` — 套件索引**
 
-![_258_ContactSheet — Suite Index](demo/Lazarus/Render_Demo/_258_ContactSheet/screenshot.jpg)
+![_258_ContactSheet — 套件索引](demo/Lazarus/Render_Demo/_258_ContactSheet/screenshot.jpg)
 
-**`_259_Geometry2DVectorLab` — Vector and Shape Lab**
+**`_259_Geometry2DVectorLab` — 矢量与形状实验室**
 
-![_259_Geometry2DVectorLab — Vector and Shape Lab](demo/Lazarus/Render_Demo/_259_Geometry2DVectorLab/screenshot.jpg)
+![_259_Geometry2DVectorLab — 矢量与形状实验室](demo/Lazarus/Render_Demo/_259_Geometry2DVectorLab/screenshot.jpg)
 
-**`_260_Geometry2DPolygonLab` — Polygon and Packing Lab**
+**`_260_Geometry2DPolygonLab` — 多边形与排样实验室**
 
-![_260_Geometry2DPolygonLab — Polygon and Packing Lab](demo/Lazarus/Render_Demo/_260_Geometry2DPolygonLab/screenshot.jpg)
+![_260_Geometry2DPolygonLab — 多边形与排样实验室](demo/Lazarus/Render_Demo/_260_Geometry2DPolygonLab/screenshot.jpg)
 
-**`_262_LowVectorLab` — Affine Vector and Matrix Lab**
+**`_262_LowVectorLab` — 仿射向量与矩阵实验室**
 
-![_262_LowVectorLab — Affine Vector and Matrix Lab](demo/Lazarus/Render_Demo/_262_LowVectorLab/screenshot.jpg)
+![_262_LowVectorLab — 仿射向量与矩阵实验室](demo/Lazarus/Render_Demo/_262_LowVectorLab/screenshot.jpg)
 
-**`_263_RotationLab` — Pitch Turn Roll Lab**
+**`_263_RotationLab` — 俯仰·偏航·滚转实验室**
 
-![_263_RotationLab — Pitch Turn Roll Lab](demo/Lazarus/Render_Demo/_263_RotationLab/screenshot.jpg)
+![_263_RotationLab — 俯仰·偏航·滚转实验室](demo/Lazarus/Render_Demo/_263_RotationLab/screenshot.jpg)
 
-**`_264_Geometry3DMatrixLab` — Matrix and Box Lab**
+**`_264_Geometry3DMatrixLab` — 矩阵与包围盒实验室**
 
-![_264_Geometry3DMatrixLab — Matrix and Box Lab](demo/Lazarus/Render_Demo/_264_Geometry3DMatrixLab/screenshot.jpg)
+![_264_Geometry3DMatrixLab — 矩阵与包围盒实验室](demo/Lazarus/Render_Demo/_264_Geometry3DMatrixLab/screenshot.jpg)
 
-**`_266_GeometryIndex` — Geometry Suite Index**
+**`_266_GeometryIndex` — 几何套件索引**
 
-![_266_GeometryIndex — Geometry Suite Index](demo/Lazarus/Render_Demo/_266_GeometryIndex/screenshot.jpg)
+![_266_GeometryIndex — 几何套件索引](demo/Lazarus/Render_Demo/_266_GeometryIndex/screenshot.jpg)
 
-**`_267_ImageCodecQualityLab` — Image Codec Quality Lab**
+**`_267_ImageCodecQualityLab` — 图像编解码质量实验室**
 
-![_267_ImageCodecQualityLab — Image Codec Quality Lab](demo/Lazarus/Render_Demo/_267_ImageCodecQualityLab/screenshot.jpg)
+![_267_ImageCodecQualityLab — 图像编解码质量实验室](demo/Lazarus/Render_Demo/_267_ImageCodecQualityLab/screenshot.jpg)
 
-**`_270_FilterPipelineLab` — Filter Pipeline Lab**
+**`_270_FilterPipelineLab` — 滤镜流水线实验室**
 
-![_270_FilterPipelineLab — Filter Pipeline Lab](demo/Lazarus/Render_Demo/_270_FilterPipelineLab/screenshot.jpg)
+![_270_FilterPipelineLab — 滤镜流水线实验室](demo/Lazarus/Render_Demo/_270_FilterPipelineLab/screenshot.jpg)
 
-**`_277_MotionBlockLab` — MOTION BLOCK MASK LAB**
+**`_277_MotionBlockLab` — 运动块掩码实验室**
 
-![_277_MotionBlockLab — MOTION BLOCK MASK LAB](demo/Lazarus/Render_Demo/_277_MotionBlockLab/screenshot.jpg)
+![_277_MotionBlockLab — 运动块掩码实验室](demo/Lazarus/Render_Demo/_277_MotionBlockLab/screenshot.jpg)
 
-**`_278_MotionCodecLab` — MOTION CODEC LAB**
+**`_278_MotionCodecLab` — 运动编解码实验室**
 
-![_278_MotionCodecLab — MOTION CODEC LAB](demo/Lazarus/Render_Demo/_278_MotionCodecLab/screenshot.jpg)
+![_278_MotionCodecLab — 运动编解码实验室](demo/Lazarus/Render_Demo/_278_MotionCodecLab/screenshot.jpg)
 
-**`_279_MotionFieldLab` — MOTION FIELD LAB**
+**`_279_MotionFieldLab` — 运动场实验室**
 
-![_279_MotionFieldLab — MOTION FIELD LAB](demo/Lazarus/Render_Demo/_279_MotionFieldLab/screenshot.jpg)
+![_279_MotionFieldLab — 运动场实验室](demo/Lazarus/Render_Demo/_279_MotionFieldLab/screenshot.jpg)
 
-**`_280_MotionTrackLab` — MOTION TRACK LAB**
+**`_280_MotionTrackLab` — 运动跟踪实验室**
 
-![_280_MotionTrackLab — MOTION TRACK LAB](demo/Lazarus/Render_Demo/_280_MotionTrackLab/screenshot.jpg)
+![_280_MotionTrackLab — 运动跟踪实验室](demo/Lazarus/Render_Demo/_280_MotionTrackLab/screenshot.jpg)
 
-**`_281_MotionStabilizerLab` — MOTION STABILIZER LAB**
+**`_281_MotionStabilizerLab` — 运动稳定实验室**
 
-![_281_MotionStabilizerLab — MOTION STABILIZER LAB](demo/Lazarus/Render_Demo/_281_MotionStabilizerLab/screenshot.jpg)
+![_281_MotionStabilizerLab — 运动稳定实验室](demo/Lazarus/Render_Demo/_281_MotionStabilizerLab/screenshot.jpg)
 
-**`_282_ImageFitLab` — IMAGE FIT LAB**
+**`_282_ImageFitLab` — 图像适配实验室**
 
-![_282_ImageFitLab — IMAGE FIT LAB](demo/Lazarus/Render_Demo/_282_ImageFitLab/screenshot.jpg)
+![_282_ImageFitLab — 图像适配实验室](demo/Lazarus/Render_Demo/_282_ImageFitLab/screenshot.jpg)
 
-**`_283_ImageSamplingLab` — IMAGE SAMPLING LAB**
+**`_283_ImageSamplingLab` — 图像采样实验室**
 
-![_283_ImageSamplingLab — IMAGE SAMPLING LAB](demo/Lazarus/Render_Demo/_283_ImageSamplingLab/screenshot.jpg)
+![_283_ImageSamplingLab — 图像采样实验室](demo/Lazarus/Render_Demo/_283_ImageSamplingLab/screenshot.jpg)
 
-**`_284_ImageAtlasLab` — IMAGE ATLAS LAB**
+**`_284_ImageAtlasLab` — 图像图集实验室**
 
-![_284_ImageAtlasLab — IMAGE ATLAS LAB](demo/Lazarus/Render_Demo/_284_ImageAtlasLab/screenshot.jpg)
+![_284_ImageAtlasLab — 图像图集实验室](demo/Lazarus/Render_Demo/_284_ImageAtlasLab/screenshot.jpg)
 
-**`_285_ImageBlendLab` — IMAGE BLEND LAB**
+**`_285_ImageBlendLab` — 图像混合实验室**
 
-![_285_ImageBlendLab — IMAGE BLEND LAB](demo/Lazarus/Render_Demo/_285_ImageBlendLab/screenshot.jpg)
+![_285_ImageBlendLab — 图像混合实验室](demo/Lazarus/Render_Demo/_285_ImageBlendLab/screenshot.jpg)
 
-**`_286_ImageWarpLab` — IMAGE WARP LAB**
+**`_286_ImageWarpLab` — 图像变形实验室**
 
-![_286_ImageWarpLab — IMAGE WARP LAB](demo/Lazarus/Render_Demo/_286_ImageWarpLab/screenshot.jpg)
+![_286_ImageWarpLab — 图像变形实验室](demo/Lazarus/Render_Demo/_286_ImageWarpLab/screenshot.jpg)
 
-**`_287_ImageTileLab` — IMAGE TILE LAB**
+**`_287_ImageTileLab` — 图像平铺实验室**
 
-![_287_ImageTileLab — IMAGE TILE LAB](demo/Lazarus/Render_Demo/_287_ImageTileLab/screenshot.jpg)
+![_287_ImageTileLab — 图像平铺实验室](demo/Lazarus/Render_Demo/_287_ImageTileLab/screenshot.jpg)
 
-**`_288_SceneNodeLab` — SCENE NODE LAB**
+**`_288_SceneNodeLab` — 场景节点实验室**
 
-![_288_SceneNodeLab — SCENE NODE LAB](demo/Lazarus/Render_Demo/_288_SceneNodeLab/screenshot.jpg)
+![_288_SceneNodeLab — 场景节点实验室](demo/Lazarus/Render_Demo/_288_SceneNodeLab/screenshot.jpg)
 
-**`_289_ImageNodeLab` — IMAGE NODE LAB**
+**`_289_ImageNodeLab` — 图像节点实验室**
 
-![_289_ImageNodeLab — IMAGE NODE LAB](demo/Lazarus/Render_Demo/_289_ImageNodeLab/screenshot.jpg)
+![_289_ImageNodeLab — 图像节点实验室](demo/Lazarus/Render_Demo/_289_ImageNodeLab/screenshot.jpg)
 
-**`_290_NodeSwarmLab` — NODE SWARM**
+**`_290_NodeSwarmLab` — 节点群集**
 
-![_290_NodeSwarmLab — NODE SWARM](demo/Lazarus/Render_Demo/_290_NodeSwarmLab/screenshot.jpg)
+![_290_NodeSwarmLab — 节点群集](demo/Lazarus/Render_Demo/_290_NodeSwarmLab/screenshot.jpg)
 
-**`_291_TrailChartLab` — TRAIL & SIGNAL**
+**`_291_TrailChartLab` — 轨迹与信号**
 
-![_291_TrailChartLab — TRAIL & SIGNAL](demo/Lazarus/Render_Demo/_291_TrailChartLab/screenshot.jpg)
+![_291_TrailChartLab — 轨迹与信号](demo/Lazarus/Render_Demo/_291_TrailChartLab/screenshot.jpg)
 
-**`_292_PairTrailLab` — PAIR TRAILS**
+**`_292_PairTrailLab` — 成对轨迹**
 
-![_292_PairTrailLab — PAIR TRAILS](demo/Lazarus/Render_Demo/_292_PairTrailLab/screenshot.jpg)
+![_292_PairTrailLab — 成对轨迹](demo/Lazarus/Render_Demo/_292_PairTrailLab/screenshot.jpg)
 
-**`_293_TrailWeightsLab` — TRAIL WEIGHTS**
+**`_293_TrailWeightsLab` — 轨迹权重**
 
-![_293_TrailWeightsLab — TRAIL WEIGHTS](demo/Lazarus/Render_Demo/_293_TrailWeightsLab/screenshot.jpg)
+![_293_TrailWeightsLab — 轨迹权重](demo/Lazarus/Render_Demo/_293_TrailWeightsLab/screenshot.jpg)
 
-**`_294_SpeedRampLab` — SPEED RAMP**
+**`_294_SpeedRampLab` — 速度渐变**
 
-![_294_SpeedRampLab — SPEED RAMP](demo/Lazarus/Render_Demo/_294_SpeedRampLab/screenshot.jpg)
+![_294_SpeedRampLab — 速度渐变](demo/Lazarus/Render_Demo/_294_SpeedRampLab/screenshot.jpg)
 
-**`_295_PackRaceLab` — PACK RACE**
+**`_295_PackRaceLab` — 群组竞速**
 
-![_295_PackRaceLab — PACK RACE](demo/Lazarus/Render_Demo/_295_PackRaceLab/screenshot.jpg)
+![_295_PackRaceLab — 群组竞速](demo/Lazarus/Render_Demo/_295_PackRaceLab/screenshot.jpg)
 
-**`_296_SideShooterLab` — SIDE SHOOTER**
+**`_296_SideShooterLab` — 侧向射击**
 
-![_296_SideShooterLab — SIDE SHOOTER](demo/Lazarus/Render_Demo/_296_SideShooterLab/screenshot.jpg)
+![_296_SideShooterLab — 侧向射击](demo/Lazarus/Render_Demo/_296_SideShooterLab/screenshot.jpg)
 
-**`_297_AlphaTexGen` — Alpha Texture Generator**
+**`_297_AlphaTexGen` — 透明纹理生成器**
 
-![_297_AlphaTexGen — Alpha Texture Generator](demo/Lazarus/Render_Demo/_297_AlphaTexGen/screenshot.jpg)
+![_297_AlphaTexGen — 透明纹理生成器](demo/Lazarus/Render_Demo/_297_AlphaTexGen/screenshot.jpg)
 
-**`_298_ShadowCacheLab` — SHADOW CACHE FIELD**
+**`_298_ShadowCacheLab` — 阴影缓存场**
 
-![_298_ShadowCacheLab — SHADOW CACHE FIELD](demo/Lazarus/Render_Demo/_298_ShadowCacheLab/screenshot.jpg)
+![_298_ShadowCacheLab — 阴影缓存场](demo/Lazarus/Render_Demo/_298_ShadowCacheLab/screenshot.jpg)
 
-**`_299_FlowFieldLab` — CURL FLOW FIELD**
+**`_299_FlowFieldLab` — 旋度流场**
 
-![_299_FlowFieldLab — CURL FLOW FIELD](demo/Lazarus/Render_Demo/_299_FlowFieldLab/screenshot.jpg)
+![_299_FlowFieldLab — 旋度流场](demo/Lazarus/Render_Demo/_299_FlowFieldLab/screenshot.jpg)
 
-**`_300_VoronoiLab` — VORONOI FRACTURE**
+**`_300_VoronoiLab` — 沃罗诺伊碎裂**
 
-![_300_VoronoiLab — VORONOI FRACTURE](demo/Lazarus/Render_Demo/_300_VoronoiLab/screenshot.jpg)
+![_300_VoronoiLab — 沃罗诺伊碎裂](demo/Lazarus/Render_Demo/_300_VoronoiLab/screenshot.jpg)
 
-**`_301_MetaballLab` — METABALL ISOLINE**
+**`_301_MetaballLab` — 融球等值线**
 
-![_301_MetaballLab — METABALL ISOLINE](demo/Lazarus/Render_Demo/_301_MetaballLab/screenshot.jpg)
+![_301_MetaballLab — 融球等值线](demo/Lazarus/Render_Demo/_301_MetaballLab/screenshot.jpg)
 
-**`_302_SpectrumLab` — SPECTRUM WATERFALL**
+**`_302_SpectrumLab` — 频谱瀑布图**
 
-![_302_SpectrumLab — SPECTRUM WATERFALL](demo/Lazarus/Render_Demo/_302_SpectrumLab/screenshot.jpg)
+![_302_SpectrumLab — 频谱瀑布图](demo/Lazarus/Render_Demo/_302_SpectrumLab/screenshot.jpg)
 
-**`_303_BoidsLab` — BOIDS WITH A HASH**
+**`_303_BoidsLab` — 哈希加速的 Boids 群集**
 
-![_303_BoidsLab — BOIDS WITH A HASH](demo/Lazarus/Render_Demo/_303_BoidsLab/screenshot.jpg)
+![_303_BoidsLab — 哈希加速的 Boids 群集](demo/Lazarus/Render_Demo/_303_BoidsLab/screenshot.jpg)
 
-**`_304_RibbonLab` — CATMULL ROM RIBBON**
+**`_304_RibbonLab` — Catmull-Rom 飘带**
 
-![_304_RibbonLab — CATMULL ROM RIBBON](demo/Lazarus/Render_Demo/_304_RibbonLab/screenshot.jpg)
+![_304_RibbonLab — Catmull-Rom 飘带](demo/Lazarus/Render_Demo/_304_RibbonLab/screenshot.jpg)
 
-**`_305_ReactionLab` — GRAY SCOTT FIELDS**
+**`_305_ReactionLab` — 格雷-斯科特反应扩散场**
 
-![_305_ReactionLab — GRAY SCOTT FIELDS](demo/Lazarus/Render_Demo/_305_ReactionLab/screenshot.jpg)
+![_305_ReactionLab — 格雷-斯科特反应扩散场](demo/Lazarus/Render_Demo/_305_ReactionLab/screenshot.jpg)
 
-**`_306_PathLab` — A STAR ON A GRID**
+**`_306_PathLab` — 网格 A* 寻路**
 
-![_306_PathLab — A STAR ON A GRID](demo/Lazarus/Render_Demo/_306_PathLab/screenshot.jpg)
+![_306_PathLab — 网格 A* 寻路](demo/Lazarus/Render_Demo/_306_PathLab/screenshot.jpg)
 
-**`_307_LSystemLab` — L SYSTEM GARDEN**
+**`_307_LSystemLab` — L 系统花园**
 
-![_307_LSystemLab — L SYSTEM GARDEN](demo/Lazarus/Render_Demo/_307_LSystemLab/screenshot.jpg)
+![_307_LSystemLab — L 系统花园](demo/Lazarus/Render_Demo/_307_LSystemLab/screenshot.jpg)
 
-**`_308_ClothLab` — VERLET CLOTH**
+**`_308_ClothLab` — Verlet 布料**
 
-![_308_ClothLab — VERLET CLOTH](demo/Lazarus/Render_Demo/_308_ClothLab/screenshot.jpg)
+![_308_ClothLab — Verlet 布料](demo/Lazarus/Render_Demo/_308_ClothLab/screenshot.jpg)
 
-**`_309_TerrainLab` — CONTOUR TERRAIN**
+**`_309_TerrainLab` — 等高线地形**
 
-![_309_TerrainLab — CONTOUR TERRAIN](demo/Lazarus/Render_Demo/_309_TerrainLab/screenshot.jpg)
+![_309_TerrainLab — 等高线地形](demo/Lazarus/Render_Demo/_309_TerrainLab/screenshot.jpg)
 
-**`_310_HullLab` — CONVEX HULL SWEEP**
+**`_310_HullLab` — 凸包扫描**
 
-![_310_HullLab — CONVEX HULL SWEEP](demo/Lazarus/Render_Demo/_310_HullLab/screenshot.jpg)
+![_310_HullLab — 凸包扫描](demo/Lazarus/Render_Demo/_310_HullLab/screenshot.jpg)
 
-**`_311_WaveLab` — WAVE INTERFERENCE**
+**`_311_WaveLab` — 波的干涉**
 
-![_311_WaveLab — WAVE INTERFERENCE](demo/Lazarus/Render_Demo/_311_WaveLab/screenshot.jpg)
+![_311_WaveLab — 波的干涉](demo/Lazarus/Render_Demo/_311_WaveLab/screenshot.jpg)
 
-**`_312_LifeLab` — LIFE ON A GRID**
+**`_312_LifeLab` — 网格生命游戏**
 
-![_312_LifeLab — LIFE ON A GRID](demo/Lazarus/Render_Demo/_312_LifeLab/screenshot.jpg)
+![_312_LifeLab — 网格生命游戏](demo/Lazarus/Render_Demo/_312_LifeLab/screenshot.jpg)
 
-**`_313_CircleLab` — SMALLEST ENCLOSING CIRCLE**
+**`_313_CircleLab` — 最小包围圆**
 
-![_313_CircleLab — SMALLEST ENCLOSING CIRCLE](demo/Lazarus/Render_Demo/_313_CircleLab/screenshot.jpg)
+![_313_CircleLab — 最小包围圆](demo/Lazarus/Render_Demo/_313_CircleLab/screenshot.jpg)
 
-**`_314_KMeansLab` — K MEANS CLUSTERS**
+**`_314_KMeansLab` — K 均值聚类**
 
-![_314_KMeansLab — K MEANS CLUSTERS](demo/Lazarus/Render_Demo/_314_KMeansLab/screenshot.jpg)
+![_314_KMeansLab — K 均值聚类](demo/Lazarus/Render_Demo/_314_KMeansLab/screenshot.jpg)
 
-**`_315_SortLab` — SORT RACE**
+**`_315_SortLab` — 排序竞赛**
 
-![_315_SortLab — SORT RACE](demo/Lazarus/Render_Demo/_315_SortLab/screenshot.jpg)
+![_315_SortLab — 排序竞赛](demo/Lazarus/Render_Demo/_315_SortLab/screenshot.jpg)
 
-**`_316_DelaunayLab` — DELAUNAY MESH**
+**`_316_DelaunayLab` — Delaunay 三角网**
 
-![_316_DelaunayLab — DELAUNAY MESH](demo/Lazarus/Render_Demo/_316_DelaunayLab/screenshot.jpg)
+![_316_DelaunayLab — Delaunay 三角网](demo/Lazarus/Render_Demo/_316_DelaunayLab/screenshot.jpg)
 
-**`_317_HilbertLab` — HILBERT RANGES**
+**`_317_HilbertLab` — 希尔伯特曲线范围**
 
-![_317_HilbertLab — HILBERT RANGES](demo/Lazarus/Render_Demo/_317_HilbertLab/screenshot.jpg)
+![_317_HilbertLab — 希尔伯特曲线范围](demo/Lazarus/Render_Demo/_317_HilbertLab/screenshot.jpg)
 
-**`_318_ContourLab` — MARCHING SQUARES**
+**`_318_ContourLab` — 移动正方形等值线**
 
-![_318_ContourLab — MARCHING SQUARES](demo/Lazarus/Render_Demo/_318_ContourLab/screenshot.jpg)
+![_318_ContourLab — 移动正方形等值线](demo/Lazarus/Render_Demo/_318_ContourLab/screenshot.jpg)
 
-**`_319_RaycastLab` — RAYCAST CORRIDOR**
+**`_319_RaycastLab` — 光线投射走廊**
 
-![_319_RaycastLab — RAYCAST CORRIDOR](demo/Lazarus/Render_Demo/_319_RaycastLab/screenshot.jpg)
+![_319_RaycastLab — 光线投射走廊](demo/Lazarus/Render_Demo/_319_RaycastLab/screenshot.jpg)
 
-**`_320_JuliaLab` — JULIA RASTER**
+**`_320_JuliaLab` — 朱利亚集光栅图**
 
-![_320_JuliaLab — JULIA RASTER](demo/Lazarus/Render_Demo/_320_JuliaLab/screenshot.jpg)
+![_320_JuliaLab — 朱利亚集光栅图](demo/Lazarus/Render_Demo/_320_JuliaLab/screenshot.jpg)
 
-**`_321_FourierLab` — FOURIER EPICYCLES**
+**`_321_FourierLab` — 傅里叶本轮**
 
-![_321_FourierLab — FOURIER EPICYCLES](demo/Lazarus/Render_Demo/_321_FourierLab/screenshot.jpg)
+![_321_FourierLab — 傅里叶本轮](demo/Lazarus/Render_Demo/_321_FourierLab/screenshot.jpg)
 
-**`_322_Coord3DLab` — 3D COORDINATE LAB**
+**`_322_Coord3DLab` — 三维坐标实验室**
 
-![_322_Coord3DLab — 3D COORDINATE LAB](demo/Lazarus/Render_Demo/_322_Coord3DLab/screenshot.jpg)
+![_322_Coord3DLab — 三维坐标实验室](demo/Lazarus/Render_Demo/_322_Coord3DLab/screenshot.jpg)
 
-**`_323_ShadowWallLab` — Shadow Wall Lab**
+**`_323_ShadowWallLab` — 阴影墙实验室**
 
-![_323_ShadowWallLab — Shadow Wall Lab](demo/Lazarus/Render_Demo/_323_ShadowWallLab/screenshot.jpg)
+![_323_ShadowWallLab — 阴影墙实验室](demo/Lazarus/Render_Demo/_323_ShadowWallLab/screenshot.jpg)
 
-**`_324_Scene3DGraph` — 3D Scene Graph**
+**`_324_Scene3DGraph` — 三维场景图**
 
-![_324_Scene3DGraph — 3D Scene Graph](demo/Lazarus/Render_Demo/_324_Scene3DGraph/screenshot.jpg)
+![_324_Scene3DGraph — 三维场景图](demo/Lazarus/Render_Demo/_324_Scene3DGraph/screenshot.jpg)
 
-**`_325_Scene3DStage` — 3D Scene Stage**
+**`_325_Scene3DStage` — 三维场景舞台**
 
-![_325_Scene3DStage — 3D Scene Stage](demo/Lazarus/Render_Demo/_325_Scene3DStage/screenshot.jpg)
+![_325_Scene3DStage — 三维场景舞台](demo/Lazarus/Render_Demo/_325_Scene3DStage/screenshot.jpg)
 
-**`_326_UIKitchen` — UI Kitchen**
+**`_326_UIKitchen` — 界面厨房**
 
-![_326_UIKitchen — UI Kitchen](demo/Lazarus/Render_Demo/_326_UIKitchen/screenshot.jpg)
+![_326_UIKitchen — 界面厨房](demo/Lazarus/Render_Demo/_326_UIKitchen/screenshot.jpg)
 
-**`_327_WindowStack` — Window Stack**
+**`_327_WindowStack` — 窗口堆栈**
 
-![_327_WindowStack — Window Stack](demo/Lazarus/Render_Demo/_327_WindowStack/screenshot.jpg)
+![_327_WindowStack — 窗口堆栈](demo/Lazarus/Render_Demo/_327_WindowStack/screenshot.jpg)
 
-**`_328_TextStudio` — Text Studio**
+**`_328_TextStudio` — 文本工作室**
 
-![_328_TextStudio — Text Studio](demo/Lazarus/Render_Demo/_328_TextStudio/screenshot.jpg)
+![_328_TextStudio — 文本工作室](demo/Lazarus/Render_Demo/_328_TextStudio/screenshot.jpg)
 
-**`_329_FormFlow` — Form Flow**
+**`_329_FormFlow` — 表单流**
 
-![_329_FormFlow — Form Flow](demo/Lazarus/Render_Demo/_329_FormFlow/screenshot.jpg)
+![_329_FormFlow — 表单流](demo/Lazarus/Render_Demo/_329_FormFlow/screenshot.jpg)
 
-**`_330_MenuLab` — Menu Lab**
+**`_330_MenuLab` — 菜单实验室**
 
-![_330_MenuLab — Menu Lab](demo/Lazarus/Render_Demo/_330_MenuLab/screenshot.jpg)
+![_330_MenuLab — 菜单实验室](demo/Lazarus/Render_Demo/_330_MenuLab/screenshot.jpg)
 
-**`_331_ClipLab` — Clip Lab**
+**`_331_ClipLab` — 裁剪实验室**
 
-![_331_ClipLab — Clip Lab](demo/Lazarus/Render_Demo/_331_ClipLab/screenshot.jpg)
+![_331_ClipLab — 裁剪实验室](demo/Lazarus/Render_Demo/_331_ClipLab/screenshot.jpg)
 
-**`_332_ItemList` — Item List**
+**`_332_ItemList` — 条目列表**
 
-![_332_ItemList — Item List](demo/Lazarus/Render_Demo/_332_ItemList/screenshot.jpg)
+![_332_ItemList — 条目列表](demo/Lazarus/Render_Demo/_332_ItemList/screenshot.jpg)
 
-**`_333_Gallery` — Gallery**
+**`_333_Gallery` — 图廊**
 
-![_333_Gallery — Gallery](demo/Lazarus/Render_Demo/_333_Gallery/screenshot.jpg)
+![_333_Gallery — 图廊](demo/Lazarus/Render_Demo/_333_Gallery/screenshot.jpg)
 
-**`_334_FlyIn` — Fly-in**
+**`_334_FlyIn` — 飞入效果**
 
-![_334_FlyIn — Fly-in](demo/Lazarus/Render_Demo/_334_FlyIn/screenshot.jpg)
+![_334_FlyIn — 飞入效果](demo/Lazarus/Render_Demo/_334_FlyIn/screenshot.jpg)
 
-**`_335_AppShell` — App Shell**
+**`_335_AppShell` — 应用外壳**
 
-![_335_AppShell — App Shell](demo/Lazarus/Render_Demo/_335_AppShell/screenshot.jpg)
+![_335_AppShell — 应用外壳](demo/Lazarus/Render_Demo/_335_AppShell/screenshot.jpg)
 
-**`_336_AutoSize` — Auto Size**
+**`_336_AutoSize` — 自适应尺寸**
 
-![_336_AutoSize — Auto Size](demo/Lazarus/Render_Demo/_336_AutoSize/screenshot.jpg)
-
+![_336_AutoSize — 自适应尺寸](demo/Lazarus/Render_Demo/_336_AutoSize/screenshot.jpg)
 
 ### Lazarus（LCL） · CVTool_Demo（78 台）— 计算机视觉算子
 
-**`_601_CvTool_Overview` — CVTOOL capability board**
+**`_601_CvTool_Overview` — CVTool 能力总览板**
 
-![_601_CvTool_Overview — CVTOOL capability board](demo/Lazarus/CVTool_Demo/_601_CvTool_Overview/screenshot.jpg)
+![_601_CvTool_Overview — CVTool 能力总览板](demo/Lazarus/CVTool_Demo/_601_CvTool_Overview/screenshot.jpg)
 
-**`_602_CvTool_GrayThreshold` — Grey, colour and threshold**
+**`_602_CvTool_GrayThreshold` — 灰度、彩色与阈值**
 
-![_602_CvTool_GrayThreshold — Grey, colour and threshold](demo/Lazarus/CVTool_Demo/_602_CvTool_GrayThreshold/screenshot.jpg)
+![_602_CvTool_GrayThreshold — 灰度、彩色与阈值](demo/Lazarus/CVTool_Demo/_602_CvTool_GrayThreshold/screenshot.jpg)
 
-**`_603_CvTool_Filters` — Denoise filters**
+**`_603_CvTool_Filters` — 降噪滤波**
 
-![_603_CvTool_Filters — Denoise filters](demo/Lazarus/CVTool_Demo/_603_CvTool_Filters/screenshot.jpg)
+![_603_CvTool_Filters — 降噪滤波](demo/Lazarus/CVTool_Demo/_603_CvTool_Filters/screenshot.jpg)
 
-**`_604_CvTool_Edges` — Edge operators**
+**`_604_CvTool_Edges` — 边缘算子**
 
-![_604_CvTool_Edges — Edge operators](demo/Lazarus/CVTool_Demo/_604_CvTool_Edges/screenshot.jpg)
+![_604_CvTool_Edges — 边缘算子](demo/Lazarus/CVTool_Demo/_604_CvTool_Edges/screenshot.jpg)
 
-**`_605_CvTool_Morphology` — Morphology operators**
+**`_605_CvTool_Morphology` — 形态学算子**
 
-![_605_CvTool_Morphology — Morphology operators](demo/Lazarus/CVTool_Demo/_605_CvTool_Morphology/screenshot.jpg)
+![_605_CvTool_Morphology — 形态学算子](demo/Lazarus/CVTool_Demo/_605_CvTool_Morphology/screenshot.jpg)
 
-**`_606_CvTool_Components` — Components and moments**
+**`_606_CvTool_Components` — 连通域与矩**
 
-![_606_CvTool_Components — Components and moments](demo/Lazarus/CVTool_Demo/_606_CvTool_Components/screenshot.jpg)
+![_606_CvTool_Components — 连通域与矩](demo/Lazarus/CVTool_Demo/_606_CvTool_Components/screenshot.jpg)
 
-**`_607_CvTool_Geometry` — Resample and warp**
+**`_607_CvTool_Geometry` — 重采样与形变**
 
-![_607_CvTool_Geometry — Resample and warp](demo/Lazarus/CVTool_Demo/_607_CvTool_Geometry/screenshot.jpg)
+![_607_CvTool_Geometry — 重采样与形变](demo/Lazarus/CVTool_Demo/_607_CvTool_Geometry/screenshot.jpg)
 
-**`_608_CvTool_Corners` — Corner detectors**
+**`_608_CvTool_Corners` — 角点检测器**
 
-![_608_CvTool_Corners — Corner detectors](demo/Lazarus/CVTool_Demo/_608_CvTool_Corners/screenshot.jpg)
+![_608_CvTool_Corners — 角点检测器](demo/Lazarus/CVTool_Demo/_608_CvTool_Corners/screenshot.jpg)
 
-**`_609_CvTool_Matching` — ORB and BRISK matching**
+**`_609_CvTool_Matching` — ORB 与 BRISK 匹配**
 
-![_609_CvTool_Matching — ORB and BRISK matching](demo/Lazarus/CVTool_Demo/_609_CvTool_Matching/screenshot.jpg)
+![_609_CvTool_Matching — ORB 与 BRISK 匹配](demo/Lazarus/CVTool_Demo/_609_CvTool_Matching/screenshot.jpg)
 
-**`_610_CvTool_SiftSurf` — SIFT and SURF**
+**`_610_CvTool_SiftSurf` — SIFT 与 SURF**
 
-![_610_CvTool_SiftSurf — SIFT and SURF](demo/Lazarus/CVTool_Demo/_610_CvTool_SiftSurf/screenshot.jpg)
+![_610_CvTool_SiftSurf — SIFT 与 SURF](demo/Lazarus/CVTool_Demo/_610_CvTool_SiftSurf/screenshot.jpg)
 
-**`_611_CvTool_Hough` — Hough circles**
+**`_611_CvTool_Hough` — 霍夫圆检测**
 
-![_611_CvTool_Hough — Hough circles](demo/Lazarus/CVTool_Demo/_611_CvTool_Hough/screenshot.jpg)
+![_611_CvTool_Hough — 霍夫圆检测](demo/Lazarus/CVTool_Demo/_611_CvTool_Hough/screenshot.jpg)
 
-**`_612_CvTool_TemplateMatch` — Template matching**
+**`_612_CvTool_TemplateMatch` — 模板匹配**
 
-![_612_CvTool_TemplateMatch — Template matching](demo/Lazarus/CVTool_Demo/_612_CvTool_TemplateMatch/screenshot.jpg)
+![_612_CvTool_TemplateMatch — 模板匹配](demo/Lazarus/CVTool_Demo/_612_CvTool_TemplateMatch/screenshot.jpg)
 
-**`_613_CvTool_Codes` — QR and EAN-13**
+**`_613_CvTool_Codes` — 二维码与 EAN-13 条码**
 
-![_613_CvTool_Codes — QR and EAN-13](demo/Lazarus/CVTool_Demo/_613_CvTool_Codes/screenshot.jpg)
+![_613_CvTool_Codes — 二维码与 EAN-13 条码](demo/Lazarus/CVTool_Demo/_613_CvTool_Codes/screenshot.jpg)
 
-**`_614_CvTool_InpaintClahe` — Inpaint and CLAHE**
+**`_614_CvTool_InpaintClahe` — 图像修复与 CLAHE**
 
-![_614_CvTool_InpaintClahe — Inpaint and CLAHE](demo/Lazarus/CVTool_Demo/_614_CvTool_InpaintClahe/screenshot.jpg)
+![_614_CvTool_InpaintClahe — 图像修复与 CLAHE](demo/Lazarus/CVTool_Demo/_614_CvTool_InpaintClahe/screenshot.jpg)
 
-**`_615_CvTool_MserBlobHog` — MSER, blobs and HOG**
+**`_615_CvTool_MserBlobHog` — MSER、斑点与 HOG**
 
-![_615_CvTool_MserBlobHog — MSER, blobs and HOG](demo/Lazarus/CVTool_Demo/_615_CvTool_MserBlobHog/screenshot.jpg)
+![_615_CvTool_MserBlobHog — MSER、斑点与 HOG](demo/Lazarus/CVTool_Demo/_615_CvTool_MserBlobHog/screenshot.jpg)
 
-**`_616_CvTool_Pipeline` — One pipeline, end to end**
+**`_616_CvTool_Pipeline` — 一条端到端流水线**
 
-![_616_CvTool_Pipeline — One pipeline, end to end](demo/Lazarus/CVTool_Demo/_616_CvTool_Pipeline/screenshot.jpg)
+![_616_CvTool_Pipeline — 一条端到端流水线](demo/Lazarus/CVTool_Demo/_616_CvTool_Pipeline/screenshot.jpg)
 
-**`_617_CvTool_Invariants` — Invariants and exactness**
+**`_617_CvTool_Invariants` — 不变量与精确性**
 
-![_617_CvTool_Invariants — Invariants and exactness](demo/Lazarus/CVTool_Demo/_617_CvTool_Invariants/screenshot.jpg)
+![_617_CvTool_Invariants — 不变量与精确性](demo/Lazarus/CVTool_Demo/_617_CvTool_Invariants/screenshot.jpg)
 
-**`_618_CvTool_Resample` — Resampling: kernels, aliasing, pyramids**
+**`_618_CvTool_Resample` — 重采样：核函数、混叠与金字塔**
 
-![_618_CvTool_Resample — Resampling: kernels, aliasing, pyramids](demo/Lazarus/CVTool_Demo/_618_CvTool_Resample/screenshot.jpg)
+![_618_CvTool_Resample — 重采样：核函数、混叠与金字塔](demo/Lazarus/CVTool_Demo/_618_CvTool_Resample/screenshot.jpg)
 
-**`_619_CvTool_BinaryDesc` — Binary descriptors: Brisk and Orb**
+**`_619_CvTool_BinaryDesc` — 二值描述子：BRISK 与 ORB**
 
-![_619_CvTool_BinaryDesc — Binary descriptors: Brisk and Orb](demo/Lazarus/CVTool_Demo/_619_CvTool_BinaryDesc/screenshot.jpg)
+![_619_CvTool_BinaryDesc — 二值描述子：BRISK 与 ORB](demo/Lazarus/CVTool_Demo/_619_CvTool_BinaryDesc/screenshot.jpg)
 
-**`_620_CvTool_ColorRange` — Colour spaces and range masks**
+**`_620_CvTool_ColorRange` — 色彩空间与范围掩码**
 
-![_620_CvTool_ColorRange — Colour spaces and range masks](demo/Lazarus/CVTool_Demo/_620_CvTool_ColorRange/screenshot.jpg)
+![_620_CvTool_ColorRange — 色彩空间与范围掩码](demo/Lazarus/CVTool_Demo/_620_CvTool_ColorRange/screenshot.jpg)
 
-**`_621_CvTool_Arithmetic` — Pixel arithmetic, LUT, normalise**
+**`_621_CvTool_Arithmetic` — 像素算术、查找表与归一化**
 
-![_621_CvTool_Arithmetic — Pixel arithmetic, LUT, normalise](demo/Lazarus/CVTool_Demo/_621_CvTool_Arithmetic/screenshot.jpg)
+![_621_CvTool_Arithmetic — 像素算术、查找表与归一化](demo/Lazarus/CVTool_Demo/_621_CvTool_Arithmetic/screenshot.jpg)
 
-**`_622_CvTool_Border` — Border extrapolation and polar warp**
+**`_622_CvTool_Border` — 边界外推与极坐标形变**
 
-![_622_CvTool_Border — Border extrapolation and polar warp](demo/Lazarus/CVTool_Demo/_622_CvTool_Border/screenshot.jpg)
+![_622_CvTool_Border — 边界外推与极坐标形变](demo/Lazarus/CVTool_Demo/_622_CvTool_Border/screenshot.jpg)
 
-**`_623_CvTool_Contours` — Contours, hulls and shape matching**
+**`_623_CvTool_Contours` — 轮廓、凸包与形状匹配**
 
-![_623_CvTool_Contours — Contours, hulls and shape matching](demo/Lazarus/CVTool_Demo/_623_CvTool_Contours/screenshot.jpg)
+![_623_CvTool_Contours — 轮廓、凸包与形状匹配](demo/Lazarus/CVTool_Demo/_623_CvTool_Contours/screenshot.jpg)
 
-**`_624_CvTool_ShapeFit` — Fitting geometry to contours**
+**`_624_CvTool_ShapeFit` — 轮廓几何拟合**
 
-![_624_CvTool_ShapeFit — Fitting geometry to contours](demo/Lazarus/CVTool_Demo/_624_CvTool_ShapeFit/screenshot.jpg)
+![_624_CvTool_ShapeFit — 轮廓几何拟合](demo/Lazarus/CVTool_Demo/_624_CvTool_ShapeFit/screenshot.jpg)
 
-**`_625_CvTool_Histogram` — Histograms, statistics, reductions**
+**`_625_CvTool_Histogram` — 直方图、统计与归约**
 
-![_625_CvTool_Histogram — Histograms, statistics, reductions](demo/Lazarus/CVTool_Demo/_625_CvTool_Histogram/screenshot.jpg)
+![_625_CvTool_Histogram — 直方图、统计与归约](demo/Lazarus/CVTool_Demo/_625_CvTool_Histogram/screenshot.jpg)
 
-**`_626_CvTool_Segment` — Flood fill, k-means, watershed, grabcut**
+**`_626_CvTool_Segment` — 漫水填充、K 均值、分水岭与 GrabCut**
 
-![_626_CvTool_Segment — Flood fill, k-means, watershed, grabcut](demo/Lazarus/CVTool_Demo/_626_CvTool_Segment/screenshot.jpg)
+![_626_CvTool_Segment — 漫水填充、K 均值、分水岭与 GrabCut](demo/Lazarus/CVTool_Demo/_626_CvTool_Segment/screenshot.jpg)
 
-**`_627_CvTool_GeometryOps` — Flip, transpose, rotate, concat, subpix**
+**`_627_CvTool_GeometryOps` — 翻转、转置、旋转、拼接与亚像素**
 
-![_627_CvTool_GeometryOps — Flip, transpose, rotate, concat, subpix](demo/Lazarus/CVTool_Demo/_627_CvTool_GeometryOps/screenshot.jpg)
+![_627_CvTool_GeometryOps — 翻转、转置、旋转、拼接与亚像素](demo/Lazarus/CVTool_Demo/_627_CvTool_GeometryOps/screenshot.jpg)
 
-**`_628_CvTool_Filters2D` — Custom kernels, separable, variance, gabor**
+**`_628_CvTool_Filters2D` — 自定义核、可分离滤波、方差滤波与 Gabor**
 
-![_628_CvTool_Filters2D — Custom kernels, separable, variance, gabor](demo/Lazarus/CVTool_Demo/_628_CvTool_Filters2D/screenshot.jpg)
+![_628_CvTool_Filters2D — 自定义核、可分离滤波、方差滤波与 Gabor](demo/Lazarus/CVTool_Demo/_628_CvTool_Filters2D/screenshot.jpg)
 
-**`_629_CvTool_Motion3D` — Phase correlate, optical flow, homography, projection**
+**`_629_CvTool_Motion3D` — 相位相关、光流、单应与投影**
 
-![_629_CvTool_Motion3D — Phase correlate, optical flow, homography, projection](demo/Lazarus/CVTool_Demo/_629_CvTool_Motion3D/screenshot.jpg)
+![_629_CvTool_Motion3D — 相位相关、光流、单应与投影](demo/Lazarus/CVTool_Demo/_629_CvTool_Motion3D/screenshot.jpg)
 
-**`_630_CvTool_PhotoColor` — Otsu, Hough lines, seamless clone, HLS**
+**`_630_CvTool_PhotoColor` — 大津阈值、霍夫直线、无缝克隆与 HLS**
 
-![_630_CvTool_PhotoColor — Otsu, Hough lines, seamless clone, HLS](demo/Lazarus/CVTool_Demo/_630_CvTool_PhotoColor/screenshot.jpg)
+![_630_CvTool_PhotoColor — 大津阈值、霍夫直线、无缝克隆与 HLS](demo/Lazarus/CVTool_Demo/_630_CvTool_PhotoColor/screenshot.jpg)
 
-**`_631_CvTool_ChannelsAlg` — Channels and linear algebra**
+**`_631_CvTool_ChannelsAlg` — 通道与线性代数**
 
-![_631_CvTool_ChannelsAlg — Channels and linear algebra](demo/Lazarus/CVTool_Demo/_631_CvTool_ChannelsAlg/screenshot.jpg)
+![_631_CvTool_ChannelsAlg — 通道与线性代数](demo/Lazarus/CVTool_Demo/_631_CvTool_ChannelsAlg/screenshot.jpg)
 
-**`_632_CvTool_DerivModes` — Derivative kernels, threshold modes, undistortion**
+**`_632_CvTool_DerivModes` — 导数核、阈值模式与去畸变**
 
-![_632_CvTool_DerivModes — Derivative kernels, threshold modes, undistortion](demo/Lazarus/CVTool_Demo/_632_CvTool_DerivModes/screenshot.jpg)
+![_632_CvTool_DerivModes — 导数核、阈值模式与去畸变](demo/Lazarus/CVTool_Demo/_632_CvTool_DerivModes/screenshot.jpg)
 
-**`_633_CvTool_Pyramid` — Gaussian pyramid, exactly**
+**`_633_CvTool_Pyramid` — 高斯金字塔的精确重建**
 
-![_633_CvTool_Pyramid — Gaussian pyramid, exactly](demo/Lazarus/CVTool_Demo/_633_CvTool_Pyramid/screenshot.jpg)
+![_633_CvTool_Pyramid — 高斯金字塔的精确重建](demo/Lazarus/CVTool_Demo/_633_CvTool_Pyramid/screenshot.jpg)
 
-**`_634_CvTool_Clahe` — CLAHE, tile by tile**
+**`_634_CvTool_Clahe` — 逐块 CLAHE**
 
-![_634_CvTool_Clahe — CLAHE, tile by tile](demo/Lazarus/CVTool_Demo/_634_CvTool_Clahe/screenshot.jpg)
+![_634_CvTool_Clahe — 逐块 CLAHE](demo/Lazarus/CVTool_Demo/_634_CvTool_Clahe/screenshot.jpg)
 
-**`_635_CvTool_FloodFill` — Flood fill, by the rules**
+**`_635_CvTool_FloodFill` — 按规则漫水填充**
 
-![_635_CvTool_FloodFill — Flood fill, by the rules](demo/Lazarus/CVTool_Demo/_635_CvTool_FloodFill/screenshot.jpg)
+![_635_CvTool_FloodFill — 按规则漫水填充](demo/Lazarus/CVTool_Demo/_635_CvTool_FloodFill/screenshot.jpg)
 
-**`_636_CvTool_GrabCut` — GrabCut convergence**
+**`_636_CvTool_GrabCut` — GrabCut 收敛性**
 
-![_636_CvTool_GrabCut — GrabCut convergence](demo/Lazarus/CVTool_Demo/_636_CvTool_GrabCut/screenshot.jpg)
+![_636_CvTool_GrabCut — GrabCut 收敛性](demo/Lazarus/CVTool_Demo/_636_CvTool_GrabCut/screenshot.jpg)
 
-**`_637_CvTool_Bilateral` — Bilateral, knob by knob**
+**`_637_CvTool_Bilateral` — 双边滤波参数逐项调校**
 
-![_637_CvTool_Bilateral — Bilateral, knob by knob](demo/Lazarus/CVTool_Demo/_637_CvTool_Bilateral/screenshot.jpg)
+![_637_CvTool_Bilateral — 双边滤波参数逐项调校](demo/Lazarus/CVTool_Demo/_637_CvTool_Bilateral/screenshot.jpg)
 
-**`_638_CvTool_HoughGrid` — Hough accumulator resolution**
+**`_638_CvTool_HoughGrid` — 霍夫累加器分辨率**
 
-![_638_CvTool_HoughGrid — Hough accumulator resolution](demo/Lazarus/CVTool_Demo/_638_CvTool_HoughGrid/screenshot.jpg)
+![_638_CvTool_HoughGrid — 霍夫累加器分辨率](demo/Lazarus/CVTool_Demo/_638_CvTool_HoughGrid/screenshot.jpg)
 
-**`_639_CvTool_CannyParams` — Canny: aperture, hysteresis, L1 or L2**
+**`_639_CvTool_CannyParams` — Canny：孔径、滞后阈值、L1 或 L2**
 
-![_639_CvTool_CannyParams — Canny: aperture, hysteresis, L1 or L2](demo/Lazarus/CVTool_Demo/_639_CvTool_CannyParams/screenshot.jpg)
+![_639_CvTool_CannyParams — Canny：孔径、滞后阈值、L1 或 L2](demo/Lazarus/CVTool_Demo/_639_CvTool_CannyParams/screenshot.jpg)
 
-**`_640_CvTool_KMeans` — K-means quantization: how many levels?**
+**`_640_CvTool_KMeans` — K 均值量化：分多少级？**
 
-![_640_CvTool_KMeans — K-means quantization: how many levels?](demo/Lazarus/CVTool_Demo/_640_CvTool_KMeans/screenshot.jpg)
+![_640_CvTool_KMeans — K 均值量化：分多少级？](demo/Lazarus/CVTool_Demo/_640_CvTool_KMeans/screenshot.jpg)
 
-**`_641_CvTool_Watershed` — Watershed: markers decide the basins**
+**`_641_CvTool_Watershed` — 分水岭：标记决定分水盆地**
 
-![_641_CvTool_Watershed — Watershed: markers decide the basins](demo/Lazarus/CVTool_Demo/_641_CvTool_Watershed/screenshot.jpg)
+![_641_CvTool_Watershed — 分水岭：标记决定分水盆地](demo/Lazarus/CVTool_Demo/_641_CvTool_Watershed/screenshot.jpg)
 
-**`_642_CvTool_HuMatch` — Hu moments: rotate, scale, match**
+**`_642_CvTool_HuMatch` — Hu 矩：旋转、缩放与匹配**
 
-![_642_CvTool_HuMatch — Hu moments: rotate, scale, match](demo/Lazarus/CVTool_Demo/_642_CvTool_HuMatch/screenshot.jpg)
+![_642_CvTool_HuMatch — Hu 矩：旋转、缩放与匹配](demo/Lazarus/CVTool_Demo/_642_CvTool_HuMatch/screenshot.jpg)
 
-**`_643_CvTool_Surf` — SURF: threshold, octaves and invariance**
+**`_643_CvTool_Surf` — SURF：阈值、组数与不变性**
 
-![_643_CvTool_Surf — SURF: threshold, octaves and invariance](demo/Lazarus/CVTool_Demo/_643_CvTool_Surf/screenshot.jpg)
+![_643_CvTool_Surf — SURF：阈值、组数与不变性](demo/Lazarus/CVTool_Demo/_643_CvTool_Surf/screenshot.jpg)
 
-**`_644_CvTool_Inpaint` — Inpaint: radius, hole width and method**
+**`_644_CvTool_Inpaint` — 图像修复：半径、孔宽与方法**
 
-![_644_CvTool_Inpaint — Inpaint: radius, hole width and method](demo/Lazarus/CVTool_Demo/_644_CvTool_Inpaint/screenshot.jpg)
+![_644_CvTool_Inpaint — 图像修复：半径、孔宽与方法](demo/Lazarus/CVTool_Demo/_644_CvTool_Inpaint/screenshot.jpg)
 
-**`_645_CvTool_QrRobust` — QR: blur, scale, quiet zone, noise**
+**`_645_CvTool_QrRobust` — 二维码：模糊、缩放、静区与噪声**
 
-![_645_CvTool_QrRobust — QR: blur, scale, quiet zone, noise](demo/Lazarus/CVTool_Demo/_645_CvTool_QrRobust/screenshot.jpg)
+![_645_CvTool_QrRobust — 二维码：模糊、缩放、静区与噪声](demo/Lazarus/CVTool_Demo/_645_CvTool_QrRobust/screenshot.jpg)
 
-**`_646_CvTool_BarcodeWalls` — Barcode: module width, rows, blur, tilt**
+**`_646_CvTool_BarcodeWalls` — 条码：模块宽度、行数、模糊与倾斜**
 
-![_646_CvTool_BarcodeWalls — Barcode: module width, rows, blur, tilt](demo/Lazarus/CVTool_Demo/_646_CvTool_BarcodeWalls/screenshot.jpg)
+![_646_CvTool_BarcodeWalls — 条码：模块宽度、行数、模糊与倾斜](demo/Lazarus/CVTool_Demo/_646_CvTool_BarcodeWalls/screenshot.jpg)
 
-**`_647_CvTool_HogGrid` — HOG: cell, block stride, bins**
+**`_647_CvTool_HogGrid` — HOG：单元格、块步长与方向区间数**
 
-![_647_CvTool_HogGrid — HOG: cell, block stride, bins](demo/Lazarus/CVTool_Demo/_647_CvTool_HogGrid/screenshot.jpg)
+![_647_CvTool_HogGrid — HOG：单元格、块步长与方向区间数](demo/Lazarus/CVTool_Demo/_647_CvTool_HogGrid/screenshot.jpg)
 
-**`_648_CvTool_FlowParams` — Optical flow: window, levels, threshold**
+**`_648_CvTool_FlowParams` — 光流：窗口、层数与阈值**
 
-![_648_CvTool_FlowParams — Optical flow: window, levels, threshold](demo/Lazarus/CVTool_Demo/_648_CvTool_FlowParams/screenshot.jpg)
+![_648_CvTool_FlowParams — 光流：窗口、层数与阈值](demo/Lazarus/CVTool_Demo/_648_CvTool_FlowParams/screenshot.jpg)
 
-**`_649_CvTool_ThresholdModes` — Threshold: level, auto, polarity**
+**`_649_CvTool_ThresholdModes` — 阈值：阈值、自动与极性**
 
-![_649_CvTool_ThresholdModes — Threshold: level, auto, polarity](demo/Lazarus/CVTool_Demo/_649_CvTool_ThresholdModes/screenshot.jpg)
+![_649_CvTool_ThresholdModes — 阈值：阈值、自动与极性](demo/Lazarus/CVTool_Demo/_649_CvTool_ThresholdModes/screenshot.jpg)
 
-**`_650_CvTool_MorphShapes` — Morphology: shape, size, iteration**
+**`_650_CvTool_MorphShapes` — 形态学：形状、尺寸与迭代次数**
 
-![_650_CvTool_MorphShapes — Morphology: shape, size, iteration](demo/Lazarus/CVTool_Demo/_650_CvTool_MorphShapes/screenshot.jpg)
+![_650_CvTool_MorphShapes — 形态学：形状、尺寸与迭代次数](demo/Lazarus/CVTool_Demo/_650_CvTool_MorphShapes/screenshot.jpg)
 
-**`_651_CvTool_ComponentLabels` — Components: connectivity, area, stats**
+**`_651_CvTool_ComponentLabels` — 连通域：连通性、面积与统计**
 
-![_651_CvTool_ComponentLabels — Components: connectivity, area, stats](demo/Lazarus/CVTool_Demo/_651_CvTool_ComponentLabels/screenshot.jpg)
+![_651_CvTool_ComponentLabels — 连通域：连通性、面积与统计](demo/Lazarus/CVTool_Demo/_651_CvTool_ComponentLabels/screenshot.jpg)
 
-**`_652_CvTool_HoughBins` — Hough: rho step, theta step, votes**
+**`_652_CvTool_HoughBins` — 霍夫变换：ρ 步长、θ 步长与票数**
 
-![_652_CvTool_HoughBins — Hough: rho step, theta step, votes](demo/Lazarus/CVTool_Demo/_652_CvTool_HoughBins/screenshot.jpg)
+![_652_CvTool_HoughBins — 霍夫变换：ρ 步长、θ 步长与票数](demo/Lazarus/CVTool_Demo/_652_CvTool_HoughBins/screenshot.jpg)
 
-**`_653_CvTool_ResizeMethods` — Resize: nearest, linear, area, cubic**
+**`_653_CvTool_ResizeMethods` — 缩放：最近邻、线性、区域与三次插值**
 
-![_653_CvTool_ResizeMethods — Resize: nearest, linear, area, cubic](demo/Lazarus/CVTool_Demo/_653_CvTool_ResizeMethods/screenshot.jpg)
+![_653_CvTool_ResizeMethods — 缩放：最近邻、线性、区域与三次插值](demo/Lazarus/CVTool_Demo/_653_CvTool_ResizeMethods/screenshot.jpg)
 
-**`_654_CvTool_BlurKernels` — Blur: box, gaussian, median, bilateral**
+**`_654_CvTool_BlurKernels` — 模糊：方框、高斯、中值与双边**
 
-![_654_CvTool_BlurKernels — Blur: box, gaussian, median, bilateral](demo/Lazarus/CVTool_Demo/_654_CvTool_BlurKernels/screenshot.jpg)
+![_654_CvTool_BlurKernels — 模糊：方框、高斯、中值与双边](demo/Lazarus/CVTool_Demo/_654_CvTool_BlurKernels/screenshot.jpg)
 
-**`_655_CvTool_RemapWarp` — Remap vs warpAffine**
+**`_655_CvTool_RemapWarp` — 重映射与仿射变换对比**
 
-![_655_CvTool_RemapWarp — Remap vs warpAffine](demo/Lazarus/CVTool_Demo/_655_CvTool_RemapWarp/screenshot.jpg)
+![_655_CvTool_RemapWarp — 重映射与仿射变换对比](demo/Lazarus/CVTool_Demo/_655_CvTool_RemapWarp/screenshot.jpg)
 
-**`_656_CvTool_DistanceFields` — Distance: L1, L2 and chamfer**
+**`_656_CvTool_DistanceFields` — 距离变换：L1、L2 与倒角距离**
 
-![_656_CvTool_DistanceFields — Distance: L1, L2 and chamfer](demo/Lazarus/CVTool_Demo/_656_CvTool_DistanceFields/screenshot.jpg)
+![_656_CvTool_DistanceFields — 距离变换：L1、L2 与倒角距离](demo/Lazarus/CVTool_Demo/_656_CvTool_DistanceFields/screenshot.jpg)
 
-**`_657_CvTool_ChannelPlanes` — Channels: split, merge, alpha**
+**`_657_CvTool_ChannelPlanes` — 通道：分离、合并与透明通道**
 
-![_657_CvTool_ChannelPlanes — Channels: split, merge, alpha](demo/Lazarus/CVTool_Demo/_657_CvTool_ChannelPlanes/screenshot.jpg)
+![_657_CvTool_ChannelPlanes — 通道：分离、合并与透明通道](demo/Lazarus/CVTool_Demo/_657_CvTool_ChannelPlanes/screenshot.jpg)
 
-**`_658_CvTool_AffineFit` — Affine and perspective fit**
+**`_658_CvTool_AffineFit` — 仿射与透视拟合**
 
-![_658_CvTool_AffineFit — Affine and perspective fit](demo/Lazarus/CVTool_Demo/_658_CvTool_AffineFit/screenshot.jpg)
+![_658_CvTool_AffineFit — 仿射与透视拟合](demo/Lazarus/CVTool_Demo/_658_CvTool_AffineFit/screenshot.jpg)
 
-**`_659_CvTool_FilterExtra` — Separable, squared box, Gabor**
+**`_659_CvTool_FilterExtra` — 可分离滤波、平方方框与 Gabor**
 
-![_659_CvTool_FilterExtra — Separable, squared box, Gabor](demo/Lazarus/CVTool_Demo/_659_CvTool_FilterExtra/screenshot.jpg)
+![_659_CvTool_FilterExtra — 可分离滤波、平方方框与 Gabor](demo/Lazarus/CVTool_Demo/_659_CvTool_FilterExtra/screenshot.jpg)
 
-**`_660_CvTool_PolarShift` — Polar: rotation becomes a shift**
+**`_660_CvTool_PolarShift` — 极坐标：旋转化为平移**
 
-![_660_CvTool_PolarShift — Polar: rotation becomes a shift](demo/Lazarus/CVTool_Demo/_660_CvTool_PolarShift/screenshot.jpg)
+![_660_CvTool_PolarShift — 极坐标：旋转化为平移](demo/Lazarus/CVTool_Demo/_660_CvTool_PolarShift/screenshot.jpg)
 
-**`_661_CvTool_Accumulators` — Accumulate, reduce, sort**
+**`_661_CvTool_Accumulators` — 累加、归约与排序**
 
-![_661_CvTool_Accumulators — Accumulate, reduce, sort](demo/Lazarus/CVTool_Demo/_661_CvTool_Accumulators/screenshot.jpg)
+![_661_CvTool_Accumulators — 累加、归约与排序](demo/Lazarus/CVTool_Demo/_661_CvTool_Accumulators/screenshot.jpg)
 
-**`_662_CvTool_ShapeMetric` — MatchShapes: what it ignores**
+**`_662_CvTool_ShapeMetric` — 形状匹配：它忽略了什么**
 
-![_662_CvTool_ShapeMetric — MatchShapes: what it ignores](demo/Lazarus/CVTool_Demo/_662_CvTool_ShapeMetric/screenshot.jpg)
+![_662_CvTool_ShapeMetric — 形状匹配：它忽略了什么](demo/Lazarus/CVTool_Demo/_662_CvTool_ShapeMetric/screenshot.jpg)
 
-**`_663_CvTool_GreyMorph` — Grey morphology: the probe wins**
+**`_663_CvTool_GreyMorph` — 灰度形态学：探针胜出**
 
-![_663_CvTool_GreyMorph — Grey morphology: the probe wins](demo/Lazarus/CVTool_Demo/_663_CvTool_GreyMorph/screenshot.jpg)
+![_663_CvTool_GreyMorph — 灰度形态学：探针胜出](demo/Lazarus/CVTool_Demo/_663_CvTool_GreyMorph/screenshot.jpg)
 
-**`_664_CvTool_ColorSpaces` — Colour spaces: HSV, HLS, back**
+**`_664_CvTool_ColorSpaces` — 色彩空间：HSV、HLS 与转回原空间**
 
-![_664_CvTool_ColorSpaces — Colour spaces: HSV, HLS, back](demo/Lazarus/CVTool_Demo/_664_CvTool_ColorSpaces/screenshot.jpg)
+![_664_CvTool_ColorSpaces — 色彩空间：HSV、HLS 与转回原空间](demo/Lazarus/CVTool_Demo/_664_CvTool_ColorSpaces/screenshot.jpg)
 
-**`_665_CvTool_PyramidRecon` — Pyramids: what Laplacian puts back**
+**`_665_CvTool_PyramidRecon` — 金字塔：拉普拉斯还原了什么**
 
-![_665_CvTool_PyramidRecon — Pyramids: what Laplacian puts back](demo/Lazarus/CVTool_Demo/_665_CvTool_PyramidRecon/screenshot.jpg)
+![_665_CvTool_PyramidRecon — 金字塔：拉普拉斯还原了什么](demo/Lazarus/CVTool_Demo/_665_CvTool_PyramidRecon/screenshot.jpg)
 
-**`_666_CvTool_MomentOrientation` — Moments: which way the blob points**
+**`_666_CvTool_MomentOrientation` — 矩：斑块朝向哪里**
 
-![_666_CvTool_MomentOrientation — Moments: which way the blob points](demo/Lazarus/CVTool_Demo/_666_CvTool_MomentOrientation/screenshot.jpg)
+![_666_CvTool_MomentOrientation — 矩：斑块朝向哪里](demo/Lazarus/CVTool_Demo/_666_CvTool_MomentOrientation/screenshot.jpg)
 
-**`_667_CvTool_TransformAlgebra` — Affine algebra: order, pivot, inverse**
+**`_667_CvTool_TransformAlgebra` — 仿射代数：顺序、基准点与逆变换**
 
-![_667_CvTool_TransformAlgebra — Affine algebra: order, pivot, inverse](demo/Lazarus/CVTool_Demo/_667_CvTool_TransformAlgebra/screenshot.jpg)
+![_667_CvTool_TransformAlgebra — 仿射代数：顺序、基准点与逆变换](demo/Lazarus/CVTool_Demo/_667_CvTool_TransformAlgebra/screenshot.jpg)
 
-**`_668_CvTool_StatsNorms` — Statistics: norms, ties, 64 bit sums**
+**`_668_CvTool_StatsNorms` — 统计：范数、并列与 64 位求和**
 
-![_668_CvTool_StatsNorms — Statistics: norms, ties, 64 bit sums](demo/Lazarus/CVTool_Demo/_668_CvTool_StatsNorms/screenshot.jpg)
+![_668_CvTool_StatsNorms — 统计：范数、并列与 64 位求和](demo/Lazarus/CVTool_Demo/_668_CvTool_StatsNorms/screenshot.jpg)
 
-**`_669_CvTool_NormalizeModes` — Normalize: Alpha, Beta and four norms**
+**`_669_CvTool_NormalizeModes` — 归一化：Alpha、Beta 与四种范数**
 
-![_669_CvTool_NormalizeModes — Normalize: Alpha, Beta and four norms](demo/Lazarus/CVTool_Demo/_669_CvTool_NormalizeModes/screenshot.jpg)
+![_669_CvTool_NormalizeModes — 归一化：Alpha、Beta 与四种范数](demo/Lazarus/CVTool_Demo/_669_CvTool_NormalizeModes/screenshot.jpg)
 
-**`_670_CvTool_BlobFilters` — Blobs: threshold, area, circularity**
+**`_670_CvTool_BlobFilters` — 斑点：阈值、面积与圆度**
 
-![_670_CvTool_BlobFilters — Blobs: threshold, area, circularity](demo/Lazarus/CVTool_Demo/_670_CvTool_BlobFilters/screenshot.jpg)
+![_670_CvTool_BlobFilters — 斑点：阈值、面积与圆度](demo/Lazarus/CVTool_Demo/_670_CvTool_BlobFilters/screenshot.jpg)
 
-**`_671_CvTool_MserScale` — MSER: delta, variation, both polarities**
+**`_671_CvTool_MserScale` — MSER：delta、变化量与双极性**
 
-![_671_CvTool_MserScale — MSER: delta, variation, both polarities](demo/Lazarus/CVTool_Demo/_671_CvTool_MserScale/screenshot.jpg)
+![_671_CvTool_MserScale — MSER：delta、变化量与双极性](demo/Lazarus/CVTool_Demo/_671_CvTool_MserScale/screenshot.jpg)
 
-**`_672_CvTool_TemplateAlgebra` — Template match: six methods, one peak**
+**`_672_CvTool_TemplateAlgebra` — 模板匹配：六种方法，一个峰值**
 
-![_672_CvTool_TemplateAlgebra — Template match: six methods, one peak](demo/Lazarus/CVTool_Demo/_672_CvTool_TemplateAlgebra/screenshot.jpg)
+![_672_CvTool_TemplateAlgebra — 模板匹配：六种方法，一个峰值](demo/Lazarus/CVTool_Demo/_672_CvTool_TemplateAlgebra/screenshot.jpg)
 
-**`_673_CvTool_SvdRank` — PCA and SVD: rank, energy, conditioning**
+**`_673_CvTool_SvdRank` — PCA 与 SVD：秩、能量与条件数**
 
-![_673_CvTool_SvdRank — PCA and SVD: rank, energy, conditioning](demo/Lazarus/CVTool_Demo/_673_CvTool_SvdRank/screenshot.jpg)
+![_673_CvTool_SvdRank — PCA 与 SVD：秩、能量与条件数](demo/Lazarus/CVTool_Demo/_673_CvTool_SvdRank/screenshot.jpg)
 
-**`_674_CvTool_HomographyFit` — Homography: four points, outliers, degenerate sets**
+**`_674_CvTool_HomographyFit` — 单应估计：四点、外点与退化情形**
 
-![_674_CvTool_HomographyFit — Homography: four points, outliers, degenerate sets](demo/Lazarus/CVTool_Demo/_674_CvTool_HomographyFit/screenshot.jpg)
+![_674_CvTool_HomographyFit — 单应估计：四点、外点与退化情形](demo/Lazarus/CVTool_Demo/_674_CvTool_HomographyFit/screenshot.jpg)
 
-**`_675_CvTool_CameraModel` — Camera model: Rodrigues, project, undistort**
+**`_675_CvTool_CameraModel` — 相机模型：罗德里格斯、投影与去畸变**
 
-![_675_CvTool_CameraModel — Camera model: Rodrigues, project, undistort](demo/Lazarus/CVTool_Demo/_675_CvTool_CameraModel/screenshot.jpg)
+![_675_CvTool_CameraModel — 相机模型：罗德里格斯、投影与去畸变](demo/Lazarus/CVTool_Demo/_675_CvTool_CameraModel/screenshot.jpg)
 
-**`_676_CvTool_SiftScale` — SIFT: scale, orientation, descriptor**
+**`_676_CvTool_SiftScale` — SIFT：尺度、方向与描述子**
 
-![_676_CvTool_SiftScale — SIFT: scale, orientation, descriptor](demo/Lazarus/CVTool_Demo/_676_CvTool_SiftScale/screenshot.jpg)
+![_676_CvTool_SiftScale — SIFT：尺度、方向与描述子](demo/Lazarus/CVTool_Demo/_676_CvTool_SiftScale/screenshot.jpg)
 
-**`_677_CvTool_FastArc` — FAST: the arc, the gate, the suppression**
+**`_677_CvTool_FastArc` — FAST：圆弧、门限与非极大抑制**
 
-![_677_CvTool_FastArc — FAST: the arc, the gate, the suppression](demo/Lazarus/CVTool_Demo/_677_CvTool_FastArc/screenshot.jpg)
+![_677_CvTool_FastArc — FAST：圆弧、门限与非极大抑制](demo/Lazarus/CVTool_Demo/_677_CvTool_FastArc/screenshot.jpg)
 
-**`_678_CvTool_FlipAxis` — Flip and transpose: mirrors, axes, handedness**
+**`_678_CvTool_FlipAxis` — 翻转与转置：镜像、坐标轴与手性**
 
-![_678_CvTool_FlipAxis — Flip and transpose: mirrors, axes, handedness](demo/Lazarus/CVTool_Demo/_678_CvTool_FlipAxis/screenshot.jpg)
-
+![_678_CvTool_FlipAxis — 翻转与转置：镜像、坐标轴与手性](demo/Lazarus/CVTool_Demo/_678_CvTool_FlipAxis/screenshot.jpg)
 
 ### Lazarus（LCL） · Chart_Demo（18 台）— 图表族
 
-**`_280_Chart_Overview` — Chart Capability Overview**
+**`_280_Chart_Overview` — 图表能力总览**
 
-![_280_Chart_Overview — Chart Capability Overview](demo/Lazarus/Chart_Demo/_280_Chart_Overview/screenshot.jpg)
+![_280_Chart_Overview — 图表能力总览](demo/Lazarus/Chart_Demo/_280_Chart_Overview/screenshot.jpg)
 
-**`_281_Chart_Trends` — Trends, Gaps and Stacking**
+**`_281_Chart_Trends` — 趋势、缺失与堆叠**
 
-![_281_Chart_Trends — Trends, Gaps and Stacking](demo/Lazarus/Chart_Demo/_281_Chart_Trends/screenshot.jpg)
+![_281_Chart_Trends — 趋势、缺失与堆叠](demo/Lazarus/Chart_Demo/_281_Chart_Trends/screenshot.jpg)
 
-**`_282_Chart_Distribution` — Distribution and Uncertainty**
+**`_282_Chart_Distribution` — 分布与不确定性**
 
-![_282_Chart_Distribution — Distribution and Uncertainty](demo/Lazarus/Chart_Demo/_282_Chart_Distribution/screenshot.jpg)
+![_282_Chart_Distribution — 分布与不确定性](demo/Lazarus/Chart_Demo/_282_Chart_Distribution/screenshot.jpg)
 
-**`_283_Chart_Classifier` — Classifier Evidence**
+**`_283_Chart_Classifier` — 分类器证据**
 
-![_283_Chart_Classifier — Classifier Evidence](demo/Lazarus/Chart_Demo/_283_Chart_Classifier/screenshot.jpg)
+![_283_Chart_Classifier — 分类器证据](demo/Lazarus/Chart_Demo/_283_Chart_Classifier/screenshot.jpg)
 
-**`_284_Chart_Financial` — Market and Portfolio Views**
+**`_284_Chart_Financial` — 行情与投资组合视图**
 
-![_284_Chart_Financial — Market and Portfolio Views](demo/Lazarus/Chart_Demo/_284_Chart_Financial/screenshot.jpg)
+![_284_Chart_Financial — 行情与投资组合视图](demo/Lazarus/Chart_Demo/_284_Chart_Financial/screenshot.jpg)
 
-**`_285_Chart_Dashboard` — Eleven Small Multiples**
+**`_285_Chart_Dashboard` — 十一组小多图**
 
-![_285_Chart_Dashboard — Eleven Small Multiples](demo/Lazarus/Chart_Demo/_285_Chart_Dashboard/screenshot.jpg)
+![_285_Chart_Dashboard — 十一组小多图](demo/Lazarus/Chart_Demo/_285_Chart_Dashboard/screenshot.jpg)
 
-**`_286_Chart_ThemeLab` — Theme Laboratory**
+**`_286_Chart_ThemeLab` — 主题实验室**
 
-![_286_Chart_ThemeLab — Theme Laboratory](demo/Lazarus/Chart_Demo/_286_Chart_ThemeLab/screenshot.jpg)
+![_286_Chart_ThemeLab — 主题实验室](demo/Lazarus/Chart_Demo/_286_Chart_ThemeLab/screenshot.jpg)
 
-**`_287_Chart_StressLab` — Dense Data Stress Lab**
+**`_287_Chart_StressLab` — 密集数据压力实验室**
 
-![_287_Chart_StressLab — Dense Data Stress Lab](demo/Lazarus/Chart_Demo/_287_Chart_StressLab/screenshot.jpg)
+![_287_Chart_StressLab — 密集数据压力实验室](demo/Lazarus/Chart_Demo/_287_Chart_StressLab/screenshot.jpg)
 
-**`_288_Chart_AnalyticsLab` — Analytics Workbench**
+**`_288_Chart_AnalyticsLab` — 分析工作台**
 
-![_288_Chart_AnalyticsLab — Analytics Workbench](demo/Lazarus/Chart_Demo/_288_Chart_AnalyticsLab/screenshot.jpg)
+![_288_Chart_AnalyticsLab — 分析工作台](demo/Lazarus/Chart_Demo/_288_Chart_AnalyticsLab/screenshot.jpg)
 
-**`_289_Chart_Solid3D` — Solid 3D Chart Gallery**
+**`_289_Chart_Solid3D` — 实体 3D 图表长廊**
 
-![_289_Chart_Solid3D — Solid 3D Chart Gallery](demo/Lazarus/Chart_Demo/_289_Chart_Solid3D/screenshot.jpg)
+![_289_Chart_Solid3D — 实体 3D 图表长廊](demo/Lazarus/Chart_Demo/_289_Chart_Solid3D/screenshot.jpg)
 
-**`_290_Chart_Depth3D` — Depth 3D Chart Gallery**
+**`_290_Chart_Depth3D` — 深度 3D 图表长廊**
 
-![_290_Chart_Depth3D — Depth 3D Chart Gallery](demo/Lazarus/Chart_Demo/_290_Chart_Depth3D/screenshot.jpg)
+![_290_Chart_Depth3D — 深度 3D 图表长廊](demo/Lazarus/Chart_Demo/_290_Chart_Depth3D/screenshot.jpg)
 
-**`_291_Chart_Effects2D` — 2D Effect Gallery**
+**`_291_Chart_Effects2D` — 2D 效果长廊**
 
-![_291_Chart_Effects2D — 2D Effect Gallery](demo/Lazarus/Chart_Demo/_291_Chart_Effects2D/screenshot.jpg)
+![_291_Chart_Effects2D — 2D 效果长廊](demo/Lazarus/Chart_Demo/_291_Chart_Effects2D/screenshot.jpg)
 
-**`_292_Chart_Effects3D` — 3D Effect Gallery**
+**`_292_Chart_Effects3D` — 3D 效果长廊**
 
-![_292_Chart_Effects3D — 3D Effect Gallery](demo/Lazarus/Chart_Demo/_292_Chart_Effects3D/screenshot.jpg)
+![_292_Chart_Effects3D — 3D 效果长廊](demo/Lazarus/Chart_Demo/_292_Chart_Effects3D/screenshot.jpg)
 
-**`_293_Chart_Effects2D_More` — 2D Effect Gallery II**
+**`_293_Chart_Effects2D_More` — 2D 效果长廊（二）**
 
-![_293_Chart_Effects2D_More — 2D Effect Gallery II](demo/Lazarus/Chart_Demo/_293_Chart_Effects2D_More/screenshot.jpg)
+![_293_Chart_Effects2D_More — 2D 效果长廊（二）](demo/Lazarus/Chart_Demo/_293_Chart_Effects2D_More/screenshot.jpg)
 
-**`_294_Chart_Effects2D_Flow` — 2D Effect Gallery III**
+**`_294_Chart_Effects2D_Flow` — 2D 效果长廊（三）**
 
-![_294_Chart_Effects2D_Flow — 2D Effect Gallery III](demo/Lazarus/Chart_Demo/_294_Chart_Effects2D_Flow/screenshot.jpg)
+![_294_Chart_Effects2D_Flow — 2D 效果长廊（三）](demo/Lazarus/Chart_Demo/_294_Chart_Effects2D_Flow/screenshot.jpg)
 
-**`_295_Chart_Effects3D_More` — 3D Effect Gallery II**
+**`_295_Chart_Effects3D_More` — 3D 效果长廊（二）**
 
-![_295_Chart_Effects3D_More — 3D Effect Gallery II](demo/Lazarus/Chart_Demo/_295_Chart_Effects3D_More/screenshot.jpg)
+![_295_Chart_Effects3D_More — 3D 效果长廊（二）](demo/Lazarus/Chart_Demo/_295_Chart_Effects3D_More/screenshot.jpg)
 
-**`_296_ScriptChart_Overview` — Script Chart Overview**
+**`_296_ScriptChart_Overview` — ScriptChart 总览**
 
-![_296_ScriptChart_Overview — Script Chart Overview](demo/Lazarus/Chart_Demo/_296_ScriptChart_Overview/screenshot.jpg)
+![_296_ScriptChart_Overview — ScriptChart 总览](demo/Lazarus/Chart_Demo/_296_ScriptChart_Overview/screenshot.jpg)
 
-**`_297_Chart_CameraLab` — Chart Camera Lab**
+**`_297_Chart_CameraLab` — 图表相机实验室**
 
-![_297_Chart_CameraLab — Chart Camera Lab](demo/Lazarus/Chart_Demo/_297_Chart_CameraLab/screenshot.jpg)
-
+![_297_Chart_CameraLab — 图表相机实验室](demo/Lazarus/Chart_Demo/_297_Chart_CameraLab/screenshot.jpg)
 
 ### Lazarus（LCL） · FFMPEG_Demo（8 台）— FFmpeg 编解码与推拉流
 
-**`_900_FFmpegVsPascalCodec` — FFmpeg vs Pascal codec compare lab**
+**`_900_FFmpegVsPascalCodec` — FFmpeg 与 Pascal 编解码对比实验室**
 
-![_900_FFmpegVsPascalCodec — FFmpeg vs Pascal codec compare lab](demo/Lazarus/FFMPEG_Demo/_900_FFmpegVsPascalCodec/screenshot.jpg)
+![_900_FFmpegVsPascalCodec — FFmpeg 与 Pascal 编解码对比实验室](demo/Lazarus/FFMPEG_Demo/_900_FFmpegVsPascalCodec/screenshot.jpg)
 
-**`_901_VclRenderEncodeLab` — VCL render + encode lab**
+**`_901_VclRenderEncodeLab` — VCL 渲染与编码实验室**
 
-![_901_VclRenderEncodeLab — VCL render + encode lab](demo/Lazarus/FFMPEG_Demo/_901_VclRenderEncodeLab/screenshot.jpg)
+![_901_VclRenderEncodeLab — VCL 渲染与编码实验室](demo/Lazarus/FFMPEG_Demo/_901_VclRenderEncodeLab/screenshot.jpg)
 
-**`_902_DecodePlaybackLab` — Decode playback lab**
+**`_902_DecodePlaybackLab` — 解码播放实验室**
 
-![_902_DecodePlaybackLab — Decode playback lab](demo/Lazarus/FFMPEG_Demo/_902_DecodePlaybackLab/screenshot.jpg)
+![_902_DecodePlaybackLab — 解码播放实验室](demo/Lazarus/FFMPEG_Demo/_902_DecodePlaybackLab/screenshot.jpg)
 
-**`_903_SeekIndexLab` — Seek index lab**
+**`_903_SeekIndexLab` — 索引定位实验室**
 
-![_903_SeekIndexLab — Seek index lab](demo/Lazarus/FFMPEG_Demo/_903_SeekIndexLab/screenshot.jpg)
+![_903_SeekIndexLab — 索引定位实验室](demo/Lazarus/FFMPEG_Demo/_903_SeekIndexLab/screenshot.jpg)
 
-**`_904_SeekDirectLab` — Seek direct lab**
+**`_904_SeekDirectLab` — 直接定位实验室**
 
-![_904_SeekDirectLab — Seek direct lab](demo/Lazarus/FFMPEG_Demo/_904_SeekDirectLab/screenshot.jpg)
+![_904_SeekDirectLab — 直接定位实验室](demo/Lazarus/FFMPEG_Demo/_904_SeekDirectLab/screenshot.jpg)
 
-**`_905_LivePushLab` — Live push lab**
+**`_905_LivePushLab` — 直播推流实验室**
 
-![_905_LivePushLab — Live push lab](demo/Lazarus/FFMPEG_Demo/_905_LivePushLab/screenshot.jpg)
+![_905_LivePushLab — 直播推流实验室](demo/Lazarus/FFMPEG_Demo/_905_LivePushLab/screenshot.jpg)
 
-**`_906_LivePullLab` — Live pull lab**
+**`_906_LivePullLab` — 直播拉流实验室**
 
-![_906_LivePullLab — Live pull lab](demo/Lazarus/FFMPEG_Demo/_906_LivePullLab/screenshot.jpg)
+![_906_LivePullLab — 直播拉流实验室](demo/Lazarus/FFMPEG_Demo/_906_LivePullLab/screenshot.jpg)
 
-**`_907_LivePullGL` — Live pull, OpenGL presenter**
+**`_907_LivePullGL` — 直播拉流（OpenGL 呈现器）**
 
-![_907_LivePullGL — Live pull, OpenGL presenter](demo/Lazarus/FFMPEG_Demo/_907_LivePullGL/screenshot.jpg)
-
+![_907_LivePullGL — 直播拉流（OpenGL 呈现器）](demo/Lazarus/FFMPEG_Demo/_907_LivePullGL/screenshot.jpg)
 
 ### Lazarus（LCL） · h264_demo（3 台）— 纯 Pascal H.264
 
-**`_001_H264_ReaderWriterLab` — H.264 reader / writer lab**
+**`_001_H264_ReaderWriterLab` — H.264 读写实验室**
 
-![_001_H264_ReaderWriterLab — H.264 reader / writer lab](demo/Lazarus/h264_demo/_001_H264_ReaderWriterLab/screenshot.jpg)
+![_001_H264_ReaderWriterLab — H.264 读写实验室](demo/Lazarus/h264_demo/_001_H264_ReaderWriterLab/screenshot.jpg)
 
-**`_002_H264_EncoderLab` — H.264 encoder lab**
+**`_002_H264_EncoderLab` — H.264 编码实验室**
 
-![_002_H264_EncoderLab — H.264 encoder lab](demo/Lazarus/h264_demo/_002_H264_EncoderLab/screenshot.jpg)
+![_002_H264_EncoderLab — H.264 编码实验室](demo/Lazarus/h264_demo/_002_H264_EncoderLab/screenshot.jpg)
 
-**`_003_H264_DecoderLab` — H.264 decoder lab**
+**`_003_H264_DecoderLab` — H.264 解码实验室**
 
-![_003_H264_DecoderLab — H.264 decoder lab](demo/Lazarus/h264_demo/_003_H264_DecoderLab/screenshot.jpg)
-
+![_003_H264_DecoderLab — H.264 解码实验室](demo/Lazarus/h264_demo/_003_H264_DecoderLab/screenshot.jpg)
 
 ### Lazarus（LCL） · h265_demo（3 台）— 纯 Pascal H.265
 
-**`_001_H265_ReaderWriterLab` — H.265 reader / writer lab**
+**`_001_H265_ReaderWriterLab` — H.265 读写实验室**
 
-![_001_H265_ReaderWriterLab — H.265 reader / writer lab](demo/Lazarus/h265_demo/_001_H265_ReaderWriterLab/screenshot.jpg)
+![_001_H265_ReaderWriterLab — H.265 读写实验室](demo/Lazarus/h265_demo/_001_H265_ReaderWriterLab/screenshot.jpg)
 
-**`_002_H265_EncoderLab` — H.265 encoder lab**
+**`_002_H265_EncoderLab` — H.265 编码实验室**
 
-![_002_H265_EncoderLab — H.265 encoder lab](demo/Lazarus/h265_demo/_002_H265_EncoderLab/screenshot.jpg)
+![_002_H265_EncoderLab — H.265 编码实验室](demo/Lazarus/h265_demo/_002_H265_EncoderLab/screenshot.jpg)
 
-**`_003_H265_DecoderLab` — H.265 decoder lab**
+**`_003_H265_DecoderLab` — H.265 解码实验室**
 
-![_003_H265_DecoderLab — H.265 decoder lab](demo/Lazarus/h265_demo/_003_H265_DecoderLab/screenshot.jpg)
+![_003_H265_DecoderLab — H.265 解码实验室](demo/Lazarus/h265_demo/_003_H265_DecoderLab/screenshot.jpg)
 
 ---
 
