@@ -2,7 +2,7 @@
 
 > **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
 
-> English version: README_en.md | 中文版：[README.md](README.md)
+> English version: README_en.md | Chinese version: [README.md](README.md)
 
 **zVision is the standalone pure-vision library of the Z family: Object Pascal (Delphi / FPC-Lazarus) rendering engine, raster system, image-processing operators, pure Pascal H.264 / H.265 codecs and dynamic FFmpeg 9.0.2 bindings. It keeps the original `Z.*` unit names, ships NO audio support and NO MediaKit, and is licensed under GPL-3.0.**
 
@@ -1950,7 +1950,7 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ## Author
 
-老张 (PassByYou888 / qq600585) · since 2024 · maintained. Issues and PRs welcome; please build and verify before adopting.
+Lao Zhang (PassByYou888 / qq600585) · since 2024 · maintained. Issues and PRs welcome; please build and verify before adopting.
 
 ---
 
