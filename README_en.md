@@ -1,8 +1,10 @@
 # zVision
 
-> **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [zpascal.net/capabilities.html?cat=vision](https://zpascal.net/capabilities.html?cat=vision) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/zVision/issues)
 
-> English version: README_en.md | Chinese version: [README.md](README.md)
+> Chinese version: [README.md](README.md) | English version: [README_en.md](README_en.md)
+
+> **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
 
 **zVision is the standalone pure-vision library of the Z family: Object Pascal (Delphi / FPC-Lazarus) rendering engine, raster system, image-processing operators, pure Pascal H.264 / H.265 codecs and dynamic FFmpeg 9.0.2 bindings. It keeps the original `Z.*` unit names, ships NO audio support and NO MediaKit, and is licensed under GPL-3.0.**
 
@@ -639,7 +641,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_324_UIWidgetLab — UI Widget Lab](demo/Delphi/Render_Demo/_324_UIWidgetLab/screenshot.jpg)
 
-
 ### Delphi · CVTool_Demo (78 demos) — Computer vision operators
 
 **`_601_CvTool_Overview` — CVTOOL capability board**
@@ -954,7 +955,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_678_CvTool_FlipAxis — Flip and transpose: mirrors, axes, handedness](demo/Delphi/CVTool_Demo/_678_CvTool_FlipAxis/screenshot.jpg)
 
-
 ### Delphi · Chart_Demo (17 demos) — Chart family
 
 **`_280_Chart_Overview` — Overview**
@@ -1025,7 +1025,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_296_ScriptChart_Overview — ScriptChart overview](demo/Delphi/Chart_Demo/_296_ScriptChart_Overview/screenshot.jpg)
 
-
 ### Delphi · FFMPEG_Demo (5 demos) — FFmpeg codec & streaming
 
 **`_900_FFmpegVsPascalCodec` — FFmpeg vs Pascal codec compare lab**
@@ -1047,7 +1046,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 **`_904_SeekIndexFMX` — Seek index FMX scene**
 
 ![_904_SeekIndexFMX — Seek index FMX scene](demo/Delphi/FFMPEG_Demo/_904_SeekIndexFMX/screenshot.jpg)
-
 
 ### Lazarus · Render_Demo (110 demos) — Render engine & raster
 
@@ -1491,7 +1489,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_336_AutoSize — Auto Size](demo/Lazarus/Render_Demo/_336_AutoSize/screenshot.jpg)
 
-
 ### Lazarus · CVTool_Demo (78 demos) — Computer vision operators
 
 **`_601_CvTool_Overview` — CVTOOL capability board**
@@ -1806,7 +1803,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_678_CvTool_FlipAxis — Flip and transpose: mirrors, axes, handedness](demo/Lazarus/CVTool_Demo/_678_CvTool_FlipAxis/screenshot.jpg)
 
-
 ### Lazarus · Chart_Demo (18 demos) — Chart family
 
 **`_280_Chart_Overview` — Chart Capability Overview**
@@ -1881,7 +1877,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_297_Chart_CameraLab — Chart Camera Lab](demo/Lazarus/Chart_Demo/_297_Chart_CameraLab/screenshot.jpg)
 
-
 ### Lazarus · FFMPEG_Demo (8 demos) — FFmpeg codec & streaming
 
 **`_900_FFmpegVsPascalCodec` — FFmpeg vs Pascal codec compare lab**
@@ -1916,7 +1911,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 
 ![_907_LivePullGL — Live pull, OpenGL presenter](demo/Lazarus/FFMPEG_Demo/_907_LivePullGL/screenshot.jpg)
 
-
 ### Lazarus · h264_demo (3 demos) — Pure Pascal H.264
 
 **`_001_H264_ReaderWriterLab` — H.264 reader / writer lab**
@@ -1930,7 +1924,6 @@ All 419 demos are shown below, grouped by platform and suite. Every picture is t
 **`_003_H264_DecoderLab` — H.264 decoder lab**
 
 ![_003_H264_DecoderLab — H.264 decoder lab](demo/Lazarus/h264_demo/_003_H264_DecoderLab/screenshot.jpg)
-
 
 ### Lazarus · h265_demo (3 demos) — Pure Pascal H.265
 
