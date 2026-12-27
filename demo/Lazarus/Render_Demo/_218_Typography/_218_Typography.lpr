@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _218_TypographyScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

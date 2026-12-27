@@ -38,6 +38,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _292_PairTrailLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

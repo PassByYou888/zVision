@@ -6,6 +6,7 @@ program _326_UIKitchen;
 uses
   Interfaces, Forms, SysUtils,
   _326_UIKitchenForm;
+{$R *.res}
 
 var
   Demo: TForm;
@@ -13,6 +14,8 @@ var
 var f: TextFile;
 begin
   AssignFile(f, 'C:\Temp\zui_debug.txt'); Rewrite(f); WriteLn(f, 'start'); Flush(f);
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '326_uikitchen';
   try

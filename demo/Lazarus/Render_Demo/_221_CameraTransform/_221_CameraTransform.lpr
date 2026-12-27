@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _221_CameraTransformScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

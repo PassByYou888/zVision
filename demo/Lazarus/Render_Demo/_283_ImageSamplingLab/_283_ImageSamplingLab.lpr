@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _283_ImageSamplingLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

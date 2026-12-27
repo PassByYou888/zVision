@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _225_UIPosterScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

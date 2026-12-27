@@ -30,6 +30,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _304_RibbonLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

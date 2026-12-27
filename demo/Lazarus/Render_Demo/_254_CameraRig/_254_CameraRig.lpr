@@ -23,6 +23,7 @@ uses
   RenderDemo.Motion,
   RenderDemo.Host,
   _254_CameraRigScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

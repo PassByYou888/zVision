@@ -22,6 +22,7 @@ uses
   Interfaces, Forms,
   ChartDemo.Host,
   _293_Chart_Effects2D_MoreForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

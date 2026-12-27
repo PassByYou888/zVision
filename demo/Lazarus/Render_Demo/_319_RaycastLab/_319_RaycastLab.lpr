@@ -41,6 +41,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _319_RaycastLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

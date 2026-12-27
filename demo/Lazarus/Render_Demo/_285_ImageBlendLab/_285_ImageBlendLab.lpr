@@ -27,6 +27,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _285_ImageBlendLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

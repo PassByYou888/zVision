@@ -28,6 +28,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _302_SpectrumLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _236_RibbonFlowScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

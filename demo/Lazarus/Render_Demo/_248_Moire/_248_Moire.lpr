@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _248_MoireScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _260_Geometry2DPolygonLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

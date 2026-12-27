@@ -38,6 +38,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _320_JuliaLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

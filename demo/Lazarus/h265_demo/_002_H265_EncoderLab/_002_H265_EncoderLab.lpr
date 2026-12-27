@@ -17,6 +17,7 @@ program _002_H265_EncoderLab;
 uses
   Interfaces, Forms,
   _002_H265_EncoderLabForm;
+{$R *.res}
 
 var
   LabForm: T_002_H265_EncoderLabForm;

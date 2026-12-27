@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _219_VectorPathsScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -24,6 +24,7 @@ program _003_H264_DecoderLab;
 uses
   Interfaces, Forms,
   _003_H264_DecoderLabForm;
+{$R *.res}
 
 var
   LabForm: T_003_H264_DecoderLabForm;

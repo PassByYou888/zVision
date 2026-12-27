@@ -10,6 +10,7 @@ object LivePushForm: TLivePushForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -17
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
@@ -144,6 +145,7 @@ object LivePushForm: TLivePushForm
       Height = 180
       Align = alClient
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       Font.Style = []
       ParentFont = False

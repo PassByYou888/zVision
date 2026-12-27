@@ -35,6 +35,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _294_SpeedRampLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

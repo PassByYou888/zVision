@@ -46,6 +46,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _217_PrimitiveLanguageScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

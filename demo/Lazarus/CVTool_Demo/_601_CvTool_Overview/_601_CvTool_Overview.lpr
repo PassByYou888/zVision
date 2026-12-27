@@ -31,6 +31,8 @@ var
   DemoForm: TCV601Form;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   try
     Application.CreateForm(TCV601Form, DemoForm);

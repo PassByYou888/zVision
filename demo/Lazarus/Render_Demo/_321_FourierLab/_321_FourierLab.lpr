@@ -41,6 +41,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _321_FourierLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

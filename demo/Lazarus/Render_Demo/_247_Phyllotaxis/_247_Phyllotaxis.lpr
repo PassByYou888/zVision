@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _247_PhyllotaxisScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

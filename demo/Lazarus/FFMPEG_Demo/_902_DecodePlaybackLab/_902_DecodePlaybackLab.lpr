@@ -47,12 +47,15 @@ uses
   _FFMPEG_Kit,
   _FFMPEG_Host,
   _902_DecodePlayback.Page;
+{$R *.res}
 
 var
   Scene: TDemoScene;
   Code: Integer;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Scene := TPlayScene.Create;
   Code := Run_Page(Scene, 20);
   Scene.Free;

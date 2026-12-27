@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _233_StarfieldScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

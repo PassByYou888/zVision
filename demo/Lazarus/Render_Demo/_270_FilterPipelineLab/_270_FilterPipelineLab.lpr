@@ -19,6 +19,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _270_FilterPipelineLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

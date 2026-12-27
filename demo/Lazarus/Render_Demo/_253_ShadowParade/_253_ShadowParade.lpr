@@ -23,6 +23,7 @@ uses
   RenderDemo.Motion,
   RenderDemo.Host,
   _253_ShadowParadeScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

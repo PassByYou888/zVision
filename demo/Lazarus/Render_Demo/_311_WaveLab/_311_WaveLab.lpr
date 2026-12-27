@@ -33,6 +33,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _311_WaveLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

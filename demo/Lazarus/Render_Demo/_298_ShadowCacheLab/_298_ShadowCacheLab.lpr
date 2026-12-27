@@ -30,6 +30,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _298_ShadowCacheLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

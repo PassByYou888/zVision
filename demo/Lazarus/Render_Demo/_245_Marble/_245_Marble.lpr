@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _245_MarbleScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

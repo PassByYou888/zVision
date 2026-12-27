@@ -6,6 +6,7 @@ object DemoFrame: TDemoFrame
   ClientWidth = 1600
   Color = 0
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Position = poScreenCenter
   OnCreate = FormCreate
   OnShow = FormShow
@@ -26,6 +27,7 @@ object DemoFrame: TDemoFrame
     Caption = 'RENDER: GL'
     Font.Color = 16777215
     Font.Height = -16
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Segoe UI'
     ParentFont = False
     TabOrder = 9
@@ -59,6 +61,7 @@ object DemoFrame: TDemoFrame
       Caption = 'LIVE SCENE DRAW'
       Font.Color = 16776183
       Font.Height = -23
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -73,6 +76,7 @@ object DemoFrame: TDemoFrame
       Caption = 'scene subtitle'
       Font.Color = 12100495
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       WordWrap = True
@@ -86,6 +90,7 @@ object DemoFrame: TDemoFrame
       Caption = 'SCENE'
       Font.Color = 16763955
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akLeft, akTop, akRight]
@@ -98,6 +103,7 @@ object DemoFrame: TDemoFrame
       Caption = 'SCENE PARAMETERS'
       Font.Color = 15655638
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akLeft, akTop, akRight]
@@ -110,6 +116,7 @@ object DemoFrame: TDemoFrame
       Caption = 'PARAM 0'
       Font.Color = 15655638
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
     end
@@ -122,6 +129,7 @@ object DemoFrame: TDemoFrame
       Caption = '0.00'
       Font.Color = 16763955
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akTop, akRight]
@@ -145,6 +153,7 @@ object DemoFrame: TDemoFrame
       Caption = 'PARAM 1'
       Font.Color = 15655638
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
     end
@@ -157,6 +166,7 @@ object DemoFrame: TDemoFrame
       Caption = '0.00'
       Font.Color = 16763955
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akTop, akRight]
@@ -180,6 +190,7 @@ object DemoFrame: TDemoFrame
       Caption = 'PARAM 2'
       Font.Color = 15655638
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
     end
@@ -192,6 +203,7 @@ object DemoFrame: TDemoFrame
       Caption = '0.00'
       Font.Color = 16763955
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akTop, akRight]
@@ -215,6 +227,7 @@ object DemoFrame: TDemoFrame
       Caption = 'TIME SCALE'
       Font.Color = 15655638
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
     end
@@ -227,6 +240,7 @@ object DemoFrame: TDemoFrame
       Caption = '1.00 x'
       Font.Color = 16763955
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akTop, akRight]
@@ -262,6 +276,7 @@ object DemoFrame: TDemoFrame
       Caption = 'LIVE ANIMATION'
       Font.Color = 15655638
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akLeft, akTop, akRight]
@@ -273,6 +288,7 @@ object DemoFrame: TDemoFrame
       Height = 34
       Caption = 'RESET'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       ParentFont = False
       TabOrder = 6
       OnClick = BtnResetClick
@@ -284,6 +300,7 @@ object DemoFrame: TDemoFrame
       Height = 34
       Caption = 'SNAPSHOT'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       ParentFont = False
       TabOrder = 7
       OnClick = BtnSnapshotClick
@@ -295,6 +312,7 @@ object DemoFrame: TDemoFrame
       Height = 34
       Caption = 'EXIT'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       ParentFont = False
       TabOrder = 8
       OnClick = BtnExitClick
@@ -307,6 +325,7 @@ object DemoFrame: TDemoFrame
       Caption = 'idle'
       Font.Color = 16763955
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       Anchors = [akLeft, akTop, akRight]
@@ -320,6 +339,7 @@ object DemoFrame: TDemoFrame
       Caption = 'note'
       Font.Color = 10060399
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Segoe UI'
       ParentFont = False
       WordWrap = True

@@ -9,6 +9,7 @@ object _003_H264_DecoderLabForm: T_003_H264_DecoderLabForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
@@ -279,6 +280,7 @@ object _003_H264_DecoderLabForm: T_003_H264_DecoderLabForm
       AutoSize = False
       Caption = 'Stream / frame info'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter
@@ -372,6 +374,7 @@ object _003_H264_DecoderLabForm: T_003_H264_DecoderLabForm
       BorderSpacing.Right = 8
       Caption = 'Decoder parameter reference (editable on left)'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter

@@ -29,6 +29,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _301_MetaballLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

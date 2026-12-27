@@ -37,6 +37,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _318_ContourLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

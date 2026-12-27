@@ -20,6 +20,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _256_CoordinateSpacesScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

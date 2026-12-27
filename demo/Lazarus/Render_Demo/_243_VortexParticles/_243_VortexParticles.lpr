@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _243_VortexParticlesScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -6,6 +6,7 @@ object DemoForm: TCV629Form
   ClientWidth = 1460
   Color = 1577229
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Position = poScreenCenter
   inline Surface: TCVSurface

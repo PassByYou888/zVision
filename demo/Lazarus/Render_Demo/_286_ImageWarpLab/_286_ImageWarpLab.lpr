@@ -26,6 +26,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _286_ImageWarpLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

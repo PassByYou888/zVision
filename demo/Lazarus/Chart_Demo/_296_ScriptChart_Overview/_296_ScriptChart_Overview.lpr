@@ -26,6 +26,7 @@ uses
   {$ENDIF}
   Interfaces, Forms,
   _296_ScriptChart_OverviewForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

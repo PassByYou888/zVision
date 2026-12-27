@@ -20,6 +20,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _258_ContactSheetScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

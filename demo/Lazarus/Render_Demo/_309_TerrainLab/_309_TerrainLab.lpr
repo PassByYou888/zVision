@@ -33,6 +33,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _309_TerrainLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

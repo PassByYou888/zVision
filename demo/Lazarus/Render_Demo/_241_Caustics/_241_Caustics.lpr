@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _241_CausticsScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

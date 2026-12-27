@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _220_RasterTexturesScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

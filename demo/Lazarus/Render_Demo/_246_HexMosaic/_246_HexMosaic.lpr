@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _246_HexMosaicScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -25,6 +25,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _227_MandelbrotSetScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

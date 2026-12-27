@@ -35,6 +35,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _306_PathLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

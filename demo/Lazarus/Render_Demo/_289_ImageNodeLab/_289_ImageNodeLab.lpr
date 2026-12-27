@@ -31,6 +31,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _289_ImageNodeLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

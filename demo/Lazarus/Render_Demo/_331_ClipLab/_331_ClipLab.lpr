@@ -6,11 +6,14 @@ program _331_ClipLab;
 uses
   Interfaces, Forms,
   _331_ClipLabForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '331_cliplab';
   Demo := CreateDemoForm(Application);

@@ -21,6 +21,7 @@ uses
   Interfaces, Forms,
   ChartDemo.Host,
   _289_Chart_Solid3DForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

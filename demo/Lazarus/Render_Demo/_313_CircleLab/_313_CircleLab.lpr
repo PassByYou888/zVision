@@ -32,6 +32,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _313_CircleLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

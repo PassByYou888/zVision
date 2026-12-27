@@ -23,11 +23,14 @@ uses
   Interfaces, Forms, SysUtils,
   _FFMPEG_Host,
   _900_FFmpegVsPascalCodecForm;
+{$R *.res}
 
 var
   Scene: TCodecCompareScene;
   Code: Integer;
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Scene := TCodecCompareScene.Create;
   { 60 ms: the page has no animation of its own, it only needs to drain the
     worker queue and repaint while the encoders run. }

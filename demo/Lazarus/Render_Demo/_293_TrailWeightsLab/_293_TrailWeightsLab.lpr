@@ -40,6 +40,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _293_TrailWeightsLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

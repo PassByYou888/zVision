@@ -34,6 +34,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _314_KMeansLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

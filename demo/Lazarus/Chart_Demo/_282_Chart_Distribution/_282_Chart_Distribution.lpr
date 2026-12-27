@@ -24,6 +24,7 @@ uses
   Interfaces, Forms,
   ChartDemo.Host,
   _282_Chart_DistributionForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

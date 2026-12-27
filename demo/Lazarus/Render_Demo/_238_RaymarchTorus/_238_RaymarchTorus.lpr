@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _238_RaymarchTorusScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

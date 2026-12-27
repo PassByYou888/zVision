@@ -28,6 +28,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _303_BoidsLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

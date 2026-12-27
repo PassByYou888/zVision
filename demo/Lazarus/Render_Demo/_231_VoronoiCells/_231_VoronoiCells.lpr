@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _231_VoronoiCellsScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

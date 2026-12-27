@@ -38,6 +38,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _297_AlphaTexGenScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

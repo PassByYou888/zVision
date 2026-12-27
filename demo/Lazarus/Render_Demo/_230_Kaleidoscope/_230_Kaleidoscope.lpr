@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _230_KaleidoscopeScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

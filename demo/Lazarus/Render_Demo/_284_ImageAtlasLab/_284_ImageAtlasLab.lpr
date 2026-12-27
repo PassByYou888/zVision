@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _284_ImageAtlasLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

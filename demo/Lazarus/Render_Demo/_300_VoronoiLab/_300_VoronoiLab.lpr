@@ -29,6 +29,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _300_VoronoiLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -6,11 +6,14 @@ program _332_ItemList;
 uses
   Interfaces, Forms,
   _332_ItemListForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '332_itemlist';
   Demo := CreateDemoForm(Application);

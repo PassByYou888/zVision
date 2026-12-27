@@ -37,6 +37,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _322_Coord3DLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

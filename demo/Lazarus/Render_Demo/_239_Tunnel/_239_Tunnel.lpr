@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _239_TunnelScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

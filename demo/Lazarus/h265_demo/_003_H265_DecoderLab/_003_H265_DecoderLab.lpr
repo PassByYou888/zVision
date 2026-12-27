@@ -19,6 +19,7 @@ program _003_H265_DecoderLab;
 uses
   Interfaces, Forms,
   _003_H265_DecoderLabForm;
+{$R *.res}
 
 var
   LabForm: T_003_H265_DecoderLabForm;

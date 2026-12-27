@@ -6,11 +6,14 @@ program _327_WindowStack;
 uses
   Interfaces, Forms,
   _327_WindowStackForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '327_windowstack';
   Demo := CreateDemoForm(Application);

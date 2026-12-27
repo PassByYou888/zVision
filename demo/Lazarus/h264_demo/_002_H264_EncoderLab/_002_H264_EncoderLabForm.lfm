@@ -9,6 +9,7 @@ object _002_H264_EncoderLabForm: T_002_H264_EncoderLabForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
@@ -443,6 +444,7 @@ object _002_H264_EncoderLabForm: T_002_H264_EncoderLabForm
       BorderSpacing.Right = 8
       Caption = 'Parameter reference (editable on the left)'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter

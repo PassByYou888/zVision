@@ -21,6 +21,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _277_MotionBlockLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

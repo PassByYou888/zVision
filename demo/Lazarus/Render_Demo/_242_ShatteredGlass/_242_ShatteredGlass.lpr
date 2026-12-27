@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _242_ShatteredGlassScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

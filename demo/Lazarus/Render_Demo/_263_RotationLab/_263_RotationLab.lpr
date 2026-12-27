@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _263_RotationLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

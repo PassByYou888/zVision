@@ -37,8 +37,11 @@ program _907_LivePullGL;
 uses
   Interfaces, Forms, LCLType,
   _907_LivePullGLForm;
+{$R *.res}
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '907  live pull / OpenGL presenter';
   { CreateForm streams the designed .lfm.  The GL control is a component like any

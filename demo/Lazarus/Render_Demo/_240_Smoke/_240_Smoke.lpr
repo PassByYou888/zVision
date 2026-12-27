@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _240_SmokeScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

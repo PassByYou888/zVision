@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _224_DirectCompositeScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

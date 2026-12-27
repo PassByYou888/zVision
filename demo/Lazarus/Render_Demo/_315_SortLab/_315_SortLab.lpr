@@ -32,6 +32,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _315_SortLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

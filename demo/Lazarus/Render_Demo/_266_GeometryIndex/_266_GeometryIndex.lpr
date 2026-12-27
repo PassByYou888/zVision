@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _266_GeometryIndexScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

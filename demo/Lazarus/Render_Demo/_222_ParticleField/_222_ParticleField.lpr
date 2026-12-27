@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _222_ParticleFieldScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

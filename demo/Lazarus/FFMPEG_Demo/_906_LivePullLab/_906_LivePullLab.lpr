@@ -29,8 +29,11 @@ program _906_LivePullLab;
 uses
   Interfaces, Forms, LCLType,
   _906_LivePullForm;
+{$R *.res}
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '906  live pull';
   { CreateForm streams the designed .lfm.  Application.Initialize has to have

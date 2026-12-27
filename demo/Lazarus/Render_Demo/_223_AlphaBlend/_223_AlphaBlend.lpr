@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _223_AlphaBlendScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

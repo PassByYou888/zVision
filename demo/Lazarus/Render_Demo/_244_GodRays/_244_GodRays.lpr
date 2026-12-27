@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _244_GodRaysScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

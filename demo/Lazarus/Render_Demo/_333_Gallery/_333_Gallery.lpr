@@ -6,11 +6,14 @@ program _333_Gallery;
 uses
   Interfaces, Forms,
   _333_GalleryForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '333_gallery';
   Demo := CreateDemoForm(Application);

@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _264_Geometry3DMatrixLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

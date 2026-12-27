@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _281_MotionStabilizerLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -19,6 +19,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _259_Geometry2DVectorLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _229_BloomGlowScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

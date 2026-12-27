@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _278_MotionCodecLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

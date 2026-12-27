@@ -6,6 +6,7 @@ object LivePullGLForm: TLivePullGLForm
   Caption = '907  live pull / OpenGL presenter  (Lazarus / FPC)'
   Color = clBlack
   Font.Height = -17
+  Font.Quality = fqCleartypeNatural
   Position = poScreenCenter
   OnClose = FormClose
   OnCreate = FormCreate

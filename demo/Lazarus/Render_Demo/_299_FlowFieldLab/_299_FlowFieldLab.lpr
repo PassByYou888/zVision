@@ -28,6 +28,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _299_FlowFieldLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

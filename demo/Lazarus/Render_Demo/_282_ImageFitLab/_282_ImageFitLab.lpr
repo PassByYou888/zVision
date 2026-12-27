@@ -21,6 +21,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _282_ImageFitLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

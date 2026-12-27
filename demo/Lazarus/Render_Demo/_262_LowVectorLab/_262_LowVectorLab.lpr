@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _262_LowVectorLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

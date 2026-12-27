@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _232_TopographyScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

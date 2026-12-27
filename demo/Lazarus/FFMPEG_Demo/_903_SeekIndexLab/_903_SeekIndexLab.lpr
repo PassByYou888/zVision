@@ -48,12 +48,15 @@ uses
   _FFMPEG_Kit,
   _FFMPEG_Host,
   _903_SeekIndex.Page;
+{$R *.res}
 
 var
   Scene: TDemoScene;
   Code: Integer;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Scene := TSeekScene.Create;
   Code := Run_Page(Scene, 60);
   Scene.Free;

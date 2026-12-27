@@ -20,11 +20,14 @@ program _904_SeekDirectLab;
 uses
   Interfaces, Forms, LCLType,
   _FFMPEG_Host, _904_SeekDirect.Page;
+{$R *.res}
 
 var
   Scene: TSeekDirectScene;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '904  seek index  /  adaptive page';
   Scene := TSeekDirectScene.Create;

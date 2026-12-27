@@ -6,11 +6,14 @@ program _334_FlyIn;
 uses
   Interfaces, Forms, SysUtils,
   _334_FlyInForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '334_flyin';
   try

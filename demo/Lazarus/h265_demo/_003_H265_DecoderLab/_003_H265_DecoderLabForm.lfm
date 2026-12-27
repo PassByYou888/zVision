@@ -9,6 +9,7 @@ object _003_H265_DecoderLabForm: T_003_H265_DecoderLabForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
@@ -304,6 +305,7 @@ object _003_H265_DecoderLabForm: T_003_H265_DecoderLabForm
       AutoSize = False
       Caption = 'HEVC stream / frame inspector'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter
@@ -339,6 +341,7 @@ object _003_H265_DecoderLabForm: T_003_H265_DecoderLabForm
       BorderSpacing.Right = 8
       Caption = 'HEVC decoder parameter reference'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter

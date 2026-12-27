@@ -35,6 +35,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _323_ShadowWallLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

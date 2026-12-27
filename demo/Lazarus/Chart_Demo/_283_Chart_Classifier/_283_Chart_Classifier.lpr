@@ -21,6 +21,7 @@ uses
   Interfaces, Forms,
   ChartDemo.Host,
   _283_Chart_ClassifierForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

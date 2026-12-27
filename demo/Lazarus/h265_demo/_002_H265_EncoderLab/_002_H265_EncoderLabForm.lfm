@@ -9,6 +9,7 @@ object _002_H265_EncoderLabForm: T_002_H265_EncoderLabForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
@@ -401,6 +402,7 @@ object _002_H265_EncoderLabForm: T_002_H265_EncoderLabForm
       BorderSpacing.Right = 8
       Caption = 'HEVC encoder parameter reference'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter

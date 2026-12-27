@@ -36,6 +36,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _305_ReactionLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

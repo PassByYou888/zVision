@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _250_MotionLoomScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

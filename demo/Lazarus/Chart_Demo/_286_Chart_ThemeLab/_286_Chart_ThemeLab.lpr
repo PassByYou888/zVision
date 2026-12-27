@@ -21,6 +21,7 @@ uses
   Interfaces, Forms,
   ChartDemo.Host,
   _286_Chart_ThemeLabForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

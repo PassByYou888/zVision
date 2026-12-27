@@ -6,11 +6,14 @@ program _329_FormFlow;
 uses
   Interfaces, Forms,
   _329_FormFlowForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '329_formflow';
   Demo := CreateDemoForm(Application);

@@ -6,11 +6,14 @@ program _335_AppShell;
 uses
   Interfaces, Forms,
   _335_AppShellForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '335_appshell';
   Demo := CreateDemoForm(Application);

@@ -24,6 +24,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _237_MandalaScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

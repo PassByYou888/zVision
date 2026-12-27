@@ -19,6 +19,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _267_ImageCodecQualityLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

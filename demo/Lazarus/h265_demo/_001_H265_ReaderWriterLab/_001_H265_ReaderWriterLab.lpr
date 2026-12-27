@@ -29,6 +29,7 @@ program _001_H265_ReaderWriterLab;
 uses
   Interfaces, Forms,
   _001_H265_ReaderWriterLabForm;
+{$R *.res}
 
 var
   LabForm: T_001_H265_ReaderWriterLabForm;

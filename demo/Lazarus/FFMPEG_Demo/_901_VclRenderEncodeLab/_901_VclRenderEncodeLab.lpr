@@ -40,6 +40,7 @@ uses
   _FFMPEG_Host,
   _901_VclRenderEncode.Report,
   _901_VclRenderEncode.Ui;
+{$R *.res}
 
 var
   Scene: TDemoScene;
@@ -55,6 +56,8 @@ begin
 end;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   if Wants_Ui then
       Scene := TLabUi.Create
   else

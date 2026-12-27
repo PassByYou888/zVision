@@ -23,6 +23,7 @@ uses
   RenderDemo.Motion,
   RenderDemo.Host,
   _251_BulletBalletScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

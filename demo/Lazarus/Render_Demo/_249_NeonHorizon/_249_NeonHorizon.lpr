@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _249_NeonHorizonScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

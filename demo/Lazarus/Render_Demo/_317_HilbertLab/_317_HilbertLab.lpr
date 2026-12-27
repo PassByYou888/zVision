@@ -39,6 +39,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _317_HilbertLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

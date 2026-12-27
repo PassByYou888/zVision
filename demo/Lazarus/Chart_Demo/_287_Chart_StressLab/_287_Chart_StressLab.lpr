@@ -21,6 +21,7 @@ uses
   Interfaces, Forms,
   ChartDemo.Host,
   _287_Chart_StressLabForm;
+{$R *.res}
 
 begin
   RequireDerivedFormResource := True;

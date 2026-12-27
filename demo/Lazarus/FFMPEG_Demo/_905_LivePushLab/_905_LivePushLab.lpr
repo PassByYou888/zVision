@@ -17,8 +17,11 @@ program _905_LivePushLab;
 uses
   Interfaces, Forms, LCLType,
   _905_LivePushForm;
+{$R *.res}
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '905  live push';
   { CreateForm streams the designed .lfm.  Application.Initialize has to have

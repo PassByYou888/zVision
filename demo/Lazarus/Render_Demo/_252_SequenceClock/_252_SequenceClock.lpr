@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _252_SequenceClockScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

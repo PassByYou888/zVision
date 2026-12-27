@@ -31,6 +31,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _291_TrailChartLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

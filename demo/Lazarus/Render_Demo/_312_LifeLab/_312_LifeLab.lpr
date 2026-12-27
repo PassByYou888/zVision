@@ -34,6 +34,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _312_LifeLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

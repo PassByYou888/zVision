@@ -39,6 +39,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _316_DelaunayLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

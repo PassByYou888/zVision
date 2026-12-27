@@ -19,6 +19,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _257_TextMatrixScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

@@ -9,6 +9,7 @@ object _001_H264_ReaderWriterLabForm: T_001_H264_ReaderWriterLabForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
@@ -166,6 +167,7 @@ object _001_H264_ReaderWriterLabForm: T_001_H264_ReaderWriterLabForm
       BorderSpacing.Right = 8
       Caption = 'H.264 Reader / Writer Lab'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter
@@ -253,6 +255,7 @@ object _001_H264_ReaderWriterLabForm: T_001_H264_ReaderWriterLabForm
       BorderSpacing.Right = 8
       Caption = 'Writer (last record)'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       ParentFont = False
       Layout = tlCenter

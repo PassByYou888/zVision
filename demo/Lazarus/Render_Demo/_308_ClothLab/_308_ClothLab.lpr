@@ -38,6 +38,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _308_ClothLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

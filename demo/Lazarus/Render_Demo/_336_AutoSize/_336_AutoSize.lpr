@@ -6,11 +6,14 @@ program _336_AutoSize;
 uses
   Interfaces, Forms,
   _336_AutoSizeForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '336_autosize';
   Demo := CreateDemoForm(Application);

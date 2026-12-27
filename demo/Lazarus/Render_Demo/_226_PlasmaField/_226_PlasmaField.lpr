@@ -25,6 +25,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _226_PlasmaFieldScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

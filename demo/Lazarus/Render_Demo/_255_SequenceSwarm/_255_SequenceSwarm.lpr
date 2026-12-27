@@ -22,6 +22,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _255_SequenceSwarmScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

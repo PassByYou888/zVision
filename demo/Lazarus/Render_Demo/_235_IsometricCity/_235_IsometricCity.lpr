@@ -23,6 +23,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _235_IsometricCityScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;

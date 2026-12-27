@@ -6,11 +6,14 @@ program _328_TextStudio;
 uses
   Interfaces, Forms,
   _328_TextStudioForm;
+{$R *.res}
 
 var
   Demo: TForm;
 
 begin
+  RequireDerivedFormResource := True;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := '328_textstudio';
   Demo := CreateDemoForm(Application);

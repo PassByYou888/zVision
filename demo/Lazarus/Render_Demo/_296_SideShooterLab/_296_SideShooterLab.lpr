@@ -38,6 +38,7 @@ uses
   RenderDemo.Kit,
   RenderDemo.Host,
   _296_SideShooterLabScene;
+{$R *.res}
 
 var
   Scene: TDemoScene;
